@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+/research/pilot/
+/research/团队管理记录.local.md
