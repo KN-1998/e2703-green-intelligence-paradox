@@ -96,6 +96,15 @@ def main():
             pass
         else:
             raise AssertionError(impossible)
+    # Marginal totals can be identical with very different reporting rates.
+    # Optimistic synthetic case: same known household frame, at most one report per unit.
+    affected = set(range(20))
+    reported_low = {0, 1, *range(20, 28)}
+    reported_high = set(range(10))
+    assert len(reported_low) == len(reported_high) == 10
+    assert reported_low | reported_high | affected <= set(range(100))
+    assert (Q(len(affected & reported_low), len(affected)),
+            Q(len(affected & reported_high), len(affected))) == (Q(1, 10), Q(1, 2))
     # Upper difference coefficients for E, C, total W and peak site's water.
     # Separate physical units per row; the rows are never summed.
     rows = [('0.12', '-0.003'), ('0.05', '-0.002'), ('-0.60', '0.01'), ('-0.55', '0.01')]
@@ -111,7 +120,7 @@ def main():
     brute = [x for x in range(1, 81) if all(Q(f) + x * Q(d) <= 0 for f, d in rows)]
     assert brute == list(range(40, 56))
     print('Constructed checks: missing labels [-4,+6] pp; volume [40,55]; cap 39 empty.')
-    print('PASS: eligibility, extreme labels, follow-up, equality, missing evidence, integer bounds, exhaustive scan.')
+    print('PASS: eligibility, extreme labels, follow-up, equal margins with different overlaps, equality, missing evidence, integer bounds, exhaustive scan.')
 
 
 if __name__ == '__main__':
