@@ -1,9 +1,10 @@
 # E2705 · The Green Intelligence Paradox
 
-NYC 311 三类服务的建模研究：区分真实问题与登记量，再在相同服务边界下比较 AI 方案的能源、碳、水与覆盖。当前为 **v0.9 历史锚点、独立供热证据与五项部署闸门**，不是实地效果或采购预测。
+NYC 311 三类服务的建模研究：区分真实问题与登记量，再在相同服务边界下比较 AI 方案的能源、碳、水与覆盖。当前为 **v0.10 社区证据缺口、分期重放与人工接回验算**，不是实地效果或采购预测。
 
 - [建模移交与委员会简报底稿](docs/建模移交与委员会简报底稿.md)：建议、撤回条件、五问对数与首个共同复算节点。
 - [建模完整版](docs/建模完整版.md)：五问、原式与改造、历史基线、条件阈值、分期策略和失败域。
+- [社区公平与分期重放](research/社区公平与分期重放_v0.10.md)：36 格行政分母对账状态、39 个阶段决定、234 条分层容量复算；未验证区级公平。
 - [独立供热证据与抽样验收](research/独立供热证据与抽样验收_v0.9.md)：2023 NYCHVS 调查定义、不能用来计算的比率与独立评估办法。
 - [现场处置与部署闸门](research/现场处置与部署闸门_v0.8.md)：行政结果与物理活动分账、同址多户、五项证据缺口；现阶段不放行。
 - [链路核验与试点闸门](research/链路核验与试点闸门_v0.7.md)：311 登记键、HPD 投诉/问题对应关系、独立服务审计和可证扩张范围。
@@ -15,6 +16,18 @@ python research/e2705_v05_checks.py
 python research/e2705_joint_checks.py
 python research/e2705_evidence_checks.py
 python research/e2705_dispatch_checks.py
+python research/e2705_community_audit.py
+python research/e2705_pathway.py
 ```
 
-上述四项只用 Python 标准库，可独立复算，无需任何账户或原始附件。历史试采与链路审计脚本另需本地 API 归档（`research/pilot/`），公开版不含原响应、行键或题面。外部原始论文、数据与法规模型的引用不改变原许可。远端已有仓库名称沿用 e2703，本题本地编号 E2705。
+上述六项只用 Python 标准库，可独立复算，无需任何账户或原始附件。历史试采与链路审计脚本另需本地 API 归档（`research/pilot/`），公开版不含原响应、行键或题面。外部原始论文、数据与法规模型的引用不改变原许可。远端已有仓库名称沿用 e2703，本题本地编号 E2705。
+
+
+从公开数据状态重建三张结果表（可将输出指向临时目录；Windows 若 `python` 无法启动，改用 `py`）：
+
+```text
+python research/e2705_community_audit.py --coverage results/community_coverage_v10.csv
+python research/e2705_pathway.py --write results/pathway_v10.csv results/manual_capacity_v10.csv
+```
+
+社区表是覆盖审计，不是社区区数据集。日后若取得官方聚合归档，以 `--archive` 指定本地目录，`--require-complete` 拒绝缺档或总数漂移；即使对账通过，也须另核有效辖区与独立服务分母。路径表 `tested_active_envelope` 为合成决策标签，不是实际采用记录；`h_added_slots_to_clear_deficits` 为消除人工容量差额，不是新增安全储备。

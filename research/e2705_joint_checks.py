@@ -21,20 +21,23 @@ POLICIES = {
 }
 # Latent events per class before cohort split; site; PUE, WUE overrides;
 # carbon; staff capacity multiplier; WUE consumption budget L (NOT withdrawal);
-# variable IT efficiency multiplier; extra-registration multiplier H/S/A; budget.
+# variable IT efficiency multiplier; extra-registration multipliers keyed by policy; budget.
 FUTURES = {
-    "hot_water": ((1000, 1250, 1250), "Texas", "1.40", "1.00", ".40", ".70", ".035", "1", ("1", "1.5", "2"), "70"),
-    "rapid_decarbon": ((1000, 1000, 1000), "Iowa", None, None, ".08", "1", ".15", "1", ("1", "1", "1"), "70"),
-    "efficient_high_demand": ((1500, 1500, 1500), "Texas", None, None, ".40", "1", ".15", ".50", ("1", "1.5", "5"), "70"),
+    "hot_water": ((1000, 1250, 1250), "Texas", "1.40", "1.00", ".40", ".70", ".035", "1", {"H": "1", "S": "1.5", "A": "2"}, "70"),
+    "rapid_decarbon": ((1000, 1000, 1000), "Iowa", None, None, ".08", "1", ".15", "1", {"H": "1", "S": "1", "A": "1"}, "70"),
+    "efficient_high_demand": ((1500, 1500, 1500), "Texas", None, None, ".40", "1", ".15", ".50", {"H": "1", "S": "1.5", "A": "5"}, "70"),
 }
 
 
-def evaluate(future, policy):
+def evaluate(future, policy, *, city_water_credit=True, added_staff=None):
     n, site, pue1, w1, c, cap, water_cap, eff, extras, budget = FUTURES[future]
     p0, p1, extra, false, staff, quality, calls, kwh, fixed, gross, redo, water, cost, license_fee = map(D, POLICIES[policy])
-    extra *= D(extras[list(POLICIES).index(policy)])
+    extra *= D(extras[policy])
     pue0, w0, ewif = SITES[site]
     pue, wue, c, cap, water_cap, eff, budget, q = map(D, (pue1 or pue0, w1 or w0, c, cap, water_cap, eff, budget, ewif))
+    if added_staff is not None and (policy != 'H' or set(added_staff) != set(product(CLASSES, GROUPS))
+                                    or any(v < 0 for v in added_staff.values())):
+        raise ValueError('added_staff must give nonnegative additions for every H stratum')
     rows = {}
     scale = D(sum(n)) / 3000
     sr_total = extra_total = ZERO
@@ -46,6 +49,8 @@ def evaluate(future, policy):
         sr = captured + repeated + latent * false
         staff_needed = sr * staff
         capacity = D(1000) * share * D('.95') * cap
+        if added_staff is not None:
+            capacity += added_staff[(CLASSES[i], GROUPS[j])]
         # Deliberate subgroup error shock in the high-demand stress case.
         quality_here = quality * (D(".85") if future == "efficient_high_demand" and policy == "A" and j == 0 else ONE)
         served = captured * min(ONE, capacity / staff_needed) * quality_here
@@ -58,14 +63,14 @@ def evaluate(future, policy):
     e, local, power_water, total = ledger(it, pue, wue, q)
     return dict(rows=rows, sr=sr_total, extra=extra_total, it=it, facility=e,
                 local=local, power_water=power_water, avoided_gal=avoided_gal,
-                delta=(e - H * avoided_gal, e * c - GAMMA * avoided_gal, total - water * scale),
+                delta=(e - H * avoided_gal, e * c - GAMMA * avoided_gal, total - (water * scale if city_water_credit else ZERO)),
                 budget_cost=cost * sr_total + license_fee,
                 water_cap=water_cap, budget=budget)
 
 
-def compare(future, policy):
+def compare(future, policy, *, city_water_credit=True):
     h = evaluate(future, "H")
-    a = evaluate(future, policy)
+    a = evaluate(future, policy, city_water_credit=city_water_credit)
     # Both adequacy and non-inferiority. H may itself fail adequacy under stress.
     # Threshold .70 is a synthetic diagnostic, not an official service standard.
     coverage = {k: r[3]/r[0] for k, r in a['rows'].items()}

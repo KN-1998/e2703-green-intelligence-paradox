@@ -79,6 +79,7 @@ def household_service(eligible, outcomes, trip_ids):
         raise ValueError('require a nonempty independently defined cohort')
     if not set(outcomes.values()) <= {'PASS', 'FAIL', 'UNKNOWN'}:
         raise ValueError('invalid household outcome')
+    trip_ids = tuple(trip_ids)  # Inspect and count the same materialized stream.
     if any(not trip for trip in trip_ids):
         raise ValueError('unknown trip identity cannot enter a known trip count')
     counts = {state: sum(outcomes.get(h, 'UNKNOWN') == state for h in eligible)
@@ -162,6 +163,9 @@ class DecisionChecks(unittest.TestCase):
         self.assertEqual(household_service(eligible, dict.fromkeys(eligible, 'PASS'),
                                            ['trip-1', 'trip-2']),
                          ({'PASS': 2, 'FAIL': 0, 'UNKNOWN': 0}, 2))
+
+    def test_trip_iterator_retains_unique_visits(self):
+        self.assertEqual(household_service({"unit-A"}, {}, iter(("a", "a", "b")))[1], 2)
 
     def test_household_ledger_rejects_unsupported_accounting(self):
         for outcomes, trip_ids in (({'wrong-unit': 'PASS'}, ['trip-1']),
