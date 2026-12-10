@@ -49,6 +49,7 @@ def expand(rows, cap=None):
         hi = None
     else:
         raise ValueError('invalid cap status')
+    rows = tuple(rows or ())
     if not rows:
         return 'UNKNOWN', None
     lo = 1
@@ -109,6 +110,8 @@ def main():
     # Separate physical units per row; the rows are never summed.
     rows = [('0.12', '-0.003'), ('0.05', '-0.002'), ('-0.60', '0.01'), ('-0.55', '0.01')]
     assert expand(rows, ('known', 80)) == ('PASS', (40, 55))
+    assert expand(iter(rows), ('known', 80)) == ('PASS', (40, 55))
+    assert expand(iter(()), ('known', 80)) == ('UNKNOWN', None)
     assert expand(rows, ('known', 45)) == ('PASS', (40, 45))
     assert expand(rows, ('known', 39)) == ('NO_CERTIFIED_VOLUME', None)
     assert expand(rows, ('known', 0)) == ('NO_CERTIFIED_VOLUME', None)

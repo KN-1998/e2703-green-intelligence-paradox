@@ -3,6 +3,7 @@ See docs/建模完整版.md §§5–6 and research/联合压力参数.md for eve
 """
 from decimal import Decimal as D
 from itertools import product
+from unittest.mock import patch
 
 from e2705_v05_checks import GAMMA, H, SITES, ledger
 
@@ -34,7 +35,9 @@ def evaluate(future, policy, *, city_water_credit=True, added_staff=None):
     p0, p1, extra, false, staff, quality, calls, kwh, fixed, gross, redo, water, cost, license_fee = map(D, POLICIES[policy])
     extra *= D(extras[policy])
     pue0, w0, ewif = SITES[site]
-    pue, wue, c, cap, water_cap, eff, budget, q = map(D, (pue1 or pue0, w1 or w0, c, cap, water_cap, eff, budget, ewif))
+    pue = D(pue0 if pue1 is None else pue1)
+    wue = D(w0 if w1 is None else w1)
+    c, cap, water_cap, eff, budget, q = map(D, (c, cap, water_cap, eff, budget, ewif))
     if added_staff is not None and (policy != 'H' or set(added_staff) != set(product(CLASSES, GROUPS))
                                     or any(v < 0 for v in added_staff.values())):
         raise ValueError('added_staff must give nonnegative additions for every H stratum')
@@ -53,7 +56,8 @@ def evaluate(future, policy, *, city_water_credit=True, added_staff=None):
             capacity += added_staff[(CLASSES[i], GROUPS[j])]
         # Deliberate subgroup error shock in the high-demand stress case.
         quality_here = quality * (D(".85") if future == "efficient_high_demand" and policy == "A" and j == 0 else ONE)
-        served = captured * min(ONE, capacity / staff_needed) * quality_here
+        processed_share = ONE if staff_needed == ZERO else min(ONE, capacity / staff_needed)
+        served = captured * processed_share * quality_here
         rows[(CLASSES[i], GROUPS[j])] = (latent, captured, sr, served, staff_needed, capacity)
         sr_total += sr
         extra_total += repeated
@@ -131,6 +135,19 @@ def main():
     a_hot, _, _, hot_f = compare('hot_water', 'A')
     assert a_hot['delta'][2] < 0 < a_hot['local'] - a_hot['water_cap']
     assert 'water' not in hot_f and 'site_consumption' in hot_f
+
+    n, site, pue, _, carbon, capacity, _, efficiency, extras, budget = FUTURES['rapid_decarbon']
+    zero_wue = (n, site, pue, ZERO, carbon, capacity, ZERO, efficiency, extras, budget)
+    with patch.dict(FUTURES, {'rapid_decarbon': zero_wue}):
+        s_dry, _, _, failed = compare('rapid_decarbon', 'S')
+        assert s_dry['local'] == ZERO and s_dry['power_water'] > ZERO
+        assert 'site_consumption' not in failed
+
+    with patch.dict(POLICIES, {'H': (ZERO, *POLICIES['H'][1:])}):
+        no_capture, coverage, _, failed = compare('rapid_decarbon', 'H')
+        group = ('HPD', 'protected-channel')
+        assert no_capture['rows'][group][0] > ZERO and no_capture['rows'][group][4] == ZERO
+        assert coverage[group] == ZERO and 'coverage_floor' in failed
     print('PASS: nine paired model cases; volume, service, H zero, and scenario checks')
 
 

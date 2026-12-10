@@ -170,26 +170,49 @@ class Checks(unittest.TestCase):
             groups(r, r['month'])
 
 
-if __name__ == '__main__':
+    def test_strict_check_and_detail_work_without_coverage_output(self):
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as d:
+            archive = Path(d)
+            with self.assertRaisesRegex(SystemExit, 'monthly geography data unavailable'):
+                main(['--archive', d, '--require-complete'])
+            rec = self.archive()
+            (archive / f"community-{rec['month']}.json").write_text(json.dumps(rec), encoding='utf-8')
+            detail = archive / 'detail.csv'
+            main(['--archive', d, '--detail', str(detail)])
+            with detail.open(encoding='utf-8', newline='') as f:
+                self.assertEqual(len(list(csv.DictReader(f))), 3)
+
+
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--archive', type=Path, help='local folder of monthly community-YYYY-MM.json')
     parser.add_argument('--fetch-month', choices=MONTHS)
     parser.add_argument('--coverage', type=Path)
     parser.add_argument('--detail', type=Path, help='write local grouped detail only if present')
     parser.add_argument('--require-complete', action='store_true', help='fail unless all 36 frozen totals match')
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     if args.fetch_month:
         if args.archive is None:
             parser.error('--fetch-month requires --archive')
+        if args.coverage or args.detail or args.require_complete:
+            parser.error('--fetch-month cannot be combined with audit options')
         print(fetch_month(args.fetch_month, args.archive))
-    elif args.coverage:
+    elif args.coverage or args.detail or args.require_complete:
         coverage, detail = audit(args.archive)
         if args.require_complete and any(x['status'] != 'FROZEN_COUNT_MATCH_ONLY' for x in coverage):
             raise SystemExit('Not accepted: monthly geography data unavailable or totals drifted')
         if args.detail and not detail:
             raise SystemExit('No detail to write')
-        write(args.coverage, coverage)
+        if args.coverage:
+            write(args.coverage, coverage)
         if args.detail:
             write(args.detail, detail)
+    elif args.archive is not None:
+        parser.error('--archive requires --fetch-month, --coverage, --detail or --require-complete')
     else:
         unittest.main(argv=[__file__], verbosity=2)
+
+
+if __name__ == '__main__':
+    main()

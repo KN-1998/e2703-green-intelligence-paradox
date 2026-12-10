@@ -4,12 +4,12 @@ NYC 311 三类服务的建模研究：区分真实问题与登记量，再在相
 
 - [建模移交与委员会简报底稿](docs/建模移交与委员会简报底稿.md)：建议、撤回条件、五问对数与首个共同复算节点。
 - [建模完整版](docs/建模完整版.md)：五问、原式与改造、历史基线、条件阈值、分期策略和失败域。
-- [社区公平与分期重放](research/社区公平与分期重放_v0.10.md)：36 格行政分母对账状态、39 个阶段决定、234 条分层容量复算；未验证区级公平。
+- [社区公平与分期重放](research/社区公平与分期重放_v0.10.md)记录 36 格行政分母对账、39 个阶段决定和 234 条分层容量复算。12 月 10 日复取的[全年社区标签聚合](results/nyc311_community_2024_20261210/community_grouped.csv)可用于登记分布分析。
 - [独立供热证据与抽样验收](research/独立供热证据与抽样验收_v0.9.md)：2023 NYCHVS 调查定义、不能用来计算的比率与独立评估办法。
 - [现场处置与部署闸门](research/现场处置与部署闸门_v0.8.md)：行政结果与物理活动分账、同址多户、五项证据缺口；现阶段不放行。
 - [链路核验与试点闸门](research/链路核验与试点闸门_v0.7.md)：311 登记键、HPD 投诉/问题对应关系、独立服务审计和可证扩张范围。
 - [联合压力参数及假设](research/联合压力参数.md)：所有测试输入、来源、算例和撤回条件。
-- [原式证据](research/资料检索与证据.md) · [历年获奖作品节选研读](research/专题补证与获奖作品_v0.5.md) · [历史试采](research/历史数据试采.md)。
+- [早期文献检索与原式摘记](research/资料检索与证据.md) · [历年获奖作品节选研读](research/专题补证与获奖作品_v0.5.md) · [历史试采](research/历史数据试采.md)。现行公式、参数适用范围及引用位置见《建模完整版》。
 
 ```text
 python research/e2705_v05_checks.py
@@ -30,4 +30,4 @@ python research/e2705_community_audit.py --coverage results/community_coverage_v
 python research/e2705_pathway.py --write results/pathway_v10.csv results/manual_capacity_v10.csv
 ```
 
-社区表是覆盖审计，不是社区区数据集。日后若取得官方聚合归档，以 `--archive` 指定本地目录，`--require-complete` 拒绝缺档或总数漂移；即使对账通过，也须另核有效辖区与独立服务分母。路径表 `tested_active_envelope` 为合成决策标签，不是实际采用记录；`h_added_slots_to_clear_deficits` 为消除人工容量差额，不是新增安全储备。
+上述社区命令重建 v0.10 冻结提交里的缺档夹具。12 月 10 日的实取快照另存[对账表](results/nyc311_community_2024_20261210/coverage.csv)，36 格均与冻结登记总数一致。可用 `--archive` 指定月度归档、`--require-complete` 对账，并用 `--coverage` 和 `--detail` 输出结果。辖区边界与独立服务分母仍需验证。路径表的 `tested_active_envelope` 记录合成决策标签，`h_added_slots_to_clear_deficits` 记录清除人工容量赤字所需的槽数。

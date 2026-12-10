@@ -62,12 +62,15 @@ def extrema(plan):
              min(r[5]-r[4] for r in plan['rows'].values())) if plan else (UNKNOWN, UNKNOWN))
 
 
-def decision(stage, active, approved, evidence, s_fail, h_capacity, h_budget):
+def decision(stage, active, approved, evidence, s_fail, h_capacity, h_budget, *, h_capture_feasible=True):
     # Even an S-eligible window cannot be opened without a feasible unaugmented fallback
     # in this replay. A measured, financed augmentation can be tested as a separate H plan.
-    all_ok = approved and evidence == 'PASS' and not s_fail and h_capacity and h_budget
+    fallback_ok = h_capture_feasible and h_capacity and h_budget
+    all_ok = approved and evidence == 'PASS' and not s_fail and fallback_ok
     if active and not all_ok:
         return 'PAUSE_AND_REVERT', False
+    if not h_capture_feasible:
+        return 'H_INTAKE_ACCESS_ESCALATION', False
     if not h_capacity:
         return 'H_MANUAL_CAPACITY_ESCALATION', False
     if not h_budget:
@@ -98,18 +101,22 @@ def replay(future, track):
         approved = track != 'current_gap' and stage >= 1 and tested_future == future
         credit = approved and not (track == 'conditional_water_lapse' and stage == 2)
         candidates = {p: joint.compare(tested_future, p, city_water_credit=credit) for p in ('H', 'S', 'A')}
-        h, h_cover, h_reserve, h_fail = candidates['H']
-        h_capacity = min(h_cover.values()) >= FLOOR and h_reserve >= 0
+        h, _, h_reserve, h_fail = candidates['H']
+        h_capacity = h_reserve >= 0
+        floor_add, full_add, floor_plan, full_plan = manual_replay(tested_future, h)
+        h_capture_feasible = floor_plan is not None
         h_budget = h['budget_cost'] <= h['budget']
         s_fail = candidates['S'][3]
-        action, active = decision(stage, active, approved, evidence, s_fail, h_capacity, h_budget)
+        action, active = decision(stage, active, approved, evidence, s_fail, h_capacity, h_budget,
+                                  h_capture_feasible=h_capture_feasible)
         reasons = [*(f'evidence_fail:{x}' for x in failed),
                    *(f'evidence_unknown:{x}' for x in unknown),
                    *(f'S:{x}' for x in s_fail), *(f'H:{x}' for x in h_fail),
                    *([] if approved else ['no_approval'])]
-        if stage == 2 and not active and approved and evidence == 'PASS' and not s_fail and h_capacity and h_budget:
+        if not h_capture_feasible:
+            reasons.append('H:eligible_event_capture_below_floor')
+        if stage == 2 and action == 'H_SHADOW_ONLY' and approved and evidence == 'PASS' and not s_fail:
             reasons.append('no_prior_trial')
-        floor_add, full_add, floor_plan, full_plan = manual_replay(tested_future, h)
         floor_cov, floor_reserve = extrema(floor_plan)
         full_cov, full_reserve = extrema(full_plan)
         prefix = dict(future=future, tested_future=tested_future, track=track, phase=phase)
@@ -196,6 +203,15 @@ class PathChecks(unittest.TestCase):
         additions, _, floor_plan, _ = manual_replay(future, h)
         self.assertIsNone(additions[key])
         self.assertIsNone(floor_plan)
+
+    def test_insufficient_capture_with_available_staff_escalates_intake(self):
+        human = joint.POLICIES['H']
+        with patch.dict(joint.POLICIES, {'H': ('.69', *human[1:])}):
+            row = list(audit_rows('rapid_decarbon', 'conditional_valid'))[1]
+        self.assertEqual(row['action'], 'H_INTAKE_ACCESS_ESCALATION')
+        self.assertIn('H:eligible_event_capture_below_floor', row['triggers'])
+        self.assertEqual(row['h_added_slots_for_floor'], UNKNOWN)
+        self.assertEqual(row['h_added_slots_to_clear_deficits'], 0)
 
     def test_missing_approval_and_budget(self):
         self.assertEqual(decision(1, False, False, 'PASS', [], True, True), ('H_SHADOW_ONLY', False))
