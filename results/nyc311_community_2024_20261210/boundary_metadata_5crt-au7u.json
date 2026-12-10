@@ -1,0 +1,6 @@
+{
+  "id": "5crt-au7u",
+  "name": "Community Districts",
+  "provenance": "official",
+  "description": "Community District boundaries for New York City.\n\nCommunity Districts (CD) are mandated by the city charter to review and monitor quality of life issues for New York City (NYC) neighborhoods.  NYC is currently comprised of 59 community districts. There are also 12 Joint Interest Areas (JIAs).  The JIAs are major parks and airports and are not contained within any community district.  The BoroCD value is the unique ID for CDs and JIAs with the first byte representing the borough code and the second and third bytes are the CD or JIA number.\n\nAll previously released versions of this data are available on the <a href=\"https://www.nyc.gov/content/planning/pages/resources/datasets/community-districts\">DCP Website: BYTES of the BIG APPLE</a>. Current version: 26c"
+}

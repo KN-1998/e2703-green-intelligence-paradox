@@ -1,0 +1,2315 @@
+month,agency,service,raw_community_board,registrations,category,boro_cd,match_status
+2024-01,HPD,HEAT/HOT WATER,01 BRONX,980,community_district,201,official_code_match
+2024-01,HPD,HEAT/HOT WATER,01 BROOKLYN,576,community_district,301,official_code_match
+2024-01,HPD,HEAT/HOT WATER,01 MANHATTAN,60,community_district,101,official_code_match
+2024-01,HPD,HEAT/HOT WATER,01 QUEENS,1580,community_district,401,official_code_match
+2024-01,HPD,HEAT/HOT WATER,01 STATEN ISLAND,413,community_district,501,official_code_match
+2024-01,HPD,HEAT/HOT WATER,02 BRONX,672,community_district,202,official_code_match
+2024-01,HPD,HEAT/HOT WATER,02 BROOKLYN,311,community_district,302,official_code_match
+2024-01,HPD,HEAT/HOT WATER,02 MANHATTAN,318,community_district,102,official_code_match
+2024-01,HPD,HEAT/HOT WATER,02 QUEENS,620,community_district,402,official_code_match
+2024-01,HPD,HEAT/HOT WATER,02 STATEN ISLAND,81,community_district,502,official_code_match
+2024-01,HPD,HEAT/HOT WATER,03 BRONX,1170,community_district,203,official_code_match
+2024-01,HPD,HEAT/HOT WATER,03 BROOKLYN,1074,community_district,303,official_code_match
+2024-01,HPD,HEAT/HOT WATER,03 MANHATTAN,739,community_district,103,official_code_match
+2024-01,HPD,HEAT/HOT WATER,03 QUEENS,484,community_district,403,official_code_match
+2024-01,HPD,HEAT/HOT WATER,03 STATEN ISLAND,60,community_district,503,official_code_match
+2024-01,HPD,HEAT/HOT WATER,04 BRONX,2625,community_district,204,official_code_match
+2024-01,HPD,HEAT/HOT WATER,04 BROOKLYN,664,community_district,304,official_code_match
+2024-01,HPD,HEAT/HOT WATER,04 MANHATTAN,441,community_district,104,official_code_match
+2024-01,HPD,HEAT/HOT WATER,04 QUEENS,863,community_district,404,official_code_match
+2024-01,HPD,HEAT/HOT WATER,05 BRONX,2718,community_district,205,official_code_match
+2024-01,HPD,HEAT/HOT WATER,05 BROOKLYN,1004,community_district,305,official_code_match
+2024-01,HPD,HEAT/HOT WATER,05 MANHATTAN,222,community_district,105,official_code_match
+2024-01,HPD,HEAT/HOT WATER,05 QUEENS,296,community_district,405,official_code_match
+2024-01,HPD,HEAT/HOT WATER,06 BRONX,1389,community_district,206,official_code_match
+2024-01,HPD,HEAT/HOT WATER,06 BROOKLYN,232,community_district,306,official_code_match
+2024-01,HPD,HEAT/HOT WATER,06 MANHATTAN,485,community_district,106,official_code_match
+2024-01,HPD,HEAT/HOT WATER,06 QUEENS,634,community_district,406,official_code_match
+2024-01,HPD,HEAT/HOT WATER,07 BRONX,2866,community_district,207,official_code_match
+2024-01,HPD,HEAT/HOT WATER,07 BROOKLYN,492,community_district,307,official_code_match
+2024-01,HPD,HEAT/HOT WATER,07 MANHATTAN,720,community_district,107,official_code_match
+2024-01,HPD,HEAT/HOT WATER,07 QUEENS,508,community_district,407,official_code_match
+2024-01,HPD,HEAT/HOT WATER,08 BRONX,1094,community_district,208,official_code_match
+2024-01,HPD,HEAT/HOT WATER,08 BROOKLYN,1107,community_district,308,official_code_match
+2024-01,HPD,HEAT/HOT WATER,08 MANHATTAN,466,community_district,108,official_code_match
+2024-01,HPD,HEAT/HOT WATER,08 QUEENS,765,community_district,408,official_code_match
+2024-01,HPD,HEAT/HOT WATER,09 BRONX,1363,community_district,209,official_code_match
+2024-01,HPD,HEAT/HOT WATER,09 BROOKLYN,1144,community_district,309,official_code_match
+2024-01,HPD,HEAT/HOT WATER,09 MANHATTAN,1496,community_district,109,official_code_match
+2024-01,HPD,HEAT/HOT WATER,09 QUEENS,373,community_district,409,official_code_match
+2024-01,HPD,HEAT/HOT WATER,10 BRONX,522,community_district,210,official_code_match
+2024-01,HPD,HEAT/HOT WATER,10 BROOKLYN,441,community_district,310,official_code_match
+2024-01,HPD,HEAT/HOT WATER,10 MANHATTAN,2237,community_district,110,official_code_match
+2024-01,HPD,HEAT/HOT WATER,10 QUEENS,210,community_district,410,official_code_match
+2024-01,HPD,HEAT/HOT WATER,11 BRONX,1354,community_district,211,official_code_match
+2024-01,HPD,HEAT/HOT WATER,11 BROOKLYN,628,community_district,311,official_code_match
+2024-01,HPD,HEAT/HOT WATER,11 MANHATTAN,751,community_district,111,official_code_match
+2024-01,HPD,HEAT/HOT WATER,11 QUEENS,88,community_district,411,official_code_match
+2024-01,HPD,HEAT/HOT WATER,12 BRONX,1833,community_district,212,official_code_match
+2024-01,HPD,HEAT/HOT WATER,12 BROOKLYN,529,community_district,312,official_code_match
+2024-01,HPD,HEAT/HOT WATER,12 MANHATTAN,3152,community_district,112,official_code_match
+2024-01,HPD,HEAT/HOT WATER,12 QUEENS,725,community_district,412,official_code_match
+2024-01,HPD,HEAT/HOT WATER,13 BROOKLYN,358,community_district,313,official_code_match
+2024-01,HPD,HEAT/HOT WATER,13 QUEENS,225,community_district,413,official_code_match
+2024-01,HPD,HEAT/HOT WATER,14 BROOKLYN,1619,community_district,314,official_code_match
+2024-01,HPD,HEAT/HOT WATER,14 QUEENS,483,community_district,414,official_code_match
+2024-01,HPD,HEAT/HOT WATER,15 BROOKLYN,614,community_district,315,official_code_match
+2024-01,HPD,HEAT/HOT WATER,16 BROOKLYN,583,community_district,316,official_code_match
+2024-01,HPD,HEAT/HOT WATER,17 BROOKLYN,1489,community_district,317,official_code_match
+2024-01,HPD,HEAT/HOT WATER,18 BROOKLYN,368,community_district,318,official_code_match
+2024-01,HPD,HEAT/HOT WATER,27 BRONX,2,joint_interest_area,227,official_code_match
+2024-01,HPD,HEAT/HOT WATER,64 MANHATTAN,1,joint_interest_area,164,official_code_match
+2024-01,HPD,HEAT/HOT WATER,Unspecified BRONX,3,explicit_unspecified,,not_mappable
+2024-01,HPD,HEAT/HOT WATER,Unspecified QUEENS,5,explicit_unspecified,,not_mappable
+2024-01,DOT,Street Condition,0 Unspecified,9,explicit_unspecified,,not_mappable
+2024-01,DOT,Street Condition,01 BRONX,51,community_district,201,official_code_match
+2024-01,DOT,Street Condition,01 BROOKLYN,131,community_district,301,official_code_match
+2024-01,DOT,Street Condition,01 MANHATTAN,47,community_district,101,official_code_match
+2024-01,DOT,Street Condition,01 QUEENS,122,community_district,401,official_code_match
+2024-01,DOT,Street Condition,01 STATEN ISLAND,189,community_district,501,official_code_match
+2024-01,DOT,Street Condition,02 BRONX,31,community_district,202,official_code_match
+2024-01,DOT,Street Condition,02 BROOKLYN,95,community_district,302,official_code_match
+2024-01,DOT,Street Condition,02 MANHATTAN,53,community_district,102,official_code_match
+2024-01,DOT,Street Condition,02 QUEENS,97,community_district,402,official_code_match
+2024-01,DOT,Street Condition,02 STATEN ISLAND,187,community_district,502,official_code_match
+2024-01,DOT,Street Condition,03 BRONX,30,community_district,203,official_code_match
+2024-01,DOT,Street Condition,03 BROOKLYN,68,community_district,303,official_code_match
+2024-01,DOT,Street Condition,03 MANHATTAN,77,community_district,103,official_code_match
+2024-01,DOT,Street Condition,03 QUEENS,52,community_district,403,official_code_match
+2024-01,DOT,Street Condition,03 STATEN ISLAND,255,community_district,503,official_code_match
+2024-01,DOT,Street Condition,04 BRONX,50,community_district,204,official_code_match
+2024-01,DOT,Street Condition,04 BROOKLYN,37,community_district,304,official_code_match
+2024-01,DOT,Street Condition,04 MANHATTAN,67,community_district,104,official_code_match
+2024-01,DOT,Street Condition,04 QUEENS,37,community_district,404,official_code_match
+2024-01,DOT,Street Condition,05 BRONX,29,community_district,205,official_code_match
+2024-01,DOT,Street Condition,05 BROOKLYN,53,community_district,305,official_code_match
+2024-01,DOT,Street Condition,05 MANHATTAN,62,community_district,105,official_code_match
+2024-01,DOT,Street Condition,05 QUEENS,94,community_district,405,official_code_match
+2024-01,DOT,Street Condition,06 BRONX,39,community_district,206,official_code_match
+2024-01,DOT,Street Condition,06 BROOKLYN,95,community_district,306,official_code_match
+2024-01,DOT,Street Condition,06 MANHATTAN,106,community_district,106,official_code_match
+2024-01,DOT,Street Condition,06 QUEENS,72,community_district,406,official_code_match
+2024-01,DOT,Street Condition,07 BRONX,32,community_district,207,official_code_match
+2024-01,DOT,Street Condition,07 BROOKLYN,77,community_district,307,official_code_match
+2024-01,DOT,Street Condition,07 MANHATTAN,66,community_district,107,official_code_match
+2024-01,DOT,Street Condition,07 QUEENS,192,community_district,407,official_code_match
+2024-01,DOT,Street Condition,08 BRONX,127,community_district,208,official_code_match
+2024-01,DOT,Street Condition,08 BROOKLYN,44,community_district,308,official_code_match
+2024-01,DOT,Street Condition,08 MANHATTAN,125,community_district,108,official_code_match
+2024-01,DOT,Street Condition,08 QUEENS,87,community_district,408,official_code_match
+2024-01,DOT,Street Condition,09 BRONX,39,community_district,209,official_code_match
+2024-01,DOT,Street Condition,09 BROOKLYN,28,community_district,309,official_code_match
+2024-01,DOT,Street Condition,09 MANHATTAN,35,community_district,109,official_code_match
+2024-01,DOT,Street Condition,09 QUEENS,92,community_district,409,official_code_match
+2024-01,DOT,Street Condition,10 BRONX,68,community_district,210,official_code_match
+2024-01,DOT,Street Condition,10 BROOKLYN,60,community_district,310,official_code_match
+2024-01,DOT,Street Condition,10 MANHATTAN,23,community_district,110,official_code_match
+2024-01,DOT,Street Condition,10 QUEENS,131,community_district,410,official_code_match
+2024-01,DOT,Street Condition,11 BRONX,79,community_district,211,official_code_match
+2024-01,DOT,Street Condition,11 BROOKLYN,65,community_district,311,official_code_match
+2024-01,DOT,Street Condition,11 MANHATTAN,41,community_district,111,official_code_match
+2024-01,DOT,Street Condition,11 QUEENS,120,community_district,411,official_code_match
+2024-01,DOT,Street Condition,12 BRONX,63,community_district,212,official_code_match
+2024-01,DOT,Street Condition,12 BROOKLYN,89,community_district,312,official_code_match
+2024-01,DOT,Street Condition,12 MANHATTAN,56,community_district,112,official_code_match
+2024-01,DOT,Street Condition,12 QUEENS,194,community_district,412,official_code_match
+2024-01,DOT,Street Condition,13 BROOKLYN,44,community_district,313,official_code_match
+2024-01,DOT,Street Condition,13 QUEENS,229,community_district,413,official_code_match
+2024-01,DOT,Street Condition,14 BROOKLYN,43,community_district,314,official_code_match
+2024-01,DOT,Street Condition,14 QUEENS,78,community_district,414,official_code_match
+2024-01,DOT,Street Condition,15 BROOKLYN,74,community_district,315,official_code_match
+2024-01,DOT,Street Condition,16 BROOKLYN,22,community_district,316,official_code_match
+2024-01,DOT,Street Condition,17 BROOKLYN,43,community_district,317,official_code_match
+2024-01,DOT,Street Condition,18 BROOKLYN,123,community_district,318,official_code_match
+2024-01,DOT,Street Condition,26 BRONX,1,joint_interest_area,226,official_code_match
+2024-01,DOT,Street Condition,27 BRONX,1,joint_interest_area,227,official_code_match
+2024-01,DOT,Street Condition,28 BRONX,5,joint_interest_area,228,official_code_match
+2024-01,DOT,Street Condition,64 MANHATTAN,3,joint_interest_area,164,official_code_match
+2024-01,DOT,Street Condition,80 QUEENS,1,joint_interest_area,480,official_code_match
+2024-01,DOT,Street Condition,81 QUEENS,1,joint_interest_area,481,official_code_match
+2024-01,DOT,Street Condition,82 QUEENS,1,joint_interest_area,482,official_code_match
+2024-01,DOT,Street Condition,83 QUEENS,2,joint_interest_area,483,official_code_match
+2024-01,DOT,Street Condition,95 STATEN ISLAND,5,joint_interest_area,595,official_code_match
+2024-01,DOT,Street Condition,Unspecified BRONX,16,explicit_unspecified,,not_mappable
+2024-01,DOT,Street Condition,Unspecified BROOKLYN,30,explicit_unspecified,,not_mappable
+2024-01,DOT,Street Condition,Unspecified MANHATTAN,19,explicit_unspecified,,not_mappable
+2024-01,DOT,Street Condition,Unspecified QUEENS,62,explicit_unspecified,,not_mappable
+2024-01,DOT,Street Condition,Unspecified STATEN ISLAND,9,explicit_unspecified,,not_mappable
+2024-01,DEP,Noise,01 BRONX,38,community_district,201,official_code_match
+2024-01,DEP,Noise,01 BROOKLYN,159,community_district,301,official_code_match
+2024-01,DEP,Noise,01 MANHATTAN,126,community_district,101,official_code_match
+2024-01,DEP,Noise,01 QUEENS,130,community_district,401,official_code_match
+2024-01,DEP,Noise,01 STATEN ISLAND,29,community_district,501,official_code_match
+2024-01,DEP,Noise,02 BRONX,4,community_district,202,official_code_match
+2024-01,DEP,Noise,02 BROOKLYN,265,community_district,302,official_code_match
+2024-01,DEP,Noise,02 MANHATTAN,156,community_district,102,official_code_match
+2024-01,DEP,Noise,02 QUEENS,78,community_district,402,official_code_match
+2024-01,DEP,Noise,02 STATEN ISLAND,38,community_district,502,official_code_match
+2024-01,DEP,Noise,03 BRONX,26,community_district,203,official_code_match
+2024-01,DEP,Noise,03 BROOKLYN,114,community_district,303,official_code_match
+2024-01,DEP,Noise,03 MANHATTAN,124,community_district,103,official_code_match
+2024-01,DEP,Noise,03 QUEENS,27,community_district,403,official_code_match
+2024-01,DEP,Noise,03 STATEN ISLAND,18,community_district,503,official_code_match
+2024-01,DEP,Noise,04 BRONX,34,community_district,204,official_code_match
+2024-01,DEP,Noise,04 BROOKLYN,94,community_district,304,official_code_match
+2024-01,DEP,Noise,04 MANHATTAN,159,community_district,104,official_code_match
+2024-01,DEP,Noise,04 QUEENS,43,community_district,404,official_code_match
+2024-01,DEP,Noise,05 BRONX,21,community_district,205,official_code_match
+2024-01,DEP,Noise,05 BROOKLYN,25,community_district,305,official_code_match
+2024-01,DEP,Noise,05 MANHATTAN,159,community_district,105,official_code_match
+2024-01,DEP,Noise,05 QUEENS,39,community_district,405,official_code_match
+2024-01,DEP,Noise,06 BRONX,23,community_district,206,official_code_match
+2024-01,DEP,Noise,06 BROOKLYN,107,community_district,306,official_code_match
+2024-01,DEP,Noise,06 MANHATTAN,395,community_district,106,official_code_match
+2024-01,DEP,Noise,06 QUEENS,43,community_district,406,official_code_match
+2024-01,DEP,Noise,07 BRONX,30,community_district,207,official_code_match
+2024-01,DEP,Noise,07 BROOKLYN,63,community_district,307,official_code_match
+2024-01,DEP,Noise,07 MANHATTAN,186,community_district,107,official_code_match
+2024-01,DEP,Noise,07 QUEENS,59,community_district,407,official_code_match
+2024-01,DEP,Noise,08 BRONX,42,community_district,208,official_code_match
+2024-01,DEP,Noise,08 BROOKLYN,79,community_district,308,official_code_match
+2024-01,DEP,Noise,08 MANHATTAN,286,community_district,108,official_code_match
+2024-01,DEP,Noise,08 QUEENS,40,community_district,408,official_code_match
+2024-01,DEP,Noise,09 BRONX,36,community_district,209,official_code_match
+2024-01,DEP,Noise,09 BROOKLYN,70,community_district,309,official_code_match
+2024-01,DEP,Noise,09 MANHATTAN,53,community_district,109,official_code_match
+2024-01,DEP,Noise,09 QUEENS,40,community_district,409,official_code_match
+2024-01,DEP,Noise,10 BRONX,34,community_district,210,official_code_match
+2024-01,DEP,Noise,10 BROOKLYN,62,community_district,310,official_code_match
+2024-01,DEP,Noise,10 MANHATTAN,64,community_district,110,official_code_match
+2024-01,DEP,Noise,10 QUEENS,14,community_district,410,official_code_match
+2024-01,DEP,Noise,11 BRONX,37,community_district,211,official_code_match
+2024-01,DEP,Noise,11 BROOKLYN,32,community_district,311,official_code_match
+2024-01,DEP,Noise,11 MANHATTAN,38,community_district,111,official_code_match
+2024-01,DEP,Noise,11 QUEENS,36,community_district,411,official_code_match
+2024-01,DEP,Noise,12 BRONX,24,community_district,212,official_code_match
+2024-01,DEP,Noise,12 BROOKLYN,20,community_district,312,official_code_match
+2024-01,DEP,Noise,12 MANHATTAN,84,community_district,112,official_code_match
+2024-01,DEP,Noise,12 QUEENS,44,community_district,412,official_code_match
+2024-01,DEP,Noise,13 BROOKLYN,22,community_district,313,official_code_match
+2024-01,DEP,Noise,13 QUEENS,20,community_district,413,official_code_match
+2024-01,DEP,Noise,14 BROOKLYN,52,community_district,314,official_code_match
+2024-01,DEP,Noise,14 QUEENS,32,community_district,414,official_code_match
+2024-01,DEP,Noise,15 BROOKLYN,44,community_district,315,official_code_match
+2024-01,DEP,Noise,16 BROOKLYN,22,community_district,316,official_code_match
+2024-01,DEP,Noise,17 BROOKLYN,31,community_district,317,official_code_match
+2024-01,DEP,Noise,18 BROOKLYN,38,community_district,318,official_code_match
+2024-01,DEP,Noise,55 BROOKLYN,1,joint_interest_area,355,official_code_match
+2024-02,HPD,HEAT/HOT WATER,01 BRONX,469,community_district,201,official_code_match
+2024-02,HPD,HEAT/HOT WATER,01 BROOKLYN,342,community_district,301,official_code_match
+2024-02,HPD,HEAT/HOT WATER,01 MANHATTAN,100,community_district,101,official_code_match
+2024-02,HPD,HEAT/HOT WATER,01 QUEENS,648,community_district,401,official_code_match
+2024-02,HPD,HEAT/HOT WATER,01 STATEN ISLAND,225,community_district,501,official_code_match
+2024-02,HPD,HEAT/HOT WATER,02 BRONX,367,community_district,202,official_code_match
+2024-02,HPD,HEAT/HOT WATER,02 BROOKLYN,183,community_district,302,official_code_match
+2024-02,HPD,HEAT/HOT WATER,02 MANHATTAN,217,community_district,102,official_code_match
+2024-02,HPD,HEAT/HOT WATER,02 QUEENS,343,community_district,402,official_code_match
+2024-02,HPD,HEAT/HOT WATER,02 STATEN ISLAND,55,community_district,502,official_code_match
+2024-02,HPD,HEAT/HOT WATER,03 BRONX,702,community_district,203,official_code_match
+2024-02,HPD,HEAT/HOT WATER,03 BROOKLYN,529,community_district,303,official_code_match
+2024-02,HPD,HEAT/HOT WATER,03 MANHATTAN,312,community_district,103,official_code_match
+2024-02,HPD,HEAT/HOT WATER,03 QUEENS,270,community_district,403,official_code_match
+2024-02,HPD,HEAT/HOT WATER,03 STATEN ISLAND,32,community_district,503,official_code_match
+2024-02,HPD,HEAT/HOT WATER,04 BRONX,1594,community_district,204,official_code_match
+2024-02,HPD,HEAT/HOT WATER,04 BROOKLYN,355,community_district,304,official_code_match
+2024-02,HPD,HEAT/HOT WATER,04 MANHATTAN,245,community_district,104,official_code_match
+2024-02,HPD,HEAT/HOT WATER,04 QUEENS,413,community_district,404,official_code_match
+2024-02,HPD,HEAT/HOT WATER,05 BRONX,1827,community_district,205,official_code_match
+2024-02,HPD,HEAT/HOT WATER,05 BROOKLYN,441,community_district,305,official_code_match
+2024-02,HPD,HEAT/HOT WATER,05 MANHATTAN,105,community_district,105,official_code_match
+2024-02,HPD,HEAT/HOT WATER,05 QUEENS,188,community_district,405,official_code_match
+2024-02,HPD,HEAT/HOT WATER,06 BRONX,1010,community_district,206,official_code_match
+2024-02,HPD,HEAT/HOT WATER,06 BROOKLYN,191,community_district,306,official_code_match
+2024-02,HPD,HEAT/HOT WATER,06 MANHATTAN,351,community_district,106,official_code_match
+2024-02,HPD,HEAT/HOT WATER,06 QUEENS,511,community_district,406,official_code_match
+2024-02,HPD,HEAT/HOT WATER,07 BRONX,1942,community_district,207,official_code_match
+2024-02,HPD,HEAT/HOT WATER,07 BROOKLYN,208,community_district,307,official_code_match
+2024-02,HPD,HEAT/HOT WATER,07 MANHATTAN,520,community_district,107,official_code_match
+2024-02,HPD,HEAT/HOT WATER,07 QUEENS,254,community_district,407,official_code_match
+2024-02,HPD,HEAT/HOT WATER,08 BRONX,808,community_district,208,official_code_match
+2024-02,HPD,HEAT/HOT WATER,08 BROOKLYN,565,community_district,308,official_code_match
+2024-02,HPD,HEAT/HOT WATER,08 MANHATTAN,312,community_district,108,official_code_match
+2024-02,HPD,HEAT/HOT WATER,08 QUEENS,400,community_district,408,official_code_match
+2024-02,HPD,HEAT/HOT WATER,09 BRONX,844,community_district,209,official_code_match
+2024-02,HPD,HEAT/HOT WATER,09 BROOKLYN,808,community_district,309,official_code_match
+2024-02,HPD,HEAT/HOT WATER,09 MANHATTAN,766,community_district,109,official_code_match
+2024-02,HPD,HEAT/HOT WATER,09 QUEENS,248,community_district,409,official_code_match
+2024-02,HPD,HEAT/HOT WATER,10 BRONX,227,community_district,210,official_code_match
+2024-02,HPD,HEAT/HOT WATER,10 BROOKLYN,294,community_district,310,official_code_match
+2024-02,HPD,HEAT/HOT WATER,10 MANHATTAN,1137,community_district,110,official_code_match
+2024-02,HPD,HEAT/HOT WATER,10 QUEENS,115,community_district,410,official_code_match
+2024-02,HPD,HEAT/HOT WATER,11 BRONX,718,community_district,211,official_code_match
+2024-02,HPD,HEAT/HOT WATER,11 BROOKLYN,438,community_district,311,official_code_match
+2024-02,HPD,HEAT/HOT WATER,11 MANHATTAN,443,community_district,111,official_code_match
+2024-02,HPD,HEAT/HOT WATER,11 QUEENS,47,community_district,411,official_code_match
+2024-02,HPD,HEAT/HOT WATER,12 BRONX,1202,community_district,212,official_code_match
+2024-02,HPD,HEAT/HOT WATER,12 BROOKLYN,350,community_district,312,official_code_match
+2024-02,HPD,HEAT/HOT WATER,12 MANHATTAN,1845,community_district,112,official_code_match
+2024-02,HPD,HEAT/HOT WATER,12 QUEENS,425,community_district,412,official_code_match
+2024-02,HPD,HEAT/HOT WATER,13 BROOKLYN,149,community_district,313,official_code_match
+2024-02,HPD,HEAT/HOT WATER,13 QUEENS,136,community_district,413,official_code_match
+2024-02,HPD,HEAT/HOT WATER,14 BROOKLYN,1070,community_district,314,official_code_match
+2024-02,HPD,HEAT/HOT WATER,14 QUEENS,255,community_district,414,official_code_match
+2024-02,HPD,HEAT/HOT WATER,15 BROOKLYN,335,community_district,315,official_code_match
+2024-02,HPD,HEAT/HOT WATER,16 BROOKLYN,359,community_district,316,official_code_match
+2024-02,HPD,HEAT/HOT WATER,17 BROOKLYN,869,community_district,317,official_code_match
+2024-02,HPD,HEAT/HOT WATER,18 BROOKLYN,196,community_district,318,official_code_match
+2024-02,HPD,HEAT/HOT WATER,64 MANHATTAN,1,joint_interest_area,164,official_code_match
+2024-02,HPD,HEAT/HOT WATER,Unspecified QUEENS,5,explicit_unspecified,,not_mappable
+2024-02,DOT,Street Condition,0 Unspecified,11,explicit_unspecified,,not_mappable
+2024-02,DOT,Street Condition,01 BRONX,53,community_district,201,official_code_match
+2024-02,DOT,Street Condition,01 BROOKLYN,150,community_district,301,official_code_match
+2024-02,DOT,Street Condition,01 MANHATTAN,95,community_district,101,official_code_match
+2024-02,DOT,Street Condition,01 QUEENS,146,community_district,401,official_code_match
+2024-02,DOT,Street Condition,01 STATEN ISLAND,238,community_district,501,official_code_match
+2024-02,DOT,Street Condition,02 BRONX,11,community_district,202,official_code_match
+2024-02,DOT,Street Condition,02 BROOKLYN,108,community_district,302,official_code_match
+2024-02,DOT,Street Condition,02 MANHATTAN,58,community_district,102,official_code_match
+2024-02,DOT,Street Condition,02 QUEENS,136,community_district,402,official_code_match
+2024-02,DOT,Street Condition,02 STATEN ISLAND,245,community_district,502,official_code_match
+2024-02,DOT,Street Condition,03 BRONX,18,community_district,203,official_code_match
+2024-02,DOT,Street Condition,03 BROOKLYN,72,community_district,303,official_code_match
+2024-02,DOT,Street Condition,03 MANHATTAN,85,community_district,103,official_code_match
+2024-02,DOT,Street Condition,03 QUEENS,113,community_district,403,official_code_match
+2024-02,DOT,Street Condition,03 STATEN ISLAND,240,community_district,503,official_code_match
+2024-02,DOT,Street Condition,04 BRONX,33,community_district,204,official_code_match
+2024-02,DOT,Street Condition,04 BROOKLYN,33,community_district,304,official_code_match
+2024-02,DOT,Street Condition,04 MANHATTAN,95,community_district,104,official_code_match
+2024-02,DOT,Street Condition,04 QUEENS,44,community_district,404,official_code_match
+2024-02,DOT,Street Condition,05 BRONX,14,community_district,205,official_code_match
+2024-02,DOT,Street Condition,05 BROOKLYN,106,community_district,305,official_code_match
+2024-02,DOT,Street Condition,05 MANHATTAN,91,community_district,105,official_code_match
+2024-02,DOT,Street Condition,05 QUEENS,133,community_district,405,official_code_match
+2024-02,DOT,Street Condition,06 BRONX,25,community_district,206,official_code_match
+2024-02,DOT,Street Condition,06 BROOKLYN,95,community_district,306,official_code_match
+2024-02,DOT,Street Condition,06 MANHATTAN,87,community_district,106,official_code_match
+2024-02,DOT,Street Condition,06 QUEENS,121,community_district,406,official_code_match
+2024-02,DOT,Street Condition,07 BRONX,49,community_district,207,official_code_match
+2024-02,DOT,Street Condition,07 BROOKLYN,130,community_district,307,official_code_match
+2024-02,DOT,Street Condition,07 MANHATTAN,92,community_district,107,official_code_match
+2024-02,DOT,Street Condition,07 QUEENS,243,community_district,407,official_code_match
+2024-02,DOT,Street Condition,08 BRONX,108,community_district,208,official_code_match
+2024-02,DOT,Street Condition,08 BROOKLYN,36,community_district,308,official_code_match
+2024-02,DOT,Street Condition,08 MANHATTAN,209,community_district,108,official_code_match
+2024-02,DOT,Street Condition,08 QUEENS,103,community_district,408,official_code_match
+2024-02,DOT,Street Condition,09 BRONX,71,community_district,209,official_code_match
+2024-02,DOT,Street Condition,09 BROOKLYN,25,community_district,309,official_code_match
+2024-02,DOT,Street Condition,09 MANHATTAN,34,community_district,109,official_code_match
+2024-02,DOT,Street Condition,09 QUEENS,123,community_district,409,official_code_match
+2024-02,DOT,Street Condition,10 BRONX,74,community_district,210,official_code_match
+2024-02,DOT,Street Condition,10 BROOKLYN,69,community_district,310,official_code_match
+2024-02,DOT,Street Condition,10 MANHATTAN,39,community_district,110,official_code_match
+2024-02,DOT,Street Condition,10 QUEENS,144,community_district,410,official_code_match
+2024-02,DOT,Street Condition,11 BRONX,49,community_district,211,official_code_match
+2024-02,DOT,Street Condition,11 BROOKLYN,72,community_district,311,official_code_match
+2024-02,DOT,Street Condition,11 MANHATTAN,35,community_district,111,official_code_match
+2024-02,DOT,Street Condition,11 QUEENS,210,community_district,411,official_code_match
+2024-02,DOT,Street Condition,12 BRONX,74,community_district,212,official_code_match
+2024-02,DOT,Street Condition,12 BROOKLYN,115,community_district,312,official_code_match
+2024-02,DOT,Street Condition,12 MANHATTAN,60,community_district,112,official_code_match
+2024-02,DOT,Street Condition,12 QUEENS,175,community_district,412,official_code_match
+2024-02,DOT,Street Condition,13 BROOKLYN,32,community_district,313,official_code_match
+2024-02,DOT,Street Condition,13 QUEENS,231,community_district,413,official_code_match
+2024-02,DOT,Street Condition,14 BROOKLYN,75,community_district,314,official_code_match
+2024-02,DOT,Street Condition,14 QUEENS,83,community_district,414,official_code_match
+2024-02,DOT,Street Condition,15 BROOKLYN,51,community_district,315,official_code_match
+2024-02,DOT,Street Condition,16 BROOKLYN,43,community_district,316,official_code_match
+2024-02,DOT,Street Condition,17 BROOKLYN,58,community_district,317,official_code_match
+2024-02,DOT,Street Condition,18 BROOKLYN,106,community_district,318,official_code_match
+2024-02,DOT,Street Condition,26 BRONX,1,joint_interest_area,226,official_code_match
+2024-02,DOT,Street Condition,55 BROOKLYN,1,joint_interest_area,355,official_code_match
+2024-02,DOT,Street Condition,64 MANHATTAN,5,joint_interest_area,164,official_code_match
+2024-02,DOT,Street Condition,80 QUEENS,2,joint_interest_area,480,official_code_match
+2024-02,DOT,Street Condition,81 QUEENS,5,joint_interest_area,481,official_code_match
+2024-02,DOT,Street Condition,82 QUEENS,4,joint_interest_area,482,official_code_match
+2024-02,DOT,Street Condition,83 QUEENS,1,joint_interest_area,483,official_code_match
+2024-02,DOT,Street Condition,95 STATEN ISLAND,2,joint_interest_area,595,official_code_match
+2024-02,DOT,Street Condition,Unspecified BRONX,14,explicit_unspecified,,not_mappable
+2024-02,DOT,Street Condition,Unspecified BROOKLYN,45,explicit_unspecified,,not_mappable
+2024-02,DOT,Street Condition,Unspecified MANHATTAN,31,explicit_unspecified,,not_mappable
+2024-02,DOT,Street Condition,Unspecified QUEENS,48,explicit_unspecified,,not_mappable
+2024-02,DOT,Street Condition,Unspecified STATEN ISLAND,6,explicit_unspecified,,not_mappable
+2024-02,DEP,Noise,01 BRONX,38,community_district,201,official_code_match
+2024-02,DEP,Noise,01 BROOKLYN,199,community_district,301,official_code_match
+2024-02,DEP,Noise,01 MANHATTAN,120,community_district,101,official_code_match
+2024-02,DEP,Noise,01 QUEENS,110,community_district,401,official_code_match
+2024-02,DEP,Noise,01 STATEN ISLAND,49,community_district,501,official_code_match
+2024-02,DEP,Noise,02 BRONX,8,community_district,202,official_code_match
+2024-02,DEP,Noise,02 BROOKLYN,245,community_district,302,official_code_match
+2024-02,DEP,Noise,02 MANHATTAN,108,community_district,102,official_code_match
+2024-02,DEP,Noise,02 QUEENS,142,community_district,402,official_code_match
+2024-02,DEP,Noise,02 STATEN ISLAND,44,community_district,502,official_code_match
+2024-02,DEP,Noise,03 BRONX,18,community_district,203,official_code_match
+2024-02,DEP,Noise,03 BROOKLYN,125,community_district,303,official_code_match
+2024-02,DEP,Noise,03 MANHATTAN,147,community_district,103,official_code_match
+2024-02,DEP,Noise,03 QUEENS,41,community_district,403,official_code_match
+2024-02,DEP,Noise,03 STATEN ISLAND,37,community_district,503,official_code_match
+2024-02,DEP,Noise,04 BRONX,26,community_district,204,official_code_match
+2024-02,DEP,Noise,04 BROOKLYN,85,community_district,304,official_code_match
+2024-02,DEP,Noise,04 MANHATTAN,229,community_district,104,official_code_match
+2024-02,DEP,Noise,04 QUEENS,19,community_district,404,official_code_match
+2024-02,DEP,Noise,05 BRONX,19,community_district,205,official_code_match
+2024-02,DEP,Noise,05 BROOKLYN,36,community_district,305,official_code_match
+2024-02,DEP,Noise,05 MANHATTAN,152,community_district,105,official_code_match
+2024-02,DEP,Noise,05 QUEENS,93,community_district,405,official_code_match
+2024-02,DEP,Noise,06 BRONX,24,community_district,206,official_code_match
+2024-02,DEP,Noise,06 BROOKLYN,144,community_district,306,official_code_match
+2024-02,DEP,Noise,06 MANHATTAN,310,community_district,106,official_code_match
+2024-02,DEP,Noise,06 QUEENS,43,community_district,406,official_code_match
+2024-02,DEP,Noise,07 BRONX,37,community_district,207,official_code_match
+2024-02,DEP,Noise,07 BROOKLYN,47,community_district,307,official_code_match
+2024-02,DEP,Noise,07 MANHATTAN,151,community_district,107,official_code_match
+2024-02,DEP,Noise,07 QUEENS,47,community_district,407,official_code_match
+2024-02,DEP,Noise,08 BRONX,65,community_district,208,official_code_match
+2024-02,DEP,Noise,08 BROOKLYN,95,community_district,308,official_code_match
+2024-02,DEP,Noise,08 MANHATTAN,217,community_district,108,official_code_match
+2024-02,DEP,Noise,08 QUEENS,33,community_district,408,official_code_match
+2024-02,DEP,Noise,09 BRONX,35,community_district,209,official_code_match
+2024-02,DEP,Noise,09 BROOKLYN,66,community_district,309,official_code_match
+2024-02,DEP,Noise,09 MANHATTAN,88,community_district,109,official_code_match
+2024-02,DEP,Noise,09 QUEENS,32,community_district,409,official_code_match
+2024-02,DEP,Noise,10 BRONX,36,community_district,210,official_code_match
+2024-02,DEP,Noise,10 BROOKLYN,48,community_district,310,official_code_match
+2024-02,DEP,Noise,10 MANHATTAN,67,community_district,110,official_code_match
+2024-02,DEP,Noise,10 QUEENS,25,community_district,410,official_code_match
+2024-02,DEP,Noise,11 BRONX,39,community_district,211,official_code_match
+2024-02,DEP,Noise,11 BROOKLYN,56,community_district,311,official_code_match
+2024-02,DEP,Noise,11 MANHATTAN,58,community_district,111,official_code_match
+2024-02,DEP,Noise,11 QUEENS,36,community_district,411,official_code_match
+2024-02,DEP,Noise,12 BRONX,31,community_district,212,official_code_match
+2024-02,DEP,Noise,12 BROOKLYN,50,community_district,312,official_code_match
+2024-02,DEP,Noise,12 MANHATTAN,93,community_district,112,official_code_match
+2024-02,DEP,Noise,12 QUEENS,39,community_district,412,official_code_match
+2024-02,DEP,Noise,13 BROOKLYN,30,community_district,313,official_code_match
+2024-02,DEP,Noise,13 QUEENS,29,community_district,413,official_code_match
+2024-02,DEP,Noise,14 BROOKLYN,69,community_district,314,official_code_match
+2024-02,DEP,Noise,14 QUEENS,30,community_district,414,official_code_match
+2024-02,DEP,Noise,15 BROOKLYN,56,community_district,315,official_code_match
+2024-02,DEP,Noise,16 BROOKLYN,24,community_district,316,official_code_match
+2024-02,DEP,Noise,17 BROOKLYN,32,community_district,317,official_code_match
+2024-02,DEP,Noise,18 BROOKLYN,30,community_district,318,official_code_match
+2024-03,HPD,HEAT/HOT WATER,01 BRONX,433,community_district,201,official_code_match
+2024-03,HPD,HEAT/HOT WATER,01 BROOKLYN,262,community_district,301,official_code_match
+2024-03,HPD,HEAT/HOT WATER,01 MANHATTAN,25,community_district,101,official_code_match
+2024-03,HPD,HEAT/HOT WATER,01 QUEENS,1052,community_district,401,official_code_match
+2024-03,HPD,HEAT/HOT WATER,01 STATEN ISLAND,229,community_district,501,official_code_match
+2024-03,HPD,HEAT/HOT WATER,02 BRONX,311,community_district,202,official_code_match
+2024-03,HPD,HEAT/HOT WATER,02 BROOKLYN,151,community_district,302,official_code_match
+2024-03,HPD,HEAT/HOT WATER,02 MANHATTAN,205,community_district,102,official_code_match
+2024-03,HPD,HEAT/HOT WATER,02 QUEENS,190,community_district,402,official_code_match
+2024-03,HPD,HEAT/HOT WATER,02 STATEN ISLAND,21,community_district,502,official_code_match
+2024-03,HPD,HEAT/HOT WATER,03 BRONX,517,community_district,203,official_code_match
+2024-03,HPD,HEAT/HOT WATER,03 BROOKLYN,474,community_district,303,official_code_match
+2024-03,HPD,HEAT/HOT WATER,03 MANHATTAN,254,community_district,103,official_code_match
+2024-03,HPD,HEAT/HOT WATER,03 QUEENS,273,community_district,403,official_code_match
+2024-03,HPD,HEAT/HOT WATER,03 STATEN ISLAND,19,community_district,503,official_code_match
+2024-03,HPD,HEAT/HOT WATER,04 BRONX,1351,community_district,204,official_code_match
+2024-03,HPD,HEAT/HOT WATER,04 BROOKLYN,209,community_district,304,official_code_match
+2024-03,HPD,HEAT/HOT WATER,04 MANHATTAN,207,community_district,104,official_code_match
+2024-03,HPD,HEAT/HOT WATER,04 QUEENS,241,community_district,404,official_code_match
+2024-03,HPD,HEAT/HOT WATER,05 BRONX,1484,community_district,205,official_code_match
+2024-03,HPD,HEAT/HOT WATER,05 BROOKLYN,341,community_district,305,official_code_match
+2024-03,HPD,HEAT/HOT WATER,05 MANHATTAN,64,community_district,105,official_code_match
+2024-03,HPD,HEAT/HOT WATER,05 QUEENS,150,community_district,405,official_code_match
+2024-03,HPD,HEAT/HOT WATER,06 BRONX,711,community_district,206,official_code_match
+2024-03,HPD,HEAT/HOT WATER,06 BROOKLYN,123,community_district,306,official_code_match
+2024-03,HPD,HEAT/HOT WATER,06 MANHATTAN,325,community_district,106,official_code_match
+2024-03,HPD,HEAT/HOT WATER,06 QUEENS,352,community_district,406,official_code_match
+2024-03,HPD,HEAT/HOT WATER,07 BRONX,1329,community_district,207,official_code_match
+2024-03,HPD,HEAT/HOT WATER,07 BROOKLYN,211,community_district,307,official_code_match
+2024-03,HPD,HEAT/HOT WATER,07 MANHATTAN,451,community_district,107,official_code_match
+2024-03,HPD,HEAT/HOT WATER,07 QUEENS,113,community_district,407,official_code_match
+2024-03,HPD,HEAT/HOT WATER,08 BRONX,528,community_district,208,official_code_match
+2024-03,HPD,HEAT/HOT WATER,08 BROOKLYN,434,community_district,308,official_code_match
+2024-03,HPD,HEAT/HOT WATER,08 MANHATTAN,278,community_district,108,official_code_match
+2024-03,HPD,HEAT/HOT WATER,08 QUEENS,235,community_district,408,official_code_match
+2024-03,HPD,HEAT/HOT WATER,09 BRONX,616,community_district,209,official_code_match
+2024-03,HPD,HEAT/HOT WATER,09 BROOKLYN,618,community_district,309,official_code_match
+2024-03,HPD,HEAT/HOT WATER,09 MANHATTAN,848,community_district,109,official_code_match
+2024-03,HPD,HEAT/HOT WATER,09 QUEENS,219,community_district,409,official_code_match
+2024-03,HPD,HEAT/HOT WATER,10 BRONX,225,community_district,210,official_code_match
+2024-03,HPD,HEAT/HOT WATER,10 BROOKLYN,282,community_district,310,official_code_match
+2024-03,HPD,HEAT/HOT WATER,10 MANHATTAN,971,community_district,110,official_code_match
+2024-03,HPD,HEAT/HOT WATER,10 QUEENS,78,community_district,410,official_code_match
+2024-03,HPD,HEAT/HOT WATER,11 BRONX,521,community_district,211,official_code_match
+2024-03,HPD,HEAT/HOT WATER,11 BROOKLYN,277,community_district,311,official_code_match
+2024-03,HPD,HEAT/HOT WATER,11 MANHATTAN,443,community_district,111,official_code_match
+2024-03,HPD,HEAT/HOT WATER,11 QUEENS,37,community_district,411,official_code_match
+2024-03,HPD,HEAT/HOT WATER,12 BRONX,1180,community_district,212,official_code_match
+2024-03,HPD,HEAT/HOT WATER,12 BROOKLYN,304,community_district,312,official_code_match
+2024-03,HPD,HEAT/HOT WATER,12 MANHATTAN,1630,community_district,112,official_code_match
+2024-03,HPD,HEAT/HOT WATER,12 QUEENS,350,community_district,412,official_code_match
+2024-03,HPD,HEAT/HOT WATER,13 BROOKLYN,118,community_district,313,official_code_match
+2024-03,HPD,HEAT/HOT WATER,13 QUEENS,107,community_district,413,official_code_match
+2024-03,HPD,HEAT/HOT WATER,14 BROOKLYN,941,community_district,314,official_code_match
+2024-03,HPD,HEAT/HOT WATER,14 QUEENS,239,community_district,414,official_code_match
+2024-03,HPD,HEAT/HOT WATER,15 BROOKLYN,195,community_district,315,official_code_match
+2024-03,HPD,HEAT/HOT WATER,16 BROOKLYN,251,community_district,316,official_code_match
+2024-03,HPD,HEAT/HOT WATER,17 BROOKLYN,661,community_district,317,official_code_match
+2024-03,HPD,HEAT/HOT WATER,18 BROOKLYN,139,community_district,318,official_code_match
+2024-03,HPD,HEAT/HOT WATER,Unspecified BRONX,1,explicit_unspecified,,not_mappable
+2024-03,HPD,HEAT/HOT WATER,Unspecified QUEENS,1,explicit_unspecified,,not_mappable
+2024-03,DOT,Street Condition,0 Unspecified,25,explicit_unspecified,,not_mappable
+2024-03,DOT,Street Condition,01 BRONX,29,community_district,201,official_code_match
+2024-03,DOT,Street Condition,01 BROOKLYN,198,community_district,301,official_code_match
+2024-03,DOT,Street Condition,01 MANHATTAN,117,community_district,101,official_code_match
+2024-03,DOT,Street Condition,01 QUEENS,146,community_district,401,official_code_match
+2024-03,DOT,Street Condition,01 STATEN ISLAND,291,community_district,501,official_code_match
+2024-03,DOT,Street Condition,02 BRONX,19,community_district,202,official_code_match
+2024-03,DOT,Street Condition,02 BROOKLYN,196,community_district,302,official_code_match
+2024-03,DOT,Street Condition,02 MANHATTAN,94,community_district,102,official_code_match
+2024-03,DOT,Street Condition,02 QUEENS,210,community_district,402,official_code_match
+2024-03,DOT,Street Condition,02 STATEN ISLAND,326,community_district,502,official_code_match
+2024-03,DOT,Street Condition,03 BRONX,35,community_district,203,official_code_match
+2024-03,DOT,Street Condition,03 BROOKLYN,104,community_district,303,official_code_match
+2024-03,DOT,Street Condition,03 MANHATTAN,113,community_district,103,official_code_match
+2024-03,DOT,Street Condition,03 QUEENS,127,community_district,403,official_code_match
+2024-03,DOT,Street Condition,03 STATEN ISLAND,460,community_district,503,official_code_match
+2024-03,DOT,Street Condition,04 BRONX,25,community_district,204,official_code_match
+2024-03,DOT,Street Condition,04 BROOKLYN,42,community_district,304,official_code_match
+2024-03,DOT,Street Condition,04 MANHATTAN,96,community_district,104,official_code_match
+2024-03,DOT,Street Condition,04 QUEENS,94,community_district,404,official_code_match
+2024-03,DOT,Street Condition,05 BRONX,27,community_district,205,official_code_match
+2024-03,DOT,Street Condition,05 BROOKLYN,136,community_district,305,official_code_match
+2024-03,DOT,Street Condition,05 MANHATTAN,171,community_district,105,official_code_match
+2024-03,DOT,Street Condition,05 QUEENS,211,community_district,405,official_code_match
+2024-03,DOT,Street Condition,06 BRONX,38,community_district,206,official_code_match
+2024-03,DOT,Street Condition,06 BROOKLYN,129,community_district,306,official_code_match
+2024-03,DOT,Street Condition,06 MANHATTAN,110,community_district,106,official_code_match
+2024-03,DOT,Street Condition,06 QUEENS,165,community_district,406,official_code_match
+2024-03,DOT,Street Condition,07 BRONX,50,community_district,207,official_code_match
+2024-03,DOT,Street Condition,07 BROOKLYN,128,community_district,307,official_code_match
+2024-03,DOT,Street Condition,07 MANHATTAN,105,community_district,107,official_code_match
+2024-03,DOT,Street Condition,07 QUEENS,341,community_district,407,official_code_match
+2024-03,DOT,Street Condition,08 BRONX,102,community_district,208,official_code_match
+2024-03,DOT,Street Condition,08 BROOKLYN,90,community_district,308,official_code_match
+2024-03,DOT,Street Condition,08 MANHATTAN,223,community_district,108,official_code_match
+2024-03,DOT,Street Condition,08 QUEENS,206,community_district,408,official_code_match
+2024-03,DOT,Street Condition,09 BRONX,65,community_district,209,official_code_match
+2024-03,DOT,Street Condition,09 BROOKLYN,34,community_district,309,official_code_match
+2024-03,DOT,Street Condition,09 MANHATTAN,45,community_district,109,official_code_match
+2024-03,DOT,Street Condition,09 QUEENS,193,community_district,409,official_code_match
+2024-03,DOT,Street Condition,10 BRONX,101,community_district,210,official_code_match
+2024-03,DOT,Street Condition,10 BROOKLYN,79,community_district,310,official_code_match
+2024-03,DOT,Street Condition,10 MANHATTAN,42,community_district,110,official_code_match
+2024-03,DOT,Street Condition,10 QUEENS,193,community_district,410,official_code_match
+2024-03,DOT,Street Condition,11 BRONX,90,community_district,211,official_code_match
+2024-03,DOT,Street Condition,11 BROOKLYN,89,community_district,311,official_code_match
+2024-03,DOT,Street Condition,11 MANHATTAN,81,community_district,111,official_code_match
+2024-03,DOT,Street Condition,11 QUEENS,226,community_district,411,official_code_match
+2024-03,DOT,Street Condition,12 BRONX,86,community_district,212,official_code_match
+2024-03,DOT,Street Condition,12 BROOKLYN,135,community_district,312,official_code_match
+2024-03,DOT,Street Condition,12 MANHATTAN,109,community_district,112,official_code_match
+2024-03,DOT,Street Condition,12 QUEENS,266,community_district,412,official_code_match
+2024-03,DOT,Street Condition,13 BROOKLYN,52,community_district,313,official_code_match
+2024-03,DOT,Street Condition,13 QUEENS,396,community_district,413,official_code_match
+2024-03,DOT,Street Condition,14 BROOKLYN,87,community_district,314,official_code_match
+2024-03,DOT,Street Condition,14 QUEENS,135,community_district,414,official_code_match
+2024-03,DOT,Street Condition,15 BROOKLYN,132,community_district,315,official_code_match
+2024-03,DOT,Street Condition,16 BROOKLYN,30,community_district,316,official_code_match
+2024-03,DOT,Street Condition,17 BROOKLYN,93,community_district,317,official_code_match
+2024-03,DOT,Street Condition,18 BROOKLYN,104,community_district,318,official_code_match
+2024-03,DOT,Street Condition,28 BRONX,6,joint_interest_area,228,official_code_match
+2024-03,DOT,Street Condition,55 BROOKLYN,6,joint_interest_area,355,official_code_match
+2024-03,DOT,Street Condition,64 MANHATTAN,12,joint_interest_area,164,official_code_match
+2024-03,DOT,Street Condition,81 QUEENS,12,joint_interest_area,481,official_code_match
+2024-03,DOT,Street Condition,82 QUEENS,2,joint_interest_area,482,official_code_match
+2024-03,DOT,Street Condition,84 QUEENS,3,joint_interest_area,484,official_code_match
+2024-03,DOT,Street Condition,95 STATEN ISLAND,6,joint_interest_area,595,official_code_match
+2024-03,DOT,Street Condition,Unspecified BRONX,27,explicit_unspecified,,not_mappable
+2024-03,DOT,Street Condition,Unspecified BROOKLYN,60,explicit_unspecified,,not_mappable
+2024-03,DOT,Street Condition,Unspecified MANHATTAN,30,explicit_unspecified,,not_mappable
+2024-03,DOT,Street Condition,Unspecified QUEENS,89,explicit_unspecified,,not_mappable
+2024-03,DOT,Street Condition,Unspecified STATEN ISLAND,7,explicit_unspecified,,not_mappable
+2024-03,DEP,Noise,0 Unspecified,3,explicit_unspecified,,not_mappable
+2024-03,DEP,Noise,01 BRONX,39,community_district,201,official_code_match
+2024-03,DEP,Noise,01 BROOKLYN,174,community_district,301,official_code_match
+2024-03,DEP,Noise,01 MANHATTAN,107,community_district,101,official_code_match
+2024-03,DEP,Noise,01 QUEENS,135,community_district,401,official_code_match
+2024-03,DEP,Noise,01 STATEN ISLAND,55,community_district,501,official_code_match
+2024-03,DEP,Noise,02 BRONX,32,community_district,202,official_code_match
+2024-03,DEP,Noise,02 BROOKLYN,240,community_district,302,official_code_match
+2024-03,DEP,Noise,02 MANHATTAN,193,community_district,102,official_code_match
+2024-03,DEP,Noise,02 QUEENS,109,community_district,402,official_code_match
+2024-03,DEP,Noise,02 STATEN ISLAND,60,community_district,502,official_code_match
+2024-03,DEP,Noise,03 BRONX,34,community_district,203,official_code_match
+2024-03,DEP,Noise,03 BROOKLYN,145,community_district,303,official_code_match
+2024-03,DEP,Noise,03 MANHATTAN,121,community_district,103,official_code_match
+2024-03,DEP,Noise,03 QUEENS,25,community_district,403,official_code_match
+2024-03,DEP,Noise,03 STATEN ISLAND,40,community_district,503,official_code_match
+2024-03,DEP,Noise,04 BRONX,35,community_district,204,official_code_match
+2024-03,DEP,Noise,04 BROOKLYN,94,community_district,304,official_code_match
+2024-03,DEP,Noise,04 MANHATTAN,258,community_district,104,official_code_match
+2024-03,DEP,Noise,04 QUEENS,32,community_district,404,official_code_match
+2024-03,DEP,Noise,05 BRONX,33,community_district,205,official_code_match
+2024-03,DEP,Noise,05 BROOKLYN,43,community_district,305,official_code_match
+2024-03,DEP,Noise,05 MANHATTAN,217,community_district,105,official_code_match
+2024-03,DEP,Noise,05 QUEENS,87,community_district,405,official_code_match
+2024-03,DEP,Noise,06 BRONX,39,community_district,206,official_code_match
+2024-03,DEP,Noise,06 BROOKLYN,117,community_district,306,official_code_match
+2024-03,DEP,Noise,06 MANHATTAN,201,community_district,106,official_code_match
+2024-03,DEP,Noise,06 QUEENS,71,community_district,406,official_code_match
+2024-03,DEP,Noise,07 BRONX,49,community_district,207,official_code_match
+2024-03,DEP,Noise,07 BROOKLYN,76,community_district,307,official_code_match
+2024-03,DEP,Noise,07 MANHATTAN,177,community_district,107,official_code_match
+2024-03,DEP,Noise,07 QUEENS,93,community_district,407,official_code_match
+2024-03,DEP,Noise,08 BRONX,47,community_district,208,official_code_match
+2024-03,DEP,Noise,08 BROOKLYN,79,community_district,308,official_code_match
+2024-03,DEP,Noise,08 MANHATTAN,193,community_district,108,official_code_match
+2024-03,DEP,Noise,08 QUEENS,30,community_district,408,official_code_match
+2024-03,DEP,Noise,09 BRONX,46,community_district,209,official_code_match
+2024-03,DEP,Noise,09 BROOKLYN,74,community_district,309,official_code_match
+2024-03,DEP,Noise,09 MANHATTAN,75,community_district,109,official_code_match
+2024-03,DEP,Noise,09 QUEENS,55,community_district,409,official_code_match
+2024-03,DEP,Noise,10 BRONX,51,community_district,210,official_code_match
+2024-03,DEP,Noise,10 BROOKLYN,36,community_district,310,official_code_match
+2024-03,DEP,Noise,10 MANHATTAN,64,community_district,110,official_code_match
+2024-03,DEP,Noise,10 QUEENS,32,community_district,410,official_code_match
+2024-03,DEP,Noise,11 BRONX,49,community_district,211,official_code_match
+2024-03,DEP,Noise,11 BROOKLYN,59,community_district,311,official_code_match
+2024-03,DEP,Noise,11 MANHATTAN,61,community_district,111,official_code_match
+2024-03,DEP,Noise,11 QUEENS,34,community_district,411,official_code_match
+2024-03,DEP,Noise,12 BRONX,34,community_district,212,official_code_match
+2024-03,DEP,Noise,12 BROOKLYN,75,community_district,312,official_code_match
+2024-03,DEP,Noise,12 MANHATTAN,124,community_district,112,official_code_match
+2024-03,DEP,Noise,12 QUEENS,46,community_district,412,official_code_match
+2024-03,DEP,Noise,13 BROOKLYN,28,community_district,313,official_code_match
+2024-03,DEP,Noise,13 QUEENS,26,community_district,413,official_code_match
+2024-03,DEP,Noise,14 BROOKLYN,90,community_district,314,official_code_match
+2024-03,DEP,Noise,14 QUEENS,51,community_district,414,official_code_match
+2024-03,DEP,Noise,15 BROOKLYN,55,community_district,315,official_code_match
+2024-03,DEP,Noise,16 BROOKLYN,18,community_district,316,official_code_match
+2024-03,DEP,Noise,17 BROOKLYN,46,community_district,317,official_code_match
+2024-03,DEP,Noise,18 BROOKLYN,30,community_district,318,official_code_match
+2024-03,DEP,Noise,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-03,DEP,Noise,Unspecified QUEENS,1,explicit_unspecified,,not_mappable
+2024-04,HPD,HEAT/HOT WATER,01 BRONX,309,community_district,201,official_code_match
+2024-04,HPD,HEAT/HOT WATER,01 BROOKLYN,145,community_district,301,official_code_match
+2024-04,HPD,HEAT/HOT WATER,01 MANHATTAN,12,community_district,101,official_code_match
+2024-04,HPD,HEAT/HOT WATER,01 QUEENS,523,community_district,401,official_code_match
+2024-04,HPD,HEAT/HOT WATER,01 STATEN ISLAND,119,community_district,501,official_code_match
+2024-04,HPD,HEAT/HOT WATER,02 BRONX,155,community_district,202,official_code_match
+2024-04,HPD,HEAT/HOT WATER,02 BROOKLYN,181,community_district,302,official_code_match
+2024-04,HPD,HEAT/HOT WATER,02 MANHATTAN,175,community_district,102,official_code_match
+2024-04,HPD,HEAT/HOT WATER,02 QUEENS,173,community_district,402,official_code_match
+2024-04,HPD,HEAT/HOT WATER,02 STATEN ISLAND,10,community_district,502,official_code_match
+2024-04,HPD,HEAT/HOT WATER,03 BRONX,368,community_district,203,official_code_match
+2024-04,HPD,HEAT/HOT WATER,03 BROOKLYN,280,community_district,303,official_code_match
+2024-04,HPD,HEAT/HOT WATER,03 MANHATTAN,170,community_district,103,official_code_match
+2024-04,HPD,HEAT/HOT WATER,03 QUEENS,164,community_district,403,official_code_match
+2024-04,HPD,HEAT/HOT WATER,03 STATEN ISLAND,12,community_district,503,official_code_match
+2024-04,HPD,HEAT/HOT WATER,04 BRONX,771,community_district,204,official_code_match
+2024-04,HPD,HEAT/HOT WATER,04 BROOKLYN,113,community_district,304,official_code_match
+2024-04,HPD,HEAT/HOT WATER,04 MANHATTAN,117,community_district,104,official_code_match
+2024-04,HPD,HEAT/HOT WATER,04 QUEENS,122,community_district,404,official_code_match
+2024-04,HPD,HEAT/HOT WATER,05 BRONX,916,community_district,205,official_code_match
+2024-04,HPD,HEAT/HOT WATER,05 BROOKLYN,255,community_district,305,official_code_match
+2024-04,HPD,HEAT/HOT WATER,05 MANHATTAN,46,community_district,105,official_code_match
+2024-04,HPD,HEAT/HOT WATER,05 QUEENS,123,community_district,405,official_code_match
+2024-04,HPD,HEAT/HOT WATER,06 BRONX,494,community_district,206,official_code_match
+2024-04,HPD,HEAT/HOT WATER,06 BROOKLYN,187,community_district,306,official_code_match
+2024-04,HPD,HEAT/HOT WATER,06 MANHATTAN,262,community_district,106,official_code_match
+2024-04,HPD,HEAT/HOT WATER,06 QUEENS,283,community_district,406,official_code_match
+2024-04,HPD,HEAT/HOT WATER,07 BRONX,768,community_district,207,official_code_match
+2024-04,HPD,HEAT/HOT WATER,07 BROOKLYN,110,community_district,307,official_code_match
+2024-04,HPD,HEAT/HOT WATER,07 MANHATTAN,293,community_district,107,official_code_match
+2024-04,HPD,HEAT/HOT WATER,07 QUEENS,188,community_district,407,official_code_match
+2024-04,HPD,HEAT/HOT WATER,08 BRONX,308,community_district,208,official_code_match
+2024-04,HPD,HEAT/HOT WATER,08 BROOKLYN,355,community_district,308,official_code_match
+2024-04,HPD,HEAT/HOT WATER,08 MANHATTAN,130,community_district,108,official_code_match
+2024-04,HPD,HEAT/HOT WATER,08 QUEENS,112,community_district,408,official_code_match
+2024-04,HPD,HEAT/HOT WATER,09 BRONX,438,community_district,209,official_code_match
+2024-04,HPD,HEAT/HOT WATER,09 BROOKLYN,456,community_district,309,official_code_match
+2024-04,HPD,HEAT/HOT WATER,09 MANHATTAN,585,community_district,109,official_code_match
+2024-04,HPD,HEAT/HOT WATER,09 QUEENS,121,community_district,409,official_code_match
+2024-04,HPD,HEAT/HOT WATER,10 BRONX,147,community_district,210,official_code_match
+2024-04,HPD,HEAT/HOT WATER,10 BROOKLYN,167,community_district,310,official_code_match
+2024-04,HPD,HEAT/HOT WATER,10 MANHATTAN,716,community_district,110,official_code_match
+2024-04,HPD,HEAT/HOT WATER,10 QUEENS,104,community_district,410,official_code_match
+2024-04,HPD,HEAT/HOT WATER,11 BRONX,415,community_district,211,official_code_match
+2024-04,HPD,HEAT/HOT WATER,11 BROOKLYN,173,community_district,311,official_code_match
+2024-04,HPD,HEAT/HOT WATER,11 MANHATTAN,299,community_district,111,official_code_match
+2024-04,HPD,HEAT/HOT WATER,11 QUEENS,18,community_district,411,official_code_match
+2024-04,HPD,HEAT/HOT WATER,12 BRONX,785,community_district,212,official_code_match
+2024-04,HPD,HEAT/HOT WATER,12 BROOKLYN,212,community_district,312,official_code_match
+2024-04,HPD,HEAT/HOT WATER,12 MANHATTAN,964,community_district,112,official_code_match
+2024-04,HPD,HEAT/HOT WATER,12 QUEENS,183,community_district,412,official_code_match
+2024-04,HPD,HEAT/HOT WATER,13 BROOKLYN,111,community_district,313,official_code_match
+2024-04,HPD,HEAT/HOT WATER,13 QUEENS,67,community_district,413,official_code_match
+2024-04,HPD,HEAT/HOT WATER,14 BROOKLYN,567,community_district,314,official_code_match
+2024-04,HPD,HEAT/HOT WATER,14 QUEENS,131,community_district,414,official_code_match
+2024-04,HPD,HEAT/HOT WATER,15 BROOKLYN,184,community_district,315,official_code_match
+2024-04,HPD,HEAT/HOT WATER,16 BROOKLYN,134,community_district,316,official_code_match
+2024-04,HPD,HEAT/HOT WATER,17 BROOKLYN,386,community_district,317,official_code_match
+2024-04,HPD,HEAT/HOT WATER,18 BROOKLYN,84,community_district,318,official_code_match
+2024-04,HPD,HEAT/HOT WATER,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-04,HPD,HEAT/HOT WATER,Unspecified QUEENS,2,explicit_unspecified,,not_mappable
+2024-04,DOT,Street Condition,0 Unspecified,15,explicit_unspecified,,not_mappable
+2024-04,DOT,Street Condition,01 BRONX,53,community_district,201,official_code_match
+2024-04,DOT,Street Condition,01 BROOKLYN,159,community_district,301,official_code_match
+2024-04,DOT,Street Condition,01 MANHATTAN,162,community_district,101,official_code_match
+2024-04,DOT,Street Condition,01 QUEENS,252,community_district,401,official_code_match
+2024-04,DOT,Street Condition,01 STATEN ISLAND,281,community_district,501,official_code_match
+2024-04,DOT,Street Condition,02 BRONX,30,community_district,202,official_code_match
+2024-04,DOT,Street Condition,02 BROOKLYN,205,community_district,302,official_code_match
+2024-04,DOT,Street Condition,02 MANHATTAN,158,community_district,102,official_code_match
+2024-04,DOT,Street Condition,02 QUEENS,184,community_district,402,official_code_match
+2024-04,DOT,Street Condition,02 STATEN ISLAND,299,community_district,502,official_code_match
+2024-04,DOT,Street Condition,03 BRONX,20,community_district,203,official_code_match
+2024-04,DOT,Street Condition,03 BROOKLYN,89,community_district,303,official_code_match
+2024-04,DOT,Street Condition,03 MANHATTAN,87,community_district,103,official_code_match
+2024-04,DOT,Street Condition,03 QUEENS,184,community_district,403,official_code_match
+2024-04,DOT,Street Condition,03 STATEN ISLAND,399,community_district,503,official_code_match
+2024-04,DOT,Street Condition,04 BRONX,43,community_district,204,official_code_match
+2024-04,DOT,Street Condition,04 BROOKLYN,74,community_district,304,official_code_match
+2024-04,DOT,Street Condition,04 MANHATTAN,151,community_district,104,official_code_match
+2024-04,DOT,Street Condition,04 QUEENS,147,community_district,404,official_code_match
+2024-04,DOT,Street Condition,05 BRONX,26,community_district,205,official_code_match
+2024-04,DOT,Street Condition,05 BROOKLYN,91,community_district,305,official_code_match
+2024-04,DOT,Street Condition,05 MANHATTAN,190,community_district,105,official_code_match
+2024-04,DOT,Street Condition,05 QUEENS,248,community_district,405,official_code_match
+2024-04,DOT,Street Condition,06 BRONX,27,community_district,206,official_code_match
+2024-04,DOT,Street Condition,06 BROOKLYN,99,community_district,306,official_code_match
+2024-04,DOT,Street Condition,06 MANHATTAN,110,community_district,106,official_code_match
+2024-04,DOT,Street Condition,06 QUEENS,128,community_district,406,official_code_match
+2024-04,DOT,Street Condition,07 BRONX,58,community_district,207,official_code_match
+2024-04,DOT,Street Condition,07 BROOKLYN,96,community_district,307,official_code_match
+2024-04,DOT,Street Condition,07 MANHATTAN,134,community_district,107,official_code_match
+2024-04,DOT,Street Condition,07 QUEENS,394,community_district,407,official_code_match
+2024-04,DOT,Street Condition,08 BRONX,118,community_district,208,official_code_match
+2024-04,DOT,Street Condition,08 BROOKLYN,47,community_district,308,official_code_match
+2024-04,DOT,Street Condition,08 MANHATTAN,198,community_district,108,official_code_match
+2024-04,DOT,Street Condition,08 QUEENS,227,community_district,408,official_code_match
+2024-04,DOT,Street Condition,09 BRONX,84,community_district,209,official_code_match
+2024-04,DOT,Street Condition,09 BROOKLYN,28,community_district,309,official_code_match
+2024-04,DOT,Street Condition,09 MANHATTAN,58,community_district,109,official_code_match
+2024-04,DOT,Street Condition,09 QUEENS,256,community_district,409,official_code_match
+2024-04,DOT,Street Condition,10 BRONX,130,community_district,210,official_code_match
+2024-04,DOT,Street Condition,10 BROOKLYN,56,community_district,310,official_code_match
+2024-04,DOT,Street Condition,10 MANHATTAN,44,community_district,110,official_code_match
+2024-04,DOT,Street Condition,10 QUEENS,210,community_district,410,official_code_match
+2024-04,DOT,Street Condition,11 BRONX,65,community_district,211,official_code_match
+2024-04,DOT,Street Condition,11 BROOKLYN,59,community_district,311,official_code_match
+2024-04,DOT,Street Condition,11 MANHATTAN,76,community_district,111,official_code_match
+2024-04,DOT,Street Condition,11 QUEENS,281,community_district,411,official_code_match
+2024-04,DOT,Street Condition,12 BRONX,68,community_district,212,official_code_match
+2024-04,DOT,Street Condition,12 BROOKLYN,145,community_district,312,official_code_match
+2024-04,DOT,Street Condition,12 MANHATTAN,82,community_district,112,official_code_match
+2024-04,DOT,Street Condition,12 QUEENS,317,community_district,412,official_code_match
+2024-04,DOT,Street Condition,13 BROOKLYN,41,community_district,313,official_code_match
+2024-04,DOT,Street Condition,13 QUEENS,437,community_district,413,official_code_match
+2024-04,DOT,Street Condition,14 BROOKLYN,73,community_district,314,official_code_match
+2024-04,DOT,Street Condition,14 QUEENS,141,community_district,414,official_code_match
+2024-04,DOT,Street Condition,15 BROOKLYN,79,community_district,315,official_code_match
+2024-04,DOT,Street Condition,16 BROOKLYN,42,community_district,316,official_code_match
+2024-04,DOT,Street Condition,17 BROOKLYN,54,community_district,317,official_code_match
+2024-04,DOT,Street Condition,18 BROOKLYN,141,community_district,318,official_code_match
+2024-04,DOT,Street Condition,26 BRONX,1,joint_interest_area,226,official_code_match
+2024-04,DOT,Street Condition,28 BRONX,3,joint_interest_area,228,official_code_match
+2024-04,DOT,Street Condition,55 BROOKLYN,4,joint_interest_area,355,official_code_match
+2024-04,DOT,Street Condition,64 MANHATTAN,10,joint_interest_area,164,official_code_match
+2024-04,DOT,Street Condition,82 QUEENS,2,joint_interest_area,482,official_code_match
+2024-04,DOT,Street Condition,83 QUEENS,2,joint_interest_area,483,official_code_match
+2024-04,DOT,Street Condition,84 QUEENS,2,joint_interest_area,484,official_code_match
+2024-04,DOT,Street Condition,95 STATEN ISLAND,1,joint_interest_area,595,official_code_match
+2024-04,DOT,Street Condition,Unspecified BRONX,40,explicit_unspecified,,not_mappable
+2024-04,DOT,Street Condition,Unspecified BROOKLYN,72,explicit_unspecified,,not_mappable
+2024-04,DOT,Street Condition,Unspecified MANHATTAN,27,explicit_unspecified,,not_mappable
+2024-04,DOT,Street Condition,Unspecified QUEENS,104,explicit_unspecified,,not_mappable
+2024-04,DOT,Street Condition,Unspecified STATEN ISLAND,10,explicit_unspecified,,not_mappable
+2024-04,DEP,Noise,01 BRONX,44,community_district,201,official_code_match
+2024-04,DEP,Noise,01 BROOKLYN,259,community_district,301,official_code_match
+2024-04,DEP,Noise,01 MANHATTAN,175,community_district,101,official_code_match
+2024-04,DEP,Noise,01 QUEENS,169,community_district,401,official_code_match
+2024-04,DEP,Noise,01 STATEN ISLAND,79,community_district,501,official_code_match
+2024-04,DEP,Noise,02 BRONX,52,community_district,202,official_code_match
+2024-04,DEP,Noise,02 BROOKLYN,201,community_district,302,official_code_match
+2024-04,DEP,Noise,02 MANHATTAN,150,community_district,102,official_code_match
+2024-04,DEP,Noise,02 QUEENS,88,community_district,402,official_code_match
+2024-04,DEP,Noise,02 STATEN ISLAND,76,community_district,502,official_code_match
+2024-04,DEP,Noise,03 BRONX,34,community_district,203,official_code_match
+2024-04,DEP,Noise,03 BROOKLYN,127,community_district,303,official_code_match
+2024-04,DEP,Noise,03 MANHATTAN,153,community_district,103,official_code_match
+2024-04,DEP,Noise,03 QUEENS,48,community_district,403,official_code_match
+2024-04,DEP,Noise,03 STATEN ISLAND,50,community_district,503,official_code_match
+2024-04,DEP,Noise,04 BRONX,40,community_district,204,official_code_match
+2024-04,DEP,Noise,04 BROOKLYN,101,community_district,304,official_code_match
+2024-04,DEP,Noise,04 MANHATTAN,166,community_district,104,official_code_match
+2024-04,DEP,Noise,04 QUEENS,45,community_district,404,official_code_match
+2024-04,DEP,Noise,05 BRONX,29,community_district,205,official_code_match
+2024-04,DEP,Noise,05 BROOKLYN,43,community_district,305,official_code_match
+2024-04,DEP,Noise,05 MANHATTAN,249,community_district,105,official_code_match
+2024-04,DEP,Noise,05 QUEENS,100,community_district,405,official_code_match
+2024-04,DEP,Noise,06 BRONX,35,community_district,206,official_code_match
+2024-04,DEP,Noise,06 BROOKLYN,164,community_district,306,official_code_match
+2024-04,DEP,Noise,06 MANHATTAN,226,community_district,106,official_code_match
+2024-04,DEP,Noise,06 QUEENS,54,community_district,406,official_code_match
+2024-04,DEP,Noise,07 BRONX,48,community_district,207,official_code_match
+2024-04,DEP,Noise,07 BROOKLYN,73,community_district,307,official_code_match
+2024-04,DEP,Noise,07 MANHATTAN,242,community_district,107,official_code_match
+2024-04,DEP,Noise,07 QUEENS,91,community_district,407,official_code_match
+2024-04,DEP,Noise,08 BRONX,73,community_district,208,official_code_match
+2024-04,DEP,Noise,08 BROOKLYN,103,community_district,308,official_code_match
+2024-04,DEP,Noise,08 MANHATTAN,237,community_district,108,official_code_match
+2024-04,DEP,Noise,08 QUEENS,34,community_district,408,official_code_match
+2024-04,DEP,Noise,09 BRONX,49,community_district,209,official_code_match
+2024-04,DEP,Noise,09 BROOKLYN,84,community_district,309,official_code_match
+2024-04,DEP,Noise,09 MANHATTAN,63,community_district,109,official_code_match
+2024-04,DEP,Noise,09 QUEENS,60,community_district,409,official_code_match
+2024-04,DEP,Noise,10 BRONX,49,community_district,210,official_code_match
+2024-04,DEP,Noise,10 BROOKLYN,61,community_district,310,official_code_match
+2024-04,DEP,Noise,10 MANHATTAN,95,community_district,110,official_code_match
+2024-04,DEP,Noise,10 QUEENS,38,community_district,410,official_code_match
+2024-04,DEP,Noise,11 BRONX,49,community_district,211,official_code_match
+2024-04,DEP,Noise,11 BROOKLYN,57,community_district,311,official_code_match
+2024-04,DEP,Noise,11 MANHATTAN,114,community_district,111,official_code_match
+2024-04,DEP,Noise,11 QUEENS,45,community_district,411,official_code_match
+2024-04,DEP,Noise,12 BRONX,45,community_district,212,official_code_match
+2024-04,DEP,Noise,12 BROOKLYN,56,community_district,312,official_code_match
+2024-04,DEP,Noise,12 MANHATTAN,172,community_district,112,official_code_match
+2024-04,DEP,Noise,12 QUEENS,40,community_district,412,official_code_match
+2024-04,DEP,Noise,13 BROOKLYN,47,community_district,313,official_code_match
+2024-04,DEP,Noise,13 QUEENS,42,community_district,413,official_code_match
+2024-04,DEP,Noise,14 BROOKLYN,113,community_district,314,official_code_match
+2024-04,DEP,Noise,14 QUEENS,38,community_district,414,official_code_match
+2024-04,DEP,Noise,15 BROOKLYN,50,community_district,315,official_code_match
+2024-04,DEP,Noise,16 BROOKLYN,27,community_district,316,official_code_match
+2024-04,DEP,Noise,17 BROOKLYN,32,community_district,317,official_code_match
+2024-04,DEP,Noise,18 BROOKLYN,38,community_district,318,official_code_match
+2024-04,DEP,Noise,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-05,HPD,HEAT/HOT WATER,01 BRONX,123,community_district,201,official_code_match
+2024-05,HPD,HEAT/HOT WATER,01 BROOKLYN,64,community_district,301,official_code_match
+2024-05,HPD,HEAT/HOT WATER,01 MANHATTAN,13,community_district,101,official_code_match
+2024-05,HPD,HEAT/HOT WATER,01 QUEENS,87,community_district,401,official_code_match
+2024-05,HPD,HEAT/HOT WATER,01 STATEN ISLAND,66,community_district,501,official_code_match
+2024-05,HPD,HEAT/HOT WATER,02 BRONX,109,community_district,202,official_code_match
+2024-05,HPD,HEAT/HOT WATER,02 BROOKLYN,63,community_district,302,official_code_match
+2024-05,HPD,HEAT/HOT WATER,02 MANHATTAN,65,community_district,102,official_code_match
+2024-05,HPD,HEAT/HOT WATER,02 QUEENS,44,community_district,402,official_code_match
+2024-05,HPD,HEAT/HOT WATER,02 STATEN ISLAND,11,community_district,502,official_code_match
+2024-05,HPD,HEAT/HOT WATER,03 BRONX,170,community_district,203,official_code_match
+2024-05,HPD,HEAT/HOT WATER,03 BROOKLYN,122,community_district,303,official_code_match
+2024-05,HPD,HEAT/HOT WATER,03 MANHATTAN,143,community_district,103,official_code_match
+2024-05,HPD,HEAT/HOT WATER,03 QUEENS,43,community_district,403,official_code_match
+2024-05,HPD,HEAT/HOT WATER,03 STATEN ISLAND,4,community_district,503,official_code_match
+2024-05,HPD,HEAT/HOT WATER,04 BRONX,292,community_district,204,official_code_match
+2024-05,HPD,HEAT/HOT WATER,04 BROOKLYN,74,community_district,304,official_code_match
+2024-05,HPD,HEAT/HOT WATER,04 MANHATTAN,43,community_district,104,official_code_match
+2024-05,HPD,HEAT/HOT WATER,04 QUEENS,45,community_district,404,official_code_match
+2024-05,HPD,HEAT/HOT WATER,05 BRONX,379,community_district,205,official_code_match
+2024-05,HPD,HEAT/HOT WATER,05 BROOKLYN,139,community_district,305,official_code_match
+2024-05,HPD,HEAT/HOT WATER,05 MANHATTAN,39,community_district,105,official_code_match
+2024-05,HPD,HEAT/HOT WATER,05 QUEENS,71,community_district,405,official_code_match
+2024-05,HPD,HEAT/HOT WATER,06 BRONX,219,community_district,206,official_code_match
+2024-05,HPD,HEAT/HOT WATER,06 BROOKLYN,124,community_district,306,official_code_match
+2024-05,HPD,HEAT/HOT WATER,06 MANHATTAN,100,community_district,106,official_code_match
+2024-05,HPD,HEAT/HOT WATER,06 QUEENS,97,community_district,406,official_code_match
+2024-05,HPD,HEAT/HOT WATER,07 BRONX,238,community_district,207,official_code_match
+2024-05,HPD,HEAT/HOT WATER,07 BROOKLYN,61,community_district,307,official_code_match
+2024-05,HPD,HEAT/HOT WATER,07 MANHATTAN,142,community_district,107,official_code_match
+2024-05,HPD,HEAT/HOT WATER,07 QUEENS,65,community_district,407,official_code_match
+2024-05,HPD,HEAT/HOT WATER,08 BRONX,122,community_district,208,official_code_match
+2024-05,HPD,HEAT/HOT WATER,08 BROOKLYN,121,community_district,308,official_code_match
+2024-05,HPD,HEAT/HOT WATER,08 MANHATTAN,66,community_district,108,official_code_match
+2024-05,HPD,HEAT/HOT WATER,08 QUEENS,53,community_district,408,official_code_match
+2024-05,HPD,HEAT/HOT WATER,09 BRONX,160,community_district,209,official_code_match
+2024-05,HPD,HEAT/HOT WATER,09 BROOKLYN,168,community_district,309,official_code_match
+2024-05,HPD,HEAT/HOT WATER,09 MANHATTAN,344,community_district,109,official_code_match
+2024-05,HPD,HEAT/HOT WATER,09 QUEENS,61,community_district,409,official_code_match
+2024-05,HPD,HEAT/HOT WATER,10 BRONX,50,community_district,210,official_code_match
+2024-05,HPD,HEAT/HOT WATER,10 BROOKLYN,69,community_district,310,official_code_match
+2024-05,HPD,HEAT/HOT WATER,10 MANHATTAN,378,community_district,110,official_code_match
+2024-05,HPD,HEAT/HOT WATER,10 QUEENS,40,community_district,410,official_code_match
+2024-05,HPD,HEAT/HOT WATER,11 BRONX,167,community_district,211,official_code_match
+2024-05,HPD,HEAT/HOT WATER,11 BROOKLYN,76,community_district,311,official_code_match
+2024-05,HPD,HEAT/HOT WATER,11 MANHATTAN,157,community_district,111,official_code_match
+2024-05,HPD,HEAT/HOT WATER,11 QUEENS,14,community_district,411,official_code_match
+2024-05,HPD,HEAT/HOT WATER,12 BRONX,227,community_district,212,official_code_match
+2024-05,HPD,HEAT/HOT WATER,12 BROOKLYN,61,community_district,312,official_code_match
+2024-05,HPD,HEAT/HOT WATER,12 MANHATTAN,430,community_district,112,official_code_match
+2024-05,HPD,HEAT/HOT WATER,12 QUEENS,92,community_district,412,official_code_match
+2024-05,HPD,HEAT/HOT WATER,13 BROOKLYN,58,community_district,313,official_code_match
+2024-05,HPD,HEAT/HOT WATER,13 QUEENS,36,community_district,413,official_code_match
+2024-05,HPD,HEAT/HOT WATER,14 BROOKLYN,208,community_district,314,official_code_match
+2024-05,HPD,HEAT/HOT WATER,14 QUEENS,86,community_district,414,official_code_match
+2024-05,HPD,HEAT/HOT WATER,15 BROOKLYN,59,community_district,315,official_code_match
+2024-05,HPD,HEAT/HOT WATER,16 BROOKLYN,56,community_district,316,official_code_match
+2024-05,HPD,HEAT/HOT WATER,17 BROOKLYN,163,community_district,317,official_code_match
+2024-05,HPD,HEAT/HOT WATER,18 BROOKLYN,43,community_district,318,official_code_match
+2024-05,HPD,HEAT/HOT WATER,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-05,DOT,Street Condition,0 Unspecified,9,explicit_unspecified,,not_mappable
+2024-05,DOT,Street Condition,01 BRONX,25,community_district,201,official_code_match
+2024-05,DOT,Street Condition,01 BROOKLYN,140,community_district,301,official_code_match
+2024-05,DOT,Street Condition,01 MANHATTAN,132,community_district,101,official_code_match
+2024-05,DOT,Street Condition,01 QUEENS,204,community_district,401,official_code_match
+2024-05,DOT,Street Condition,01 STATEN ISLAND,187,community_district,501,official_code_match
+2024-05,DOT,Street Condition,02 BRONX,14,community_district,202,official_code_match
+2024-05,DOT,Street Condition,02 BROOKLYN,150,community_district,302,official_code_match
+2024-05,DOT,Street Condition,02 MANHATTAN,75,community_district,102,official_code_match
+2024-05,DOT,Street Condition,02 QUEENS,153,community_district,402,official_code_match
+2024-05,DOT,Street Condition,02 STATEN ISLAND,204,community_district,502,official_code_match
+2024-05,DOT,Street Condition,03 BRONX,25,community_district,203,official_code_match
+2024-05,DOT,Street Condition,03 BROOKLYN,89,community_district,303,official_code_match
+2024-05,DOT,Street Condition,03 MANHATTAN,82,community_district,103,official_code_match
+2024-05,DOT,Street Condition,03 QUEENS,126,community_district,403,official_code_match
+2024-05,DOT,Street Condition,03 STATEN ISLAND,257,community_district,503,official_code_match
+2024-05,DOT,Street Condition,04 BRONX,33,community_district,204,official_code_match
+2024-05,DOT,Street Condition,04 BROOKLYN,45,community_district,304,official_code_match
+2024-05,DOT,Street Condition,04 MANHATTAN,125,community_district,104,official_code_match
+2024-05,DOT,Street Condition,04 QUEENS,140,community_district,404,official_code_match
+2024-05,DOT,Street Condition,05 BRONX,25,community_district,205,official_code_match
+2024-05,DOT,Street Condition,05 BROOKLYN,90,community_district,305,official_code_match
+2024-05,DOT,Street Condition,05 MANHATTAN,125,community_district,105,official_code_match
+2024-05,DOT,Street Condition,05 QUEENS,206,community_district,405,official_code_match
+2024-05,DOT,Street Condition,06 BRONX,22,community_district,206,official_code_match
+2024-05,DOT,Street Condition,06 BROOKLYN,99,community_district,306,official_code_match
+2024-05,DOT,Street Condition,06 MANHATTAN,103,community_district,106,official_code_match
+2024-05,DOT,Street Condition,06 QUEENS,149,community_district,406,official_code_match
+2024-05,DOT,Street Condition,07 BRONX,48,community_district,207,official_code_match
+2024-05,DOT,Street Condition,07 BROOKLYN,111,community_district,307,official_code_match
+2024-05,DOT,Street Condition,07 MANHATTAN,115,community_district,107,official_code_match
+2024-05,DOT,Street Condition,07 QUEENS,365,community_district,407,official_code_match
+2024-05,DOT,Street Condition,08 BRONX,86,community_district,208,official_code_match
+2024-05,DOT,Street Condition,08 BROOKLYN,57,community_district,308,official_code_match
+2024-05,DOT,Street Condition,08 MANHATTAN,212,community_district,108,official_code_match
+2024-05,DOT,Street Condition,08 QUEENS,162,community_district,408,official_code_match
+2024-05,DOT,Street Condition,09 BRONX,73,community_district,209,official_code_match
+2024-05,DOT,Street Condition,09 BROOKLYN,38,community_district,309,official_code_match
+2024-05,DOT,Street Condition,09 MANHATTAN,41,community_district,109,official_code_match
+2024-05,DOT,Street Condition,09 QUEENS,141,community_district,409,official_code_match
+2024-05,DOT,Street Condition,10 BRONX,109,community_district,210,official_code_match
+2024-05,DOT,Street Condition,10 BROOKLYN,106,community_district,310,official_code_match
+2024-05,DOT,Street Condition,10 MANHATTAN,42,community_district,110,official_code_match
+2024-05,DOT,Street Condition,10 QUEENS,138,community_district,410,official_code_match
+2024-05,DOT,Street Condition,11 BRONX,98,community_district,211,official_code_match
+2024-05,DOT,Street Condition,11 BROOKLYN,107,community_district,311,official_code_match
+2024-05,DOT,Street Condition,11 MANHATTAN,67,community_district,111,official_code_match
+2024-05,DOT,Street Condition,11 QUEENS,246,community_district,411,official_code_match
+2024-05,DOT,Street Condition,12 BRONX,73,community_district,212,official_code_match
+2024-05,DOT,Street Condition,12 BROOKLYN,131,community_district,312,official_code_match
+2024-05,DOT,Street Condition,12 MANHATTAN,57,community_district,112,official_code_match
+2024-05,DOT,Street Condition,12 QUEENS,267,community_district,412,official_code_match
+2024-05,DOT,Street Condition,13 BROOKLYN,86,community_district,313,official_code_match
+2024-05,DOT,Street Condition,13 QUEENS,333,community_district,413,official_code_match
+2024-05,DOT,Street Condition,14 BROOKLYN,64,community_district,314,official_code_match
+2024-05,DOT,Street Condition,14 QUEENS,196,community_district,414,official_code_match
+2024-05,DOT,Street Condition,15 BROOKLYN,92,community_district,315,official_code_match
+2024-05,DOT,Street Condition,16 BROOKLYN,57,community_district,316,official_code_match
+2024-05,DOT,Street Condition,17 BROOKLYN,45,community_district,317,official_code_match
+2024-05,DOT,Street Condition,18 BROOKLYN,107,community_district,318,official_code_match
+2024-05,DOT,Street Condition,28 BRONX,1,joint_interest_area,228,official_code_match
+2024-05,DOT,Street Condition,55 BROOKLYN,8,joint_interest_area,355,official_code_match
+2024-05,DOT,Street Condition,64 MANHATTAN,2,joint_interest_area,164,official_code_match
+2024-05,DOT,Street Condition,81 QUEENS,2,joint_interest_area,481,official_code_match
+2024-05,DOT,Street Condition,83 QUEENS,2,joint_interest_area,483,official_code_match
+2024-05,DOT,Street Condition,95 STATEN ISLAND,3,joint_interest_area,595,official_code_match
+2024-05,DOT,Street Condition,Unspecified BRONX,33,explicit_unspecified,,not_mappable
+2024-05,DOT,Street Condition,Unspecified BROOKLYN,55,explicit_unspecified,,not_mappable
+2024-05,DOT,Street Condition,Unspecified MANHATTAN,32,explicit_unspecified,,not_mappable
+2024-05,DOT,Street Condition,Unspecified QUEENS,100,explicit_unspecified,,not_mappable
+2024-05,DOT,Street Condition,Unspecified STATEN ISLAND,5,explicit_unspecified,,not_mappable
+2024-05,DEP,Noise,0 Unspecified,1,explicit_unspecified,,not_mappable
+2024-05,DEP,Noise,01 BRONX,51,community_district,201,official_code_match
+2024-05,DEP,Noise,01 BROOKLYN,239,community_district,301,official_code_match
+2024-05,DEP,Noise,01 MANHATTAN,140,community_district,101,official_code_match
+2024-05,DEP,Noise,01 QUEENS,211,community_district,401,official_code_match
+2024-05,DEP,Noise,01 STATEN ISLAND,80,community_district,501,official_code_match
+2024-05,DEP,Noise,02 BRONX,49,community_district,202,official_code_match
+2024-05,DEP,Noise,02 BROOKLYN,278,community_district,302,official_code_match
+2024-05,DEP,Noise,02 MANHATTAN,143,community_district,102,official_code_match
+2024-05,DEP,Noise,02 QUEENS,110,community_district,402,official_code_match
+2024-05,DEP,Noise,02 STATEN ISLAND,50,community_district,502,official_code_match
+2024-05,DEP,Noise,03 BRONX,20,community_district,203,official_code_match
+2024-05,DEP,Noise,03 BROOKLYN,140,community_district,303,official_code_match
+2024-05,DEP,Noise,03 MANHATTAN,231,community_district,103,official_code_match
+2024-05,DEP,Noise,03 QUEENS,53,community_district,403,official_code_match
+2024-05,DEP,Noise,03 STATEN ISLAND,49,community_district,503,official_code_match
+2024-05,DEP,Noise,04 BRONX,21,community_district,204,official_code_match
+2024-05,DEP,Noise,04 BROOKLYN,101,community_district,304,official_code_match
+2024-05,DEP,Noise,04 MANHATTAN,222,community_district,104,official_code_match
+2024-05,DEP,Noise,04 QUEENS,33,community_district,404,official_code_match
+2024-05,DEP,Noise,05 BRONX,17,community_district,205,official_code_match
+2024-05,DEP,Noise,05 BROOKLYN,59,community_district,305,official_code_match
+2024-05,DEP,Noise,05 MANHATTAN,155,community_district,105,official_code_match
+2024-05,DEP,Noise,05 QUEENS,108,community_district,405,official_code_match
+2024-05,DEP,Noise,06 BRONX,26,community_district,206,official_code_match
+2024-05,DEP,Noise,06 BROOKLYN,192,community_district,306,official_code_match
+2024-05,DEP,Noise,06 MANHATTAN,163,community_district,106,official_code_match
+2024-05,DEP,Noise,06 QUEENS,80,community_district,406,official_code_match
+2024-05,DEP,Noise,07 BRONX,46,community_district,207,official_code_match
+2024-05,DEP,Noise,07 BROOKLYN,66,community_district,307,official_code_match
+2024-05,DEP,Noise,07 MANHATTAN,253,community_district,107,official_code_match
+2024-05,DEP,Noise,07 QUEENS,106,community_district,407,official_code_match
+2024-05,DEP,Noise,08 BRONX,85,community_district,208,official_code_match
+2024-05,DEP,Noise,08 BROOKLYN,145,community_district,308,official_code_match
+2024-05,DEP,Noise,08 MANHATTAN,266,community_district,108,official_code_match
+2024-05,DEP,Noise,08 QUEENS,38,community_district,408,official_code_match
+2024-05,DEP,Noise,09 BRONX,64,community_district,209,official_code_match
+2024-05,DEP,Noise,09 BROOKLYN,97,community_district,309,official_code_match
+2024-05,DEP,Noise,09 MANHATTAN,79,community_district,109,official_code_match
+2024-05,DEP,Noise,09 QUEENS,87,community_district,409,official_code_match
+2024-05,DEP,Noise,10 BRONX,49,community_district,210,official_code_match
+2024-05,DEP,Noise,10 BROOKLYN,76,community_district,310,official_code_match
+2024-05,DEP,Noise,10 MANHATTAN,113,community_district,110,official_code_match
+2024-05,DEP,Noise,10 QUEENS,41,community_district,410,official_code_match
+2024-05,DEP,Noise,11 BRONX,71,community_district,211,official_code_match
+2024-05,DEP,Noise,11 BROOKLYN,53,community_district,311,official_code_match
+2024-05,DEP,Noise,11 MANHATTAN,146,community_district,111,official_code_match
+2024-05,DEP,Noise,11 QUEENS,52,community_district,411,official_code_match
+2024-05,DEP,Noise,12 BRONX,28,community_district,212,official_code_match
+2024-05,DEP,Noise,12 BROOKLYN,72,community_district,312,official_code_match
+2024-05,DEP,Noise,12 MANHATTAN,143,community_district,112,official_code_match
+2024-05,DEP,Noise,12 QUEENS,49,community_district,412,official_code_match
+2024-05,DEP,Noise,13 BROOKLYN,39,community_district,313,official_code_match
+2024-05,DEP,Noise,13 QUEENS,58,community_district,413,official_code_match
+2024-05,DEP,Noise,14 BROOKLYN,111,community_district,314,official_code_match
+2024-05,DEP,Noise,14 QUEENS,52,community_district,414,official_code_match
+2024-05,DEP,Noise,15 BROOKLYN,49,community_district,315,official_code_match
+2024-05,DEP,Noise,16 BROOKLYN,18,community_district,316,official_code_match
+2024-05,DEP,Noise,17 BROOKLYN,82,community_district,317,official_code_match
+2024-05,DEP,Noise,18 BROOKLYN,46,community_district,318,official_code_match
+2024-05,DEP,Noise,55 BROOKLYN,1,joint_interest_area,355,official_code_match
+2024-05,DEP,Noise,Unspecified QUEENS,1,explicit_unspecified,,not_mappable
+2024-06,HPD,HEAT/HOT WATER,01 BRONX,113,community_district,201,official_code_match
+2024-06,HPD,HEAT/HOT WATER,01 BROOKLYN,97,community_district,301,official_code_match
+2024-06,HPD,HEAT/HOT WATER,01 MANHATTAN,8,community_district,101,official_code_match
+2024-06,HPD,HEAT/HOT WATER,01 QUEENS,40,community_district,401,official_code_match
+2024-06,HPD,HEAT/HOT WATER,01 STATEN ISLAND,28,community_district,501,official_code_match
+2024-06,HPD,HEAT/HOT WATER,02 BRONX,78,community_district,202,official_code_match
+2024-06,HPD,HEAT/HOT WATER,02 BROOKLYN,38,community_district,302,official_code_match
+2024-06,HPD,HEAT/HOT WATER,02 MANHATTAN,17,community_district,102,official_code_match
+2024-06,HPD,HEAT/HOT WATER,02 QUEENS,12,community_district,402,official_code_match
+2024-06,HPD,HEAT/HOT WATER,02 STATEN ISLAND,3,community_district,502,official_code_match
+2024-06,HPD,HEAT/HOT WATER,03 BRONX,90,community_district,203,official_code_match
+2024-06,HPD,HEAT/HOT WATER,03 BROOKLYN,75,community_district,303,official_code_match
+2024-06,HPD,HEAT/HOT WATER,03 MANHATTAN,78,community_district,103,official_code_match
+2024-06,HPD,HEAT/HOT WATER,03 QUEENS,53,community_district,403,official_code_match
+2024-06,HPD,HEAT/HOT WATER,03 STATEN ISLAND,9,community_district,503,official_code_match
+2024-06,HPD,HEAT/HOT WATER,04 BRONX,176,community_district,204,official_code_match
+2024-06,HPD,HEAT/HOT WATER,04 BROOKLYN,54,community_district,304,official_code_match
+2024-06,HPD,HEAT/HOT WATER,04 MANHATTAN,50,community_district,104,official_code_match
+2024-06,HPD,HEAT/HOT WATER,04 QUEENS,22,community_district,404,official_code_match
+2024-06,HPD,HEAT/HOT WATER,05 BRONX,139,community_district,205,official_code_match
+2024-06,HPD,HEAT/HOT WATER,05 BROOKLYN,150,community_district,305,official_code_match
+2024-06,HPD,HEAT/HOT WATER,05 MANHATTAN,15,community_district,105,official_code_match
+2024-06,HPD,HEAT/HOT WATER,05 QUEENS,54,community_district,405,official_code_match
+2024-06,HPD,HEAT/HOT WATER,06 BRONX,125,community_district,206,official_code_match
+2024-06,HPD,HEAT/HOT WATER,06 BROOKLYN,85,community_district,306,official_code_match
+2024-06,HPD,HEAT/HOT WATER,06 MANHATTAN,20,community_district,106,official_code_match
+2024-06,HPD,HEAT/HOT WATER,06 QUEENS,4,community_district,406,official_code_match
+2024-06,HPD,HEAT/HOT WATER,07 BRONX,114,community_district,207,official_code_match
+2024-06,HPD,HEAT/HOT WATER,07 BROOKLYN,43,community_district,307,official_code_match
+2024-06,HPD,HEAT/HOT WATER,07 MANHATTAN,56,community_district,107,official_code_match
+2024-06,HPD,HEAT/HOT WATER,07 QUEENS,19,community_district,407,official_code_match
+2024-06,HPD,HEAT/HOT WATER,08 BRONX,63,community_district,208,official_code_match
+2024-06,HPD,HEAT/HOT WATER,08 BROOKLYN,99,community_district,308,official_code_match
+2024-06,HPD,HEAT/HOT WATER,08 MANHATTAN,31,community_district,108,official_code_match
+2024-06,HPD,HEAT/HOT WATER,08 QUEENS,34,community_district,408,official_code_match
+2024-06,HPD,HEAT/HOT WATER,09 BRONX,96,community_district,209,official_code_match
+2024-06,HPD,HEAT/HOT WATER,09 BROOKLYN,74,community_district,309,official_code_match
+2024-06,HPD,HEAT/HOT WATER,09 MANHATTAN,142,community_district,109,official_code_match
+2024-06,HPD,HEAT/HOT WATER,09 QUEENS,50,community_district,409,official_code_match
+2024-06,HPD,HEAT/HOT WATER,10 BRONX,21,community_district,210,official_code_match
+2024-06,HPD,HEAT/HOT WATER,10 BROOKLYN,13,community_district,310,official_code_match
+2024-06,HPD,HEAT/HOT WATER,10 MANHATTAN,197,community_district,110,official_code_match
+2024-06,HPD,HEAT/HOT WATER,10 QUEENS,17,community_district,410,official_code_match
+2024-06,HPD,HEAT/HOT WATER,11 BRONX,73,community_district,211,official_code_match
+2024-06,HPD,HEAT/HOT WATER,11 BROOKLYN,27,community_district,311,official_code_match
+2024-06,HPD,HEAT/HOT WATER,11 MANHATTAN,105,community_district,111,official_code_match
+2024-06,HPD,HEAT/HOT WATER,11 QUEENS,6,community_district,411,official_code_match
+2024-06,HPD,HEAT/HOT WATER,12 BRONX,96,community_district,212,official_code_match
+2024-06,HPD,HEAT/HOT WATER,12 BROOKLYN,20,community_district,312,official_code_match
+2024-06,HPD,HEAT/HOT WATER,12 MANHATTAN,128,community_district,112,official_code_match
+2024-06,HPD,HEAT/HOT WATER,12 QUEENS,66,community_district,412,official_code_match
+2024-06,HPD,HEAT/HOT WATER,13 BROOKLYN,14,community_district,313,official_code_match
+2024-06,HPD,HEAT/HOT WATER,13 QUEENS,20,community_district,413,official_code_match
+2024-06,HPD,HEAT/HOT WATER,14 BROOKLYN,52,community_district,314,official_code_match
+2024-06,HPD,HEAT/HOT WATER,14 QUEENS,41,community_district,414,official_code_match
+2024-06,HPD,HEAT/HOT WATER,15 BROOKLYN,22,community_district,315,official_code_match
+2024-06,HPD,HEAT/HOT WATER,16 BROOKLYN,61,community_district,316,official_code_match
+2024-06,HPD,HEAT/HOT WATER,17 BROOKLYN,66,community_district,317,official_code_match
+2024-06,HPD,HEAT/HOT WATER,18 BROOKLYN,14,community_district,318,official_code_match
+2024-06,HPD,HEAT/HOT WATER,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-06,DOT,Street Condition,0 Unspecified,13,explicit_unspecified,,not_mappable
+2024-06,DOT,Street Condition,01 BRONX,35,community_district,201,official_code_match
+2024-06,DOT,Street Condition,01 BROOKLYN,212,community_district,301,official_code_match
+2024-06,DOT,Street Condition,01 MANHATTAN,54,community_district,101,official_code_match
+2024-06,DOT,Street Condition,01 QUEENS,144,community_district,401,official_code_match
+2024-06,DOT,Street Condition,01 STATEN ISLAND,154,community_district,501,official_code_match
+2024-06,DOT,Street Condition,02 BRONX,14,community_district,202,official_code_match
+2024-06,DOT,Street Condition,02 BROOKLYN,137,community_district,302,official_code_match
+2024-06,DOT,Street Condition,02 MANHATTAN,96,community_district,102,official_code_match
+2024-06,DOT,Street Condition,02 QUEENS,108,community_district,402,official_code_match
+2024-06,DOT,Street Condition,02 STATEN ISLAND,182,community_district,502,official_code_match
+2024-06,DOT,Street Condition,03 BRONX,21,community_district,203,official_code_match
+2024-06,DOT,Street Condition,03 BROOKLYN,82,community_district,303,official_code_match
+2024-06,DOT,Street Condition,03 MANHATTAN,79,community_district,103,official_code_match
+2024-06,DOT,Street Condition,03 QUEENS,111,community_district,403,official_code_match
+2024-06,DOT,Street Condition,03 STATEN ISLAND,225,community_district,503,official_code_match
+2024-06,DOT,Street Condition,04 BRONX,53,community_district,204,official_code_match
+2024-06,DOT,Street Condition,04 BROOKLYN,73,community_district,304,official_code_match
+2024-06,DOT,Street Condition,04 MANHATTAN,73,community_district,104,official_code_match
+2024-06,DOT,Street Condition,04 QUEENS,121,community_district,404,official_code_match
+2024-06,DOT,Street Condition,05 BRONX,35,community_district,205,official_code_match
+2024-06,DOT,Street Condition,05 BROOKLYN,61,community_district,305,official_code_match
+2024-06,DOT,Street Condition,05 MANHATTAN,147,community_district,105,official_code_match
+2024-06,DOT,Street Condition,05 QUEENS,204,community_district,405,official_code_match
+2024-06,DOT,Street Condition,06 BRONX,38,community_district,206,official_code_match
+2024-06,DOT,Street Condition,06 BROOKLYN,182,community_district,306,official_code_match
+2024-06,DOT,Street Condition,06 MANHATTAN,111,community_district,106,official_code_match
+2024-06,DOT,Street Condition,06 QUEENS,116,community_district,406,official_code_match
+2024-06,DOT,Street Condition,07 BRONX,42,community_district,207,official_code_match
+2024-06,DOT,Street Condition,07 BROOKLYN,111,community_district,307,official_code_match
+2024-06,DOT,Street Condition,07 MANHATTAN,82,community_district,107,official_code_match
+2024-06,DOT,Street Condition,07 QUEENS,257,community_district,407,official_code_match
+2024-06,DOT,Street Condition,08 BRONX,133,community_district,208,official_code_match
+2024-06,DOT,Street Condition,08 BROOKLYN,81,community_district,308,official_code_match
+2024-06,DOT,Street Condition,08 MANHATTAN,158,community_district,108,official_code_match
+2024-06,DOT,Street Condition,08 QUEENS,181,community_district,408,official_code_match
+2024-06,DOT,Street Condition,09 BRONX,64,community_district,209,official_code_match
+2024-06,DOT,Street Condition,09 BROOKLYN,53,community_district,309,official_code_match
+2024-06,DOT,Street Condition,09 MANHATTAN,23,community_district,109,official_code_match
+2024-06,DOT,Street Condition,09 QUEENS,101,community_district,409,official_code_match
+2024-06,DOT,Street Condition,10 BRONX,136,community_district,210,official_code_match
+2024-06,DOT,Street Condition,10 BROOKLYN,108,community_district,310,official_code_match
+2024-06,DOT,Street Condition,10 MANHATTAN,20,community_district,110,official_code_match
+2024-06,DOT,Street Condition,10 QUEENS,169,community_district,410,official_code_match
+2024-06,DOT,Street Condition,11 BRONX,100,community_district,211,official_code_match
+2024-06,DOT,Street Condition,11 BROOKLYN,104,community_district,311,official_code_match
+2024-06,DOT,Street Condition,11 MANHATTAN,95,community_district,111,official_code_match
+2024-06,DOT,Street Condition,11 QUEENS,193,community_district,411,official_code_match
+2024-06,DOT,Street Condition,12 BRONX,71,community_district,212,official_code_match
+2024-06,DOT,Street Condition,12 BROOKLYN,113,community_district,312,official_code_match
+2024-06,DOT,Street Condition,12 MANHATTAN,52,community_district,112,official_code_match
+2024-06,DOT,Street Condition,12 QUEENS,297,community_district,412,official_code_match
+2024-06,DOT,Street Condition,13 BROOKLYN,51,community_district,313,official_code_match
+2024-06,DOT,Street Condition,13 QUEENS,271,community_district,413,official_code_match
+2024-06,DOT,Street Condition,14 BROOKLYN,53,community_district,314,official_code_match
+2024-06,DOT,Street Condition,14 QUEENS,110,community_district,414,official_code_match
+2024-06,DOT,Street Condition,15 BROOKLYN,79,community_district,315,official_code_match
+2024-06,DOT,Street Condition,16 BROOKLYN,20,community_district,316,official_code_match
+2024-06,DOT,Street Condition,17 BROOKLYN,79,community_district,317,official_code_match
+2024-06,DOT,Street Condition,18 BROOKLYN,157,community_district,318,official_code_match
+2024-06,DOT,Street Condition,26 BRONX,1,joint_interest_area,226,official_code_match
+2024-06,DOT,Street Condition,28 BRONX,3,joint_interest_area,228,official_code_match
+2024-06,DOT,Street Condition,55 BROOKLYN,1,joint_interest_area,355,official_code_match
+2024-06,DOT,Street Condition,64 MANHATTAN,2,joint_interest_area,164,official_code_match
+2024-06,DOT,Street Condition,80 QUEENS,1,joint_interest_area,480,official_code_match
+2024-06,DOT,Street Condition,81 QUEENS,15,joint_interest_area,481,official_code_match
+2024-06,DOT,Street Condition,83 QUEENS,1,joint_interest_area,483,official_code_match
+2024-06,DOT,Street Condition,95 STATEN ISLAND,8,joint_interest_area,595,official_code_match
+2024-06,DOT,Street Condition,Unspecified BRONX,25,explicit_unspecified,,not_mappable
+2024-06,DOT,Street Condition,Unspecified BROOKLYN,137,explicit_unspecified,,not_mappable
+2024-06,DOT,Street Condition,Unspecified MANHATTAN,27,explicit_unspecified,,not_mappable
+2024-06,DOT,Street Condition,Unspecified QUEENS,74,explicit_unspecified,,not_mappable
+2024-06,DOT,Street Condition,Unspecified STATEN ISLAND,7,explicit_unspecified,,not_mappable
+2024-06,DEP,Noise,01 BRONX,15,community_district,201,official_code_match
+2024-06,DEP,Noise,01 BROOKLYN,177,community_district,301,official_code_match
+2024-06,DEP,Noise,01 MANHATTAN,98,community_district,101,official_code_match
+2024-06,DEP,Noise,01 QUEENS,129,community_district,401,official_code_match
+2024-06,DEP,Noise,01 STATEN ISLAND,66,community_district,501,official_code_match
+2024-06,DEP,Noise,02 BRONX,7,community_district,202,official_code_match
+2024-06,DEP,Noise,02 BROOKLYN,178,community_district,302,official_code_match
+2024-06,DEP,Noise,02 MANHATTAN,119,community_district,102,official_code_match
+2024-06,DEP,Noise,02 QUEENS,91,community_district,402,official_code_match
+2024-06,DEP,Noise,02 STATEN ISLAND,38,community_district,502,official_code_match
+2024-06,DEP,Noise,03 BRONX,20,community_district,203,official_code_match
+2024-06,DEP,Noise,03 BROOKLYN,141,community_district,303,official_code_match
+2024-06,DEP,Noise,03 MANHATTAN,118,community_district,103,official_code_match
+2024-06,DEP,Noise,03 QUEENS,46,community_district,403,official_code_match
+2024-06,DEP,Noise,03 STATEN ISLAND,38,community_district,503,official_code_match
+2024-06,DEP,Noise,04 BRONX,23,community_district,204,official_code_match
+2024-06,DEP,Noise,04 BROOKLYN,90,community_district,304,official_code_match
+2024-06,DEP,Noise,04 MANHATTAN,112,community_district,104,official_code_match
+2024-06,DEP,Noise,04 QUEENS,20,community_district,404,official_code_match
+2024-06,DEP,Noise,05 BRONX,12,community_district,205,official_code_match
+2024-06,DEP,Noise,05 BROOKLYN,44,community_district,305,official_code_match
+2024-06,DEP,Noise,05 MANHATTAN,112,community_district,105,official_code_match
+2024-06,DEP,Noise,05 QUEENS,82,community_district,405,official_code_match
+2024-06,DEP,Noise,06 BRONX,21,community_district,206,official_code_match
+2024-06,DEP,Noise,06 BROOKLYN,128,community_district,306,official_code_match
+2024-06,DEP,Noise,06 MANHATTAN,155,community_district,106,official_code_match
+2024-06,DEP,Noise,06 QUEENS,59,community_district,406,official_code_match
+2024-06,DEP,Noise,07 BRONX,28,community_district,207,official_code_match
+2024-06,DEP,Noise,07 BROOKLYN,59,community_district,307,official_code_match
+2024-06,DEP,Noise,07 MANHATTAN,164,community_district,107,official_code_match
+2024-06,DEP,Noise,07 QUEENS,94,community_district,407,official_code_match
+2024-06,DEP,Noise,08 BRONX,56,community_district,208,official_code_match
+2024-06,DEP,Noise,08 BROOKLYN,84,community_district,308,official_code_match
+2024-06,DEP,Noise,08 MANHATTAN,168,community_district,108,official_code_match
+2024-06,DEP,Noise,08 QUEENS,23,community_district,408,official_code_match
+2024-06,DEP,Noise,09 BRONX,41,community_district,209,official_code_match
+2024-06,DEP,Noise,09 BROOKLYN,48,community_district,309,official_code_match
+2024-06,DEP,Noise,09 MANHATTAN,59,community_district,109,official_code_match
+2024-06,DEP,Noise,09 QUEENS,55,community_district,409,official_code_match
+2024-06,DEP,Noise,10 BRONX,49,community_district,210,official_code_match
+2024-06,DEP,Noise,10 BROOKLYN,43,community_district,310,official_code_match
+2024-06,DEP,Noise,10 MANHATTAN,84,community_district,110,official_code_match
+2024-06,DEP,Noise,10 QUEENS,31,community_district,410,official_code_match
+2024-06,DEP,Noise,11 BRONX,63,community_district,211,official_code_match
+2024-06,DEP,Noise,11 BROOKLYN,50,community_district,311,official_code_match
+2024-06,DEP,Noise,11 MANHATTAN,70,community_district,111,official_code_match
+2024-06,DEP,Noise,11 QUEENS,39,community_district,411,official_code_match
+2024-06,DEP,Noise,12 BRONX,37,community_district,212,official_code_match
+2024-06,DEP,Noise,12 BROOKLYN,57,community_district,312,official_code_match
+2024-06,DEP,Noise,12 MANHATTAN,56,community_district,112,official_code_match
+2024-06,DEP,Noise,12 QUEENS,32,community_district,412,official_code_match
+2024-06,DEP,Noise,13 BROOKLYN,38,community_district,313,official_code_match
+2024-06,DEP,Noise,13 QUEENS,63,community_district,413,official_code_match
+2024-06,DEP,Noise,14 BROOKLYN,80,community_district,314,official_code_match
+2024-06,DEP,Noise,14 QUEENS,49,community_district,414,official_code_match
+2024-06,DEP,Noise,15 BROOKLYN,41,community_district,315,official_code_match
+2024-06,DEP,Noise,16 BROOKLYN,24,community_district,316,official_code_match
+2024-06,DEP,Noise,17 BROOKLYN,61,community_district,317,official_code_match
+2024-06,DEP,Noise,18 BROOKLYN,41,community_district,318,official_code_match
+2024-06,DEP,Noise,Unspecified BROOKLYN,1,explicit_unspecified,,not_mappable
+2024-07,HPD,HEAT/HOT WATER,01 BRONX,87,community_district,201,official_code_match
+2024-07,HPD,HEAT/HOT WATER,01 BROOKLYN,60,community_district,301,official_code_match
+2024-07,HPD,HEAT/HOT WATER,01 MANHATTAN,5,community_district,101,official_code_match
+2024-07,HPD,HEAT/HOT WATER,01 QUEENS,40,community_district,401,official_code_match
+2024-07,HPD,HEAT/HOT WATER,01 STATEN ISLAND,69,community_district,501,official_code_match
+2024-07,HPD,HEAT/HOT WATER,02 BRONX,59,community_district,202,official_code_match
+2024-07,HPD,HEAT/HOT WATER,02 BROOKLYN,21,community_district,302,official_code_match
+2024-07,HPD,HEAT/HOT WATER,02 MANHATTAN,16,community_district,102,official_code_match
+2024-07,HPD,HEAT/HOT WATER,02 QUEENS,11,community_district,402,official_code_match
+2024-07,HPD,HEAT/HOT WATER,02 STATEN ISLAND,3,community_district,502,official_code_match
+2024-07,HPD,HEAT/HOT WATER,03 BRONX,112,community_district,203,official_code_match
+2024-07,HPD,HEAT/HOT WATER,03 BROOKLYN,55,community_district,303,official_code_match
+2024-07,HPD,HEAT/HOT WATER,03 MANHATTAN,44,community_district,103,official_code_match
+2024-07,HPD,HEAT/HOT WATER,03 QUEENS,61,community_district,403,official_code_match
+2024-07,HPD,HEAT/HOT WATER,03 STATEN ISLAND,9,community_district,503,official_code_match
+2024-07,HPD,HEAT/HOT WATER,04 BRONX,224,community_district,204,official_code_match
+2024-07,HPD,HEAT/HOT WATER,04 BROOKLYN,36,community_district,304,official_code_match
+2024-07,HPD,HEAT/HOT WATER,04 MANHATTAN,40,community_district,104,official_code_match
+2024-07,HPD,HEAT/HOT WATER,04 QUEENS,17,community_district,404,official_code_match
+2024-07,HPD,HEAT/HOT WATER,05 BRONX,123,community_district,205,official_code_match
+2024-07,HPD,HEAT/HOT WATER,05 BROOKLYN,102,community_district,305,official_code_match
+2024-07,HPD,HEAT/HOT WATER,05 MANHATTAN,22,community_district,105,official_code_match
+2024-07,HPD,HEAT/HOT WATER,05 QUEENS,88,community_district,405,official_code_match
+2024-07,HPD,HEAT/HOT WATER,06 BRONX,80,community_district,206,official_code_match
+2024-07,HPD,HEAT/HOT WATER,06 BROOKLYN,158,community_district,306,official_code_match
+2024-07,HPD,HEAT/HOT WATER,06 MANHATTAN,77,community_district,106,official_code_match
+2024-07,HPD,HEAT/HOT WATER,06 QUEENS,9,community_district,406,official_code_match
+2024-07,HPD,HEAT/HOT WATER,07 BRONX,86,community_district,207,official_code_match
+2024-07,HPD,HEAT/HOT WATER,07 BROOKLYN,46,community_district,307,official_code_match
+2024-07,HPD,HEAT/HOT WATER,07 MANHATTAN,40,community_district,107,official_code_match
+2024-07,HPD,HEAT/HOT WATER,07 QUEENS,24,community_district,407,official_code_match
+2024-07,HPD,HEAT/HOT WATER,08 BRONX,81,community_district,208,official_code_match
+2024-07,HPD,HEAT/HOT WATER,08 BROOKLYN,103,community_district,308,official_code_match
+2024-07,HPD,HEAT/HOT WATER,08 MANHATTAN,35,community_district,108,official_code_match
+2024-07,HPD,HEAT/HOT WATER,08 QUEENS,22,community_district,408,official_code_match
+2024-07,HPD,HEAT/HOT WATER,09 BRONX,66,community_district,209,official_code_match
+2024-07,HPD,HEAT/HOT WATER,09 BROOKLYN,36,community_district,309,official_code_match
+2024-07,HPD,HEAT/HOT WATER,09 MANHATTAN,94,community_district,109,official_code_match
+2024-07,HPD,HEAT/HOT WATER,09 QUEENS,24,community_district,409,official_code_match
+2024-07,HPD,HEAT/HOT WATER,10 BRONX,21,community_district,210,official_code_match
+2024-07,HPD,HEAT/HOT WATER,10 BROOKLYN,41,community_district,310,official_code_match
+2024-07,HPD,HEAT/HOT WATER,10 MANHATTAN,111,community_district,110,official_code_match
+2024-07,HPD,HEAT/HOT WATER,10 QUEENS,20,community_district,410,official_code_match
+2024-07,HPD,HEAT/HOT WATER,11 BRONX,33,community_district,211,official_code_match
+2024-07,HPD,HEAT/HOT WATER,11 BROOKLYN,15,community_district,311,official_code_match
+2024-07,HPD,HEAT/HOT WATER,11 MANHATTAN,273,community_district,111,official_code_match
+2024-07,HPD,HEAT/HOT WATER,12 BRONX,92,community_district,212,official_code_match
+2024-07,HPD,HEAT/HOT WATER,12 BROOKLYN,16,community_district,312,official_code_match
+2024-07,HPD,HEAT/HOT WATER,12 MANHATTAN,154,community_district,112,official_code_match
+2024-07,HPD,HEAT/HOT WATER,12 QUEENS,35,community_district,412,official_code_match
+2024-07,HPD,HEAT/HOT WATER,13 BROOKLYN,11,community_district,313,official_code_match
+2024-07,HPD,HEAT/HOT WATER,13 QUEENS,15,community_district,413,official_code_match
+2024-07,HPD,HEAT/HOT WATER,14 BROOKLYN,66,community_district,314,official_code_match
+2024-07,HPD,HEAT/HOT WATER,14 QUEENS,31,community_district,414,official_code_match
+2024-07,HPD,HEAT/HOT WATER,15 BROOKLYN,19,community_district,315,official_code_match
+2024-07,HPD,HEAT/HOT WATER,16 BROOKLYN,29,community_district,316,official_code_match
+2024-07,HPD,HEAT/HOT WATER,17 BROOKLYN,97,community_district,317,official_code_match
+2024-07,HPD,HEAT/HOT WATER,18 BROOKLYN,15,community_district,318,official_code_match
+2024-07,DOT,Street Condition,0 Unspecified,7,explicit_unspecified,,not_mappable
+2024-07,DOT,Street Condition,01 BRONX,32,community_district,201,official_code_match
+2024-07,DOT,Street Condition,01 BROOKLYN,191,community_district,301,official_code_match
+2024-07,DOT,Street Condition,01 MANHATTAN,57,community_district,101,official_code_match
+2024-07,DOT,Street Condition,01 QUEENS,172,community_district,401,official_code_match
+2024-07,DOT,Street Condition,01 STATEN ISLAND,146,community_district,501,official_code_match
+2024-07,DOT,Street Condition,02 BRONX,17,community_district,202,official_code_match
+2024-07,DOT,Street Condition,02 BROOKLYN,127,community_district,302,official_code_match
+2024-07,DOT,Street Condition,02 MANHATTAN,111,community_district,102,official_code_match
+2024-07,DOT,Street Condition,02 QUEENS,149,community_district,402,official_code_match
+2024-07,DOT,Street Condition,02 STATEN ISLAND,121,community_district,502,official_code_match
+2024-07,DOT,Street Condition,03 BRONX,22,community_district,203,official_code_match
+2024-07,DOT,Street Condition,03 BROOKLYN,86,community_district,303,official_code_match
+2024-07,DOT,Street Condition,03 MANHATTAN,91,community_district,103,official_code_match
+2024-07,DOT,Street Condition,03 QUEENS,92,community_district,403,official_code_match
+2024-07,DOT,Street Condition,03 STATEN ISLAND,195,community_district,503,official_code_match
+2024-07,DOT,Street Condition,04 BRONX,56,community_district,204,official_code_match
+2024-07,DOT,Street Condition,04 BROOKLYN,54,community_district,304,official_code_match
+2024-07,DOT,Street Condition,04 MANHATTAN,74,community_district,104,official_code_match
+2024-07,DOT,Street Condition,04 QUEENS,73,community_district,404,official_code_match
+2024-07,DOT,Street Condition,05 BRONX,17,community_district,205,official_code_match
+2024-07,DOT,Street Condition,05 BROOKLYN,89,community_district,305,official_code_match
+2024-07,DOT,Street Condition,05 MANHATTAN,106,community_district,105,official_code_match
+2024-07,DOT,Street Condition,05 QUEENS,140,community_district,405,official_code_match
+2024-07,DOT,Street Condition,06 BRONX,25,community_district,206,official_code_match
+2024-07,DOT,Street Condition,06 BROOKLYN,94,community_district,306,official_code_match
+2024-07,DOT,Street Condition,06 MANHATTAN,127,community_district,106,official_code_match
+2024-07,DOT,Street Condition,06 QUEENS,90,community_district,406,official_code_match
+2024-07,DOT,Street Condition,07 BRONX,38,community_district,207,official_code_match
+2024-07,DOT,Street Condition,07 BROOKLYN,89,community_district,307,official_code_match
+2024-07,DOT,Street Condition,07 MANHATTAN,90,community_district,107,official_code_match
+2024-07,DOT,Street Condition,07 QUEENS,193,community_district,407,official_code_match
+2024-07,DOT,Street Condition,08 BRONX,71,community_district,208,official_code_match
+2024-07,DOT,Street Condition,08 BROOKLYN,67,community_district,308,official_code_match
+2024-07,DOT,Street Condition,08 MANHATTAN,163,community_district,108,official_code_match
+2024-07,DOT,Street Condition,08 QUEENS,135,community_district,408,official_code_match
+2024-07,DOT,Street Condition,09 BRONX,33,community_district,209,official_code_match
+2024-07,DOT,Street Condition,09 BROOKLYN,35,community_district,309,official_code_match
+2024-07,DOT,Street Condition,09 MANHATTAN,22,community_district,109,official_code_match
+2024-07,DOT,Street Condition,09 QUEENS,135,community_district,409,official_code_match
+2024-07,DOT,Street Condition,10 BRONX,103,community_district,210,official_code_match
+2024-07,DOT,Street Condition,10 BROOKLYN,163,community_district,310,official_code_match
+2024-07,DOT,Street Condition,10 MANHATTAN,38,community_district,110,official_code_match
+2024-07,DOT,Street Condition,10 QUEENS,163,community_district,410,official_code_match
+2024-07,DOT,Street Condition,11 BRONX,61,community_district,211,official_code_match
+2024-07,DOT,Street Condition,11 BROOKLYN,65,community_district,311,official_code_match
+2024-07,DOT,Street Condition,11 MANHATTAN,49,community_district,111,official_code_match
+2024-07,DOT,Street Condition,11 QUEENS,181,community_district,411,official_code_match
+2024-07,DOT,Street Condition,12 BRONX,63,community_district,212,official_code_match
+2024-07,DOT,Street Condition,12 BROOKLYN,170,community_district,312,official_code_match
+2024-07,DOT,Street Condition,12 MANHATTAN,36,community_district,112,official_code_match
+2024-07,DOT,Street Condition,12 QUEENS,199,community_district,412,official_code_match
+2024-07,DOT,Street Condition,13 BROOKLYN,44,community_district,313,official_code_match
+2024-07,DOT,Street Condition,13 QUEENS,251,community_district,413,official_code_match
+2024-07,DOT,Street Condition,14 BROOKLYN,90,community_district,314,official_code_match
+2024-07,DOT,Street Condition,14 QUEENS,130,community_district,414,official_code_match
+2024-07,DOT,Street Condition,15 BROOKLYN,91,community_district,315,official_code_match
+2024-07,DOT,Street Condition,16 BROOKLYN,39,community_district,316,official_code_match
+2024-07,DOT,Street Condition,17 BROOKLYN,54,community_district,317,official_code_match
+2024-07,DOT,Street Condition,18 BROOKLYN,160,community_district,318,official_code_match
+2024-07,DOT,Street Condition,27 BRONX,1,joint_interest_area,227,official_code_match
+2024-07,DOT,Street Condition,28 BRONX,4,joint_interest_area,228,official_code_match
+2024-07,DOT,Street Condition,83 QUEENS,1,joint_interest_area,483,official_code_match
+2024-07,DOT,Street Condition,95 STATEN ISLAND,8,joint_interest_area,595,official_code_match
+2024-07,DOT,Street Condition,Unspecified BRONX,13,explicit_unspecified,,not_mappable
+2024-07,DOT,Street Condition,Unspecified BROOKLYN,195,explicit_unspecified,,not_mappable
+2024-07,DOT,Street Condition,Unspecified MANHATTAN,24,explicit_unspecified,,not_mappable
+2024-07,DOT,Street Condition,Unspecified QUEENS,52,explicit_unspecified,,not_mappable
+2024-07,DOT,Street Condition,Unspecified STATEN ISLAND,11,explicit_unspecified,,not_mappable
+2024-07,DEP,Noise,01 BRONX,29,community_district,201,official_code_match
+2024-07,DEP,Noise,01 BROOKLYN,187,community_district,301,official_code_match
+2024-07,DEP,Noise,01 MANHATTAN,74,community_district,101,official_code_match
+2024-07,DEP,Noise,01 QUEENS,88,community_district,401,official_code_match
+2024-07,DEP,Noise,01 STATEN ISLAND,39,community_district,501,official_code_match
+2024-07,DEP,Noise,02 BRONX,8,community_district,202,official_code_match
+2024-07,DEP,Noise,02 BROOKLYN,190,community_district,302,official_code_match
+2024-07,DEP,Noise,02 MANHATTAN,107,community_district,102,official_code_match
+2024-07,DEP,Noise,02 QUEENS,84,community_district,402,official_code_match
+2024-07,DEP,Noise,02 STATEN ISLAND,29,community_district,502,official_code_match
+2024-07,DEP,Noise,03 BRONX,12,community_district,203,official_code_match
+2024-07,DEP,Noise,03 BROOKLYN,106,community_district,303,official_code_match
+2024-07,DEP,Noise,03 MANHATTAN,80,community_district,103,official_code_match
+2024-07,DEP,Noise,03 QUEENS,17,community_district,403,official_code_match
+2024-07,DEP,Noise,03 STATEN ISLAND,28,community_district,503,official_code_match
+2024-07,DEP,Noise,04 BRONX,21,community_district,204,official_code_match
+2024-07,DEP,Noise,04 BROOKLYN,67,community_district,304,official_code_match
+2024-07,DEP,Noise,04 MANHATTAN,133,community_district,104,official_code_match
+2024-07,DEP,Noise,04 QUEENS,17,community_district,404,official_code_match
+2024-07,DEP,Noise,05 BRONX,20,community_district,205,official_code_match
+2024-07,DEP,Noise,05 BROOKLYN,46,community_district,305,official_code_match
+2024-07,DEP,Noise,05 MANHATTAN,88,community_district,105,official_code_match
+2024-07,DEP,Noise,05 QUEENS,74,community_district,405,official_code_match
+2024-07,DEP,Noise,06 BRONX,15,community_district,206,official_code_match
+2024-07,DEP,Noise,06 BROOKLYN,111,community_district,306,official_code_match
+2024-07,DEP,Noise,06 MANHATTAN,140,community_district,106,official_code_match
+2024-07,DEP,Noise,06 QUEENS,52,community_district,406,official_code_match
+2024-07,DEP,Noise,07 BRONX,25,community_district,207,official_code_match
+2024-07,DEP,Noise,07 BROOKLYN,54,community_district,307,official_code_match
+2024-07,DEP,Noise,07 MANHATTAN,118,community_district,107,official_code_match
+2024-07,DEP,Noise,07 QUEENS,73,community_district,407,official_code_match
+2024-07,DEP,Noise,08 BRONX,47,community_district,208,official_code_match
+2024-07,DEP,Noise,08 BROOKLYN,80,community_district,308,official_code_match
+2024-07,DEP,Noise,08 MANHATTAN,126,community_district,108,official_code_match
+2024-07,DEP,Noise,08 QUEENS,42,community_district,408,official_code_match
+2024-07,DEP,Noise,09 BRONX,36,community_district,209,official_code_match
+2024-07,DEP,Noise,09 BROOKLYN,35,community_district,309,official_code_match
+2024-07,DEP,Noise,09 MANHATTAN,56,community_district,109,official_code_match
+2024-07,DEP,Noise,09 QUEENS,38,community_district,409,official_code_match
+2024-07,DEP,Noise,10 BRONX,53,community_district,210,official_code_match
+2024-07,DEP,Noise,10 BROOKLYN,37,community_district,310,official_code_match
+2024-07,DEP,Noise,10 MANHATTAN,71,community_district,110,official_code_match
+2024-07,DEP,Noise,10 QUEENS,26,community_district,410,official_code_match
+2024-07,DEP,Noise,11 BRONX,75,community_district,211,official_code_match
+2024-07,DEP,Noise,11 BROOKLYN,59,community_district,311,official_code_match
+2024-07,DEP,Noise,11 MANHATTAN,49,community_district,111,official_code_match
+2024-07,DEP,Noise,11 QUEENS,29,community_district,411,official_code_match
+2024-07,DEP,Noise,12 BRONX,37,community_district,212,official_code_match
+2024-07,DEP,Noise,12 BROOKLYN,42,community_district,312,official_code_match
+2024-07,DEP,Noise,12 MANHATTAN,69,community_district,112,official_code_match
+2024-07,DEP,Noise,12 QUEENS,42,community_district,412,official_code_match
+2024-07,DEP,Noise,13 BROOKLYN,27,community_district,313,official_code_match
+2024-07,DEP,Noise,13 QUEENS,37,community_district,413,official_code_match
+2024-07,DEP,Noise,14 BROOKLYN,37,community_district,314,official_code_match
+2024-07,DEP,Noise,14 QUEENS,60,community_district,414,official_code_match
+2024-07,DEP,Noise,15 BROOKLYN,39,community_district,315,official_code_match
+2024-07,DEP,Noise,16 BROOKLYN,23,community_district,316,official_code_match
+2024-07,DEP,Noise,17 BROOKLYN,29,community_district,317,official_code_match
+2024-07,DEP,Noise,18 BROOKLYN,35,community_district,318,official_code_match
+2024-08,HPD,HEAT/HOT WATER,01 BRONX,43,community_district,201,official_code_match
+2024-08,HPD,HEAT/HOT WATER,01 BROOKLYN,60,community_district,301,official_code_match
+2024-08,HPD,HEAT/HOT WATER,01 MANHATTAN,2,community_district,101,official_code_match
+2024-08,HPD,HEAT/HOT WATER,01 QUEENS,53,community_district,401,official_code_match
+2024-08,HPD,HEAT/HOT WATER,01 STATEN ISLAND,36,community_district,501,official_code_match
+2024-08,HPD,HEAT/HOT WATER,02 BRONX,50,community_district,202,official_code_match
+2024-08,HPD,HEAT/HOT WATER,02 BROOKLYN,10,community_district,302,official_code_match
+2024-08,HPD,HEAT/HOT WATER,02 MANHATTAN,23,community_district,102,official_code_match
+2024-08,HPD,HEAT/HOT WATER,02 QUEENS,16,community_district,402,official_code_match
+2024-08,HPD,HEAT/HOT WATER,02 STATEN ISLAND,4,community_district,502,official_code_match
+2024-08,HPD,HEAT/HOT WATER,03 BRONX,87,community_district,203,official_code_match
+2024-08,HPD,HEAT/HOT WATER,03 BROOKLYN,77,community_district,303,official_code_match
+2024-08,HPD,HEAT/HOT WATER,03 MANHATTAN,40,community_district,103,official_code_match
+2024-08,HPD,HEAT/HOT WATER,03 QUEENS,26,community_district,403,official_code_match
+2024-08,HPD,HEAT/HOT WATER,03 STATEN ISLAND,4,community_district,503,official_code_match
+2024-08,HPD,HEAT/HOT WATER,04 BRONX,180,community_district,204,official_code_match
+2024-08,HPD,HEAT/HOT WATER,04 BROOKLYN,39,community_district,304,official_code_match
+2024-08,HPD,HEAT/HOT WATER,04 MANHATTAN,38,community_district,104,official_code_match
+2024-08,HPD,HEAT/HOT WATER,04 QUEENS,16,community_district,404,official_code_match
+2024-08,HPD,HEAT/HOT WATER,05 BRONX,153,community_district,205,official_code_match
+2024-08,HPD,HEAT/HOT WATER,05 BROOKLYN,113,community_district,305,official_code_match
+2024-08,HPD,HEAT/HOT WATER,05 MANHATTAN,25,community_district,105,official_code_match
+2024-08,HPD,HEAT/HOT WATER,05 QUEENS,12,community_district,405,official_code_match
+2024-08,HPD,HEAT/HOT WATER,06 BRONX,102,community_district,206,official_code_match
+2024-08,HPD,HEAT/HOT WATER,06 BROOKLYN,66,community_district,306,official_code_match
+2024-08,HPD,HEAT/HOT WATER,06 MANHATTAN,16,community_district,106,official_code_match
+2024-08,HPD,HEAT/HOT WATER,06 QUEENS,4,community_district,406,official_code_match
+2024-08,HPD,HEAT/HOT WATER,07 BRONX,109,community_district,207,official_code_match
+2024-08,HPD,HEAT/HOT WATER,07 BROOKLYN,17,community_district,307,official_code_match
+2024-08,HPD,HEAT/HOT WATER,07 MANHATTAN,60,community_district,107,official_code_match
+2024-08,HPD,HEAT/HOT WATER,07 QUEENS,26,community_district,407,official_code_match
+2024-08,HPD,HEAT/HOT WATER,08 BRONX,69,community_district,208,official_code_match
+2024-08,HPD,HEAT/HOT WATER,08 BROOKLYN,68,community_district,308,official_code_match
+2024-08,HPD,HEAT/HOT WATER,08 MANHATTAN,66,community_district,108,official_code_match
+2024-08,HPD,HEAT/HOT WATER,08 QUEENS,43,community_district,408,official_code_match
+2024-08,HPD,HEAT/HOT WATER,09 BRONX,132,community_district,209,official_code_match
+2024-08,HPD,HEAT/HOT WATER,09 BROOKLYN,33,community_district,309,official_code_match
+2024-08,HPD,HEAT/HOT WATER,09 MANHATTAN,116,community_district,109,official_code_match
+2024-08,HPD,HEAT/HOT WATER,09 QUEENS,23,community_district,409,official_code_match
+2024-08,HPD,HEAT/HOT WATER,10 BRONX,33,community_district,210,official_code_match
+2024-08,HPD,HEAT/HOT WATER,10 BROOKLYN,21,community_district,310,official_code_match
+2024-08,HPD,HEAT/HOT WATER,10 MANHATTAN,131,community_district,110,official_code_match
+2024-08,HPD,HEAT/HOT WATER,10 QUEENS,25,community_district,410,official_code_match
+2024-08,HPD,HEAT/HOT WATER,11 BRONX,45,community_district,211,official_code_match
+2024-08,HPD,HEAT/HOT WATER,11 BROOKLYN,17,community_district,311,official_code_match
+2024-08,HPD,HEAT/HOT WATER,11 MANHATTAN,106,community_district,111,official_code_match
+2024-08,HPD,HEAT/HOT WATER,11 QUEENS,3,community_district,411,official_code_match
+2024-08,HPD,HEAT/HOT WATER,12 BRONX,90,community_district,212,official_code_match
+2024-08,HPD,HEAT/HOT WATER,12 BROOKLYN,26,community_district,312,official_code_match
+2024-08,HPD,HEAT/HOT WATER,12 MANHATTAN,179,community_district,112,official_code_match
+2024-08,HPD,HEAT/HOT WATER,12 QUEENS,119,community_district,412,official_code_match
+2024-08,HPD,HEAT/HOT WATER,13 BROOKLYN,13,community_district,313,official_code_match
+2024-08,HPD,HEAT/HOT WATER,13 QUEENS,8,community_district,413,official_code_match
+2024-08,HPD,HEAT/HOT WATER,14 BROOKLYN,60,community_district,314,official_code_match
+2024-08,HPD,HEAT/HOT WATER,14 QUEENS,29,community_district,414,official_code_match
+2024-08,HPD,HEAT/HOT WATER,15 BROOKLYN,16,community_district,315,official_code_match
+2024-08,HPD,HEAT/HOT WATER,16 BROOKLYN,47,community_district,316,official_code_match
+2024-08,HPD,HEAT/HOT WATER,17 BROOKLYN,65,community_district,317,official_code_match
+2024-08,HPD,HEAT/HOT WATER,18 BROOKLYN,15,community_district,318,official_code_match
+2024-08,DOT,Street Condition,0 Unspecified,11,explicit_unspecified,,not_mappable
+2024-08,DOT,Street Condition,01 BRONX,33,community_district,201,official_code_match
+2024-08,DOT,Street Condition,01 BROOKLYN,148,community_district,301,official_code_match
+2024-08,DOT,Street Condition,01 MANHATTAN,66,community_district,101,official_code_match
+2024-08,DOT,Street Condition,01 QUEENS,201,community_district,401,official_code_match
+2024-08,DOT,Street Condition,01 STATEN ISLAND,126,community_district,501,official_code_match
+2024-08,DOT,Street Condition,02 BRONX,7,community_district,202,official_code_match
+2024-08,DOT,Street Condition,02 BROOKLYN,117,community_district,302,official_code_match
+2024-08,DOT,Street Condition,02 MANHATTAN,77,community_district,102,official_code_match
+2024-08,DOT,Street Condition,02 QUEENS,120,community_district,402,official_code_match
+2024-08,DOT,Street Condition,02 STATEN ISLAND,156,community_district,502,official_code_match
+2024-08,DOT,Street Condition,03 BRONX,21,community_district,203,official_code_match
+2024-08,DOT,Street Condition,03 BROOKLYN,66,community_district,303,official_code_match
+2024-08,DOT,Street Condition,03 MANHATTAN,69,community_district,103,official_code_match
+2024-08,DOT,Street Condition,03 QUEENS,126,community_district,403,official_code_match
+2024-08,DOT,Street Condition,03 STATEN ISLAND,188,community_district,503,official_code_match
+2024-08,DOT,Street Condition,04 BRONX,66,community_district,204,official_code_match
+2024-08,DOT,Street Condition,04 BROOKLYN,59,community_district,304,official_code_match
+2024-08,DOT,Street Condition,04 MANHATTAN,73,community_district,104,official_code_match
+2024-08,DOT,Street Condition,04 QUEENS,65,community_district,404,official_code_match
+2024-08,DOT,Street Condition,05 BRONX,41,community_district,205,official_code_match
+2024-08,DOT,Street Condition,05 BROOKLYN,57,community_district,305,official_code_match
+2024-08,DOT,Street Condition,05 MANHATTAN,138,community_district,105,official_code_match
+2024-08,DOT,Street Condition,05 QUEENS,129,community_district,405,official_code_match
+2024-08,DOT,Street Condition,06 BRONX,37,community_district,206,official_code_match
+2024-08,DOT,Street Condition,06 BROOKLYN,91,community_district,306,official_code_match
+2024-08,DOT,Street Condition,06 MANHATTAN,84,community_district,106,official_code_match
+2024-08,DOT,Street Condition,06 QUEENS,112,community_district,406,official_code_match
+2024-08,DOT,Street Condition,07 BRONX,54,community_district,207,official_code_match
+2024-08,DOT,Street Condition,07 BROOKLYN,88,community_district,307,official_code_match
+2024-08,DOT,Street Condition,07 MANHATTAN,70,community_district,107,official_code_match
+2024-08,DOT,Street Condition,07 QUEENS,209,community_district,407,official_code_match
+2024-08,DOT,Street Condition,08 BRONX,103,community_district,208,official_code_match
+2024-08,DOT,Street Condition,08 BROOKLYN,61,community_district,308,official_code_match
+2024-08,DOT,Street Condition,08 MANHATTAN,120,community_district,108,official_code_match
+2024-08,DOT,Street Condition,08 QUEENS,103,community_district,408,official_code_match
+2024-08,DOT,Street Condition,09 BRONX,21,community_district,209,official_code_match
+2024-08,DOT,Street Condition,09 BROOKLYN,31,community_district,309,official_code_match
+2024-08,DOT,Street Condition,09 MANHATTAN,39,community_district,109,official_code_match
+2024-08,DOT,Street Condition,09 QUEENS,112,community_district,409,official_code_match
+2024-08,DOT,Street Condition,10 BRONX,90,community_district,210,official_code_match
+2024-08,DOT,Street Condition,10 BROOKLYN,111,community_district,310,official_code_match
+2024-08,DOT,Street Condition,10 MANHATTAN,35,community_district,110,official_code_match
+2024-08,DOT,Street Condition,10 QUEENS,108,community_district,410,official_code_match
+2024-08,DOT,Street Condition,11 BRONX,74,community_district,211,official_code_match
+2024-08,DOT,Street Condition,11 BROOKLYN,100,community_district,311,official_code_match
+2024-08,DOT,Street Condition,11 MANHATTAN,43,community_district,111,official_code_match
+2024-08,DOT,Street Condition,11 QUEENS,126,community_district,411,official_code_match
+2024-08,DOT,Street Condition,12 BRONX,44,community_district,212,official_code_match
+2024-08,DOT,Street Condition,12 BROOKLYN,149,community_district,312,official_code_match
+2024-08,DOT,Street Condition,12 MANHATTAN,52,community_district,112,official_code_match
+2024-08,DOT,Street Condition,12 QUEENS,183,community_district,412,official_code_match
+2024-08,DOT,Street Condition,13 BROOKLYN,25,community_district,313,official_code_match
+2024-08,DOT,Street Condition,13 QUEENS,215,community_district,413,official_code_match
+2024-08,DOT,Street Condition,14 BROOKLYN,66,community_district,314,official_code_match
+2024-08,DOT,Street Condition,14 QUEENS,106,community_district,414,official_code_match
+2024-08,DOT,Street Condition,15 BROOKLYN,74,community_district,315,official_code_match
+2024-08,DOT,Street Condition,16 BROOKLYN,36,community_district,316,official_code_match
+2024-08,DOT,Street Condition,17 BROOKLYN,65,community_district,317,official_code_match
+2024-08,DOT,Street Condition,18 BROOKLYN,91,community_district,318,official_code_match
+2024-08,DOT,Street Condition,28 BRONX,11,joint_interest_area,228,official_code_match
+2024-08,DOT,Street Condition,64 MANHATTAN,2,joint_interest_area,164,official_code_match
+2024-08,DOT,Street Condition,81 QUEENS,2,joint_interest_area,481,official_code_match
+2024-08,DOT,Street Condition,83 QUEENS,3,joint_interest_area,483,official_code_match
+2024-08,DOT,Street Condition,84 QUEENS,3,joint_interest_area,484,official_code_match
+2024-08,DOT,Street Condition,95 STATEN ISLAND,5,joint_interest_area,595,official_code_match
+2024-08,DOT,Street Condition,Unspecified BRONX,30,explicit_unspecified,,not_mappable
+2024-08,DOT,Street Condition,Unspecified BROOKLYN,157,explicit_unspecified,,not_mappable
+2024-08,DOT,Street Condition,Unspecified MANHATTAN,27,explicit_unspecified,,not_mappable
+2024-08,DOT,Street Condition,Unspecified QUEENS,67,explicit_unspecified,,not_mappable
+2024-08,DOT,Street Condition,Unspecified STATEN ISLAND,13,explicit_unspecified,,not_mappable
+2024-08,DEP,Noise,0 Unspecified,1,explicit_unspecified,,not_mappable
+2024-08,DEP,Noise,01 BRONX,28,community_district,201,official_code_match
+2024-08,DEP,Noise,01 BROOKLYN,156,community_district,301,official_code_match
+2024-08,DEP,Noise,01 MANHATTAN,112,community_district,101,official_code_match
+2024-08,DEP,Noise,01 QUEENS,114,community_district,401,official_code_match
+2024-08,DEP,Noise,01 STATEN ISLAND,57,community_district,501,official_code_match
+2024-08,DEP,Noise,02 BRONX,14,community_district,202,official_code_match
+2024-08,DEP,Noise,02 BROOKLYN,172,community_district,302,official_code_match
+2024-08,DEP,Noise,02 MANHATTAN,104,community_district,102,official_code_match
+2024-08,DEP,Noise,02 QUEENS,117,community_district,402,official_code_match
+2024-08,DEP,Noise,02 STATEN ISLAND,32,community_district,502,official_code_match
+2024-08,DEP,Noise,03 BRONX,20,community_district,203,official_code_match
+2024-08,DEP,Noise,03 BROOKLYN,83,community_district,303,official_code_match
+2024-08,DEP,Noise,03 MANHATTAN,132,community_district,103,official_code_match
+2024-08,DEP,Noise,03 QUEENS,39,community_district,403,official_code_match
+2024-08,DEP,Noise,03 STATEN ISLAND,35,community_district,503,official_code_match
+2024-08,DEP,Noise,04 BRONX,15,community_district,204,official_code_match
+2024-08,DEP,Noise,04 BROOKLYN,88,community_district,304,official_code_match
+2024-08,DEP,Noise,04 MANHATTAN,162,community_district,104,official_code_match
+2024-08,DEP,Noise,04 QUEENS,29,community_district,404,official_code_match
+2024-08,DEP,Noise,05 BRONX,28,community_district,205,official_code_match
+2024-08,DEP,Noise,05 BROOKLYN,53,community_district,305,official_code_match
+2024-08,DEP,Noise,05 MANHATTAN,94,community_district,105,official_code_match
+2024-08,DEP,Noise,05 QUEENS,76,community_district,405,official_code_match
+2024-08,DEP,Noise,06 BRONX,17,community_district,206,official_code_match
+2024-08,DEP,Noise,06 BROOKLYN,121,community_district,306,official_code_match
+2024-08,DEP,Noise,06 MANHATTAN,128,community_district,106,official_code_match
+2024-08,DEP,Noise,06 QUEENS,75,community_district,406,official_code_match
+2024-08,DEP,Noise,07 BRONX,52,community_district,207,official_code_match
+2024-08,DEP,Noise,07 BROOKLYN,64,community_district,307,official_code_match
+2024-08,DEP,Noise,07 MANHATTAN,155,community_district,107,official_code_match
+2024-08,DEP,Noise,07 QUEENS,99,community_district,407,official_code_match
+2024-08,DEP,Noise,08 BRONX,49,community_district,208,official_code_match
+2024-08,DEP,Noise,08 BROOKLYN,93,community_district,308,official_code_match
+2024-08,DEP,Noise,08 MANHATTAN,169,community_district,108,official_code_match
+2024-08,DEP,Noise,08 QUEENS,42,community_district,408,official_code_match
+2024-08,DEP,Noise,09 BRONX,30,community_district,209,official_code_match
+2024-08,DEP,Noise,09 BROOKLYN,41,community_district,309,official_code_match
+2024-08,DEP,Noise,09 MANHATTAN,67,community_district,109,official_code_match
+2024-08,DEP,Noise,09 QUEENS,33,community_district,409,official_code_match
+2024-08,DEP,Noise,10 BRONX,66,community_district,210,official_code_match
+2024-08,DEP,Noise,10 BROOKLYN,56,community_district,310,official_code_match
+2024-08,DEP,Noise,10 MANHATTAN,67,community_district,110,official_code_match
+2024-08,DEP,Noise,10 QUEENS,20,community_district,410,official_code_match
+2024-08,DEP,Noise,11 BRONX,70,community_district,211,official_code_match
+2024-08,DEP,Noise,11 BROOKLYN,65,community_district,311,official_code_match
+2024-08,DEP,Noise,11 MANHATTAN,84,community_district,111,official_code_match
+2024-08,DEP,Noise,11 QUEENS,56,community_district,411,official_code_match
+2024-08,DEP,Noise,12 BRONX,54,community_district,212,official_code_match
+2024-08,DEP,Noise,12 BROOKLYN,38,community_district,312,official_code_match
+2024-08,DEP,Noise,12 MANHATTAN,69,community_district,112,official_code_match
+2024-08,DEP,Noise,12 QUEENS,39,community_district,412,official_code_match
+2024-08,DEP,Noise,13 BROOKLYN,31,community_district,313,official_code_match
+2024-08,DEP,Noise,13 QUEENS,38,community_district,413,official_code_match
+2024-08,DEP,Noise,14 BROOKLYN,50,community_district,314,official_code_match
+2024-08,DEP,Noise,14 QUEENS,52,community_district,414,official_code_match
+2024-08,DEP,Noise,15 BROOKLYN,62,community_district,315,official_code_match
+2024-08,DEP,Noise,16 BROOKLYN,37,community_district,316,official_code_match
+2024-08,DEP,Noise,17 BROOKLYN,36,community_district,317,official_code_match
+2024-08,DEP,Noise,18 BROOKLYN,43,community_district,318,official_code_match
+2024-08,DEP,Noise,28 BRONX,1,joint_interest_area,228,official_code_match
+2024-09,HPD,HEAT/HOT WATER,01 BRONX,68,community_district,201,official_code_match
+2024-09,HPD,HEAT/HOT WATER,01 BROOKLYN,53,community_district,301,official_code_match
+2024-09,HPD,HEAT/HOT WATER,01 MANHATTAN,3,community_district,101,official_code_match
+2024-09,HPD,HEAT/HOT WATER,01 QUEENS,42,community_district,401,official_code_match
+2024-09,HPD,HEAT/HOT WATER,01 STATEN ISLAND,29,community_district,501,official_code_match
+2024-09,HPD,HEAT/HOT WATER,02 BRONX,72,community_district,202,official_code_match
+2024-09,HPD,HEAT/HOT WATER,02 BROOKLYN,24,community_district,302,official_code_match
+2024-09,HPD,HEAT/HOT WATER,02 MANHATTAN,21,community_district,102,official_code_match
+2024-09,HPD,HEAT/HOT WATER,02 QUEENS,24,community_district,402,official_code_match
+2024-09,HPD,HEAT/HOT WATER,02 STATEN ISLAND,13,community_district,502,official_code_match
+2024-09,HPD,HEAT/HOT WATER,03 BRONX,66,community_district,203,official_code_match
+2024-09,HPD,HEAT/HOT WATER,03 BROOKLYN,89,community_district,303,official_code_match
+2024-09,HPD,HEAT/HOT WATER,03 MANHATTAN,84,community_district,103,official_code_match
+2024-09,HPD,HEAT/HOT WATER,03 QUEENS,37,community_district,403,official_code_match
+2024-09,HPD,HEAT/HOT WATER,03 STATEN ISLAND,6,community_district,503,official_code_match
+2024-09,HPD,HEAT/HOT WATER,04 BRONX,197,community_district,204,official_code_match
+2024-09,HPD,HEAT/HOT WATER,04 BROOKLYN,52,community_district,304,official_code_match
+2024-09,HPD,HEAT/HOT WATER,04 MANHATTAN,24,community_district,104,official_code_match
+2024-09,HPD,HEAT/HOT WATER,04 QUEENS,22,community_district,404,official_code_match
+2024-09,HPD,HEAT/HOT WATER,05 BRONX,157,community_district,205,official_code_match
+2024-09,HPD,HEAT/HOT WATER,05 BROOKLYN,88,community_district,305,official_code_match
+2024-09,HPD,HEAT/HOT WATER,05 MANHATTAN,7,community_district,105,official_code_match
+2024-09,HPD,HEAT/HOT WATER,05 QUEENS,27,community_district,405,official_code_match
+2024-09,HPD,HEAT/HOT WATER,06 BRONX,67,community_district,206,official_code_match
+2024-09,HPD,HEAT/HOT WATER,06 BROOKLYN,42,community_district,306,official_code_match
+2024-09,HPD,HEAT/HOT WATER,06 MANHATTAN,14,community_district,106,official_code_match
+2024-09,HPD,HEAT/HOT WATER,06 QUEENS,15,community_district,406,official_code_match
+2024-09,HPD,HEAT/HOT WATER,07 BRONX,166,community_district,207,official_code_match
+2024-09,HPD,HEAT/HOT WATER,07 BROOKLYN,25,community_district,307,official_code_match
+2024-09,HPD,HEAT/HOT WATER,07 MANHATTAN,57,community_district,107,official_code_match
+2024-09,HPD,HEAT/HOT WATER,07 QUEENS,15,community_district,407,official_code_match
+2024-09,HPD,HEAT/HOT WATER,08 BRONX,100,community_district,208,official_code_match
+2024-09,HPD,HEAT/HOT WATER,08 BROOKLYN,97,community_district,308,official_code_match
+2024-09,HPD,HEAT/HOT WATER,08 MANHATTAN,28,community_district,108,official_code_match
+2024-09,HPD,HEAT/HOT WATER,08 QUEENS,19,community_district,408,official_code_match
+2024-09,HPD,HEAT/HOT WATER,09 BRONX,84,community_district,209,official_code_match
+2024-09,HPD,HEAT/HOT WATER,09 BROOKLYN,58,community_district,309,official_code_match
+2024-09,HPD,HEAT/HOT WATER,09 MANHATTAN,168,community_district,109,official_code_match
+2024-09,HPD,HEAT/HOT WATER,09 QUEENS,17,community_district,409,official_code_match
+2024-09,HPD,HEAT/HOT WATER,10 BRONX,34,community_district,210,official_code_match
+2024-09,HPD,HEAT/HOT WATER,10 BROOKLYN,16,community_district,310,official_code_match
+2024-09,HPD,HEAT/HOT WATER,10 MANHATTAN,229,community_district,110,official_code_match
+2024-09,HPD,HEAT/HOT WATER,10 QUEENS,14,community_district,410,official_code_match
+2024-09,HPD,HEAT/HOT WATER,11 BRONX,123,community_district,211,official_code_match
+2024-09,HPD,HEAT/HOT WATER,11 BROOKLYN,10,community_district,311,official_code_match
+2024-09,HPD,HEAT/HOT WATER,11 MANHATTAN,121,community_district,111,official_code_match
+2024-09,HPD,HEAT/HOT WATER,11 QUEENS,9,community_district,411,official_code_match
+2024-09,HPD,HEAT/HOT WATER,12 BRONX,100,community_district,212,official_code_match
+2024-09,HPD,HEAT/HOT WATER,12 BROOKLYN,17,community_district,312,official_code_match
+2024-09,HPD,HEAT/HOT WATER,12 MANHATTAN,186,community_district,112,official_code_match
+2024-09,HPD,HEAT/HOT WATER,12 QUEENS,67,community_district,412,official_code_match
+2024-09,HPD,HEAT/HOT WATER,13 BROOKLYN,29,community_district,313,official_code_match
+2024-09,HPD,HEAT/HOT WATER,13 QUEENS,21,community_district,413,official_code_match
+2024-09,HPD,HEAT/HOT WATER,14 BROOKLYN,65,community_district,314,official_code_match
+2024-09,HPD,HEAT/HOT WATER,14 QUEENS,25,community_district,414,official_code_match
+2024-09,HPD,HEAT/HOT WATER,15 BROOKLYN,14,community_district,315,official_code_match
+2024-09,HPD,HEAT/HOT WATER,16 BROOKLYN,30,community_district,316,official_code_match
+2024-09,HPD,HEAT/HOT WATER,17 BROOKLYN,49,community_district,317,official_code_match
+2024-09,HPD,HEAT/HOT WATER,18 BROOKLYN,13,community_district,318,official_code_match
+2024-09,HPD,HEAT/HOT WATER,Unspecified QUEENS,1,explicit_unspecified,,not_mappable
+2024-09,DOT,Street Condition,0 Unspecified,15,explicit_unspecified,,not_mappable
+2024-09,DOT,Street Condition,01 BRONX,17,community_district,201,official_code_match
+2024-09,DOT,Street Condition,01 BROOKLYN,137,community_district,301,official_code_match
+2024-09,DOT,Street Condition,01 MANHATTAN,45,community_district,101,official_code_match
+2024-09,DOT,Street Condition,01 QUEENS,152,community_district,401,official_code_match
+2024-09,DOT,Street Condition,01 STATEN ISLAND,117,community_district,501,official_code_match
+2024-09,DOT,Street Condition,02 BRONX,14,community_district,202,official_code_match
+2024-09,DOT,Street Condition,02 BROOKLYN,111,community_district,302,official_code_match
+2024-09,DOT,Street Condition,02 MANHATTAN,66,community_district,102,official_code_match
+2024-09,DOT,Street Condition,02 QUEENS,108,community_district,402,official_code_match
+2024-09,DOT,Street Condition,02 STATEN ISLAND,167,community_district,502,official_code_match
+2024-09,DOT,Street Condition,03 BRONX,16,community_district,203,official_code_match
+2024-09,DOT,Street Condition,03 BROOKLYN,73,community_district,303,official_code_match
+2024-09,DOT,Street Condition,03 MANHATTAN,87,community_district,103,official_code_match
+2024-09,DOT,Street Condition,03 QUEENS,82,community_district,403,official_code_match
+2024-09,DOT,Street Condition,03 STATEN ISLAND,134,community_district,503,official_code_match
+2024-09,DOT,Street Condition,04 BRONX,53,community_district,204,official_code_match
+2024-09,DOT,Street Condition,04 BROOKLYN,41,community_district,304,official_code_match
+2024-09,DOT,Street Condition,04 MANHATTAN,75,community_district,104,official_code_match
+2024-09,DOT,Street Condition,04 QUEENS,46,community_district,404,official_code_match
+2024-09,DOT,Street Condition,05 BRONX,27,community_district,205,official_code_match
+2024-09,DOT,Street Condition,05 BROOKLYN,47,community_district,305,official_code_match
+2024-09,DOT,Street Condition,05 MANHATTAN,130,community_district,105,official_code_match
+2024-09,DOT,Street Condition,05 QUEENS,125,community_district,405,official_code_match
+2024-09,DOT,Street Condition,06 BRONX,23,community_district,206,official_code_match
+2024-09,DOT,Street Condition,06 BROOKLYN,98,community_district,306,official_code_match
+2024-09,DOT,Street Condition,06 MANHATTAN,90,community_district,106,official_code_match
+2024-09,DOT,Street Condition,06 QUEENS,112,community_district,406,official_code_match
+2024-09,DOT,Street Condition,07 BRONX,39,community_district,207,official_code_match
+2024-09,DOT,Street Condition,07 BROOKLYN,77,community_district,307,official_code_match
+2024-09,DOT,Street Condition,07 MANHATTAN,130,community_district,107,official_code_match
+2024-09,DOT,Street Condition,07 QUEENS,177,community_district,407,official_code_match
+2024-09,DOT,Street Condition,08 BRONX,43,community_district,208,official_code_match
+2024-09,DOT,Street Condition,08 BROOKLYN,34,community_district,308,official_code_match
+2024-09,DOT,Street Condition,08 MANHATTAN,147,community_district,108,official_code_match
+2024-09,DOT,Street Condition,08 QUEENS,105,community_district,408,official_code_match
+2024-09,DOT,Street Condition,09 BRONX,39,community_district,209,official_code_match
+2024-09,DOT,Street Condition,09 BROOKLYN,35,community_district,309,official_code_match
+2024-09,DOT,Street Condition,09 MANHATTAN,29,community_district,109,official_code_match
+2024-09,DOT,Street Condition,09 QUEENS,119,community_district,409,official_code_match
+2024-09,DOT,Street Condition,10 BRONX,59,community_district,210,official_code_match
+2024-09,DOT,Street Condition,10 BROOKLYN,83,community_district,310,official_code_match
+2024-09,DOT,Street Condition,10 MANHATTAN,36,community_district,110,official_code_match
+2024-09,DOT,Street Condition,10 QUEENS,127,community_district,410,official_code_match
+2024-09,DOT,Street Condition,11 BRONX,44,community_district,211,official_code_match
+2024-09,DOT,Street Condition,11 BROOKLYN,88,community_district,311,official_code_match
+2024-09,DOT,Street Condition,11 MANHATTAN,35,community_district,111,official_code_match
+2024-09,DOT,Street Condition,11 QUEENS,106,community_district,411,official_code_match
+2024-09,DOT,Street Condition,12 BRONX,49,community_district,212,official_code_match
+2024-09,DOT,Street Condition,12 BROOKLYN,117,community_district,312,official_code_match
+2024-09,DOT,Street Condition,12 MANHATTAN,67,community_district,112,official_code_match
+2024-09,DOT,Street Condition,12 QUEENS,228,community_district,412,official_code_match
+2024-09,DOT,Street Condition,13 BROOKLYN,30,community_district,313,official_code_match
+2024-09,DOT,Street Condition,13 QUEENS,174,community_district,413,official_code_match
+2024-09,DOT,Street Condition,14 BROOKLYN,89,community_district,314,official_code_match
+2024-09,DOT,Street Condition,14 QUEENS,66,community_district,414,official_code_match
+2024-09,DOT,Street Condition,15 BROOKLYN,98,community_district,315,official_code_match
+2024-09,DOT,Street Condition,16 BROOKLYN,32,community_district,316,official_code_match
+2024-09,DOT,Street Condition,17 BROOKLYN,46,community_district,317,official_code_match
+2024-09,DOT,Street Condition,18 BROOKLYN,103,community_district,318,official_code_match
+2024-09,DOT,Street Condition,27 BRONX,1,joint_interest_area,227,official_code_match
+2024-09,DOT,Street Condition,28 BRONX,1,joint_interest_area,228,official_code_match
+2024-09,DOT,Street Condition,64 MANHATTAN,2,joint_interest_area,164,official_code_match
+2024-09,DOT,Street Condition,81 QUEENS,1,joint_interest_area,481,official_code_match
+2024-09,DOT,Street Condition,82 QUEENS,1,joint_interest_area,482,official_code_match
+2024-09,DOT,Street Condition,83 QUEENS,1,joint_interest_area,483,official_code_match
+2024-09,DOT,Street Condition,Unspecified BRONX,14,explicit_unspecified,,not_mappable
+2024-09,DOT,Street Condition,Unspecified BROOKLYN,123,explicit_unspecified,,not_mappable
+2024-09,DOT,Street Condition,Unspecified MANHATTAN,35,explicit_unspecified,,not_mappable
+2024-09,DOT,Street Condition,Unspecified QUEENS,59,explicit_unspecified,,not_mappable
+2024-09,DOT,Street Condition,Unspecified STATEN ISLAND,4,explicit_unspecified,,not_mappable
+2024-09,DEP,Noise,01 BRONX,52,community_district,201,official_code_match
+2024-09,DEP,Noise,01 BROOKLYN,271,community_district,301,official_code_match
+2024-09,DEP,Noise,01 MANHATTAN,123,community_district,101,official_code_match
+2024-09,DEP,Noise,01 QUEENS,143,community_district,401,official_code_match
+2024-09,DEP,Noise,01 STATEN ISLAND,65,community_district,501,official_code_match
+2024-09,DEP,Noise,02 BRONX,12,community_district,202,official_code_match
+2024-09,DEP,Noise,02 BROOKLYN,231,community_district,302,official_code_match
+2024-09,DEP,Noise,02 MANHATTAN,141,community_district,102,official_code_match
+2024-09,DEP,Noise,02 QUEENS,148,community_district,402,official_code_match
+2024-09,DEP,Noise,02 STATEN ISLAND,40,community_district,502,official_code_match
+2024-09,DEP,Noise,03 BRONX,28,community_district,203,official_code_match
+2024-09,DEP,Noise,03 BROOKLYN,135,community_district,303,official_code_match
+2024-09,DEP,Noise,03 MANHATTAN,186,community_district,103,official_code_match
+2024-09,DEP,Noise,03 QUEENS,40,community_district,403,official_code_match
+2024-09,DEP,Noise,03 STATEN ISLAND,59,community_district,503,official_code_match
+2024-09,DEP,Noise,04 BRONX,39,community_district,204,official_code_match
+2024-09,DEP,Noise,04 BROOKLYN,97,community_district,304,official_code_match
+2024-09,DEP,Noise,04 MANHATTAN,204,community_district,104,official_code_match
+2024-09,DEP,Noise,04 QUEENS,34,community_district,404,official_code_match
+2024-09,DEP,Noise,05 BRONX,43,community_district,205,official_code_match
+2024-09,DEP,Noise,05 BROOKLYN,52,community_district,305,official_code_match
+2024-09,DEP,Noise,05 MANHATTAN,109,community_district,105,official_code_match
+2024-09,DEP,Noise,05 QUEENS,120,community_district,405,official_code_match
+2024-09,DEP,Noise,06 BRONX,14,community_district,206,official_code_match
+2024-09,DEP,Noise,06 BROOKLYN,129,community_district,306,official_code_match
+2024-09,DEP,Noise,06 MANHATTAN,194,community_district,106,official_code_match
+2024-09,DEP,Noise,06 QUEENS,66,community_district,406,official_code_match
+2024-09,DEP,Noise,07 BRONX,42,community_district,207,official_code_match
+2024-09,DEP,Noise,07 BROOKLYN,89,community_district,307,official_code_match
+2024-09,DEP,Noise,07 MANHATTAN,220,community_district,107,official_code_match
+2024-09,DEP,Noise,07 QUEENS,94,community_district,407,official_code_match
+2024-09,DEP,Noise,08 BRONX,58,community_district,208,official_code_match
+2024-09,DEP,Noise,08 BROOKLYN,98,community_district,308,official_code_match
+2024-09,DEP,Noise,08 MANHATTAN,277,community_district,108,official_code_match
+2024-09,DEP,Noise,08 QUEENS,432,community_district,408,official_code_match
+2024-09,DEP,Noise,09 BRONX,42,community_district,209,official_code_match
+2024-09,DEP,Noise,09 BROOKLYN,72,community_district,309,official_code_match
+2024-09,DEP,Noise,09 MANHATTAN,70,community_district,109,official_code_match
+2024-09,DEP,Noise,09 QUEENS,60,community_district,409,official_code_match
+2024-09,DEP,Noise,10 BRONX,59,community_district,210,official_code_match
+2024-09,DEP,Noise,10 BROOKLYN,74,community_district,310,official_code_match
+2024-09,DEP,Noise,10 MANHATTAN,100,community_district,110,official_code_match
+2024-09,DEP,Noise,10 QUEENS,34,community_district,410,official_code_match
+2024-09,DEP,Noise,11 BRONX,65,community_district,211,official_code_match
+2024-09,DEP,Noise,11 BROOKLYN,59,community_district,311,official_code_match
+2024-09,DEP,Noise,11 MANHATTAN,85,community_district,111,official_code_match
+2024-09,DEP,Noise,11 QUEENS,51,community_district,411,official_code_match
+2024-09,DEP,Noise,12 BRONX,45,community_district,212,official_code_match
+2024-09,DEP,Noise,12 BROOKLYN,68,community_district,312,official_code_match
+2024-09,DEP,Noise,12 MANHATTAN,105,community_district,112,official_code_match
+2024-09,DEP,Noise,12 QUEENS,73,community_district,412,official_code_match
+2024-09,DEP,Noise,13 BROOKLYN,24,community_district,313,official_code_match
+2024-09,DEP,Noise,13 QUEENS,52,community_district,413,official_code_match
+2024-09,DEP,Noise,14 BROOKLYN,126,community_district,314,official_code_match
+2024-09,DEP,Noise,14 QUEENS,50,community_district,414,official_code_match
+2024-09,DEP,Noise,15 BROOKLYN,45,community_district,315,official_code_match
+2024-09,DEP,Noise,16 BROOKLYN,31,community_district,316,official_code_match
+2024-09,DEP,Noise,17 BROOKLYN,42,community_district,317,official_code_match
+2024-09,DEP,Noise,18 BROOKLYN,29,community_district,318,official_code_match
+2024-09,DEP,Noise,Unspecified BROOKLYN,1,explicit_unspecified,,not_mappable
+2024-09,DEP,Noise,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-09,DEP,Noise,Unspecified QUEENS,1,explicit_unspecified,,not_mappable
+2024-10,HPD,HEAT/HOT WATER,01 BRONX,303,community_district,201,official_code_match
+2024-10,HPD,HEAT/HOT WATER,01 BROOKLYN,208,community_district,301,official_code_match
+2024-10,HPD,HEAT/HOT WATER,01 MANHATTAN,30,community_district,101,official_code_match
+2024-10,HPD,HEAT/HOT WATER,01 QUEENS,354,community_district,401,official_code_match
+2024-10,HPD,HEAT/HOT WATER,01 STATEN ISLAND,154,community_district,501,official_code_match
+2024-10,HPD,HEAT/HOT WATER,02 BRONX,285,community_district,202,official_code_match
+2024-10,HPD,HEAT/HOT WATER,02 BROOKLYN,160,community_district,302,official_code_match
+2024-10,HPD,HEAT/HOT WATER,02 MANHATTAN,230,community_district,102,official_code_match
+2024-10,HPD,HEAT/HOT WATER,02 QUEENS,188,community_district,402,official_code_match
+2024-10,HPD,HEAT/HOT WATER,02 STATEN ISLAND,22,community_district,502,official_code_match
+2024-10,HPD,HEAT/HOT WATER,03 BRONX,334,community_district,203,official_code_match
+2024-10,HPD,HEAT/HOT WATER,03 BROOKLYN,412,community_district,303,official_code_match
+2024-10,HPD,HEAT/HOT WATER,03 MANHATTAN,349,community_district,103,official_code_match
+2024-10,HPD,HEAT/HOT WATER,03 QUEENS,276,community_district,403,official_code_match
+2024-10,HPD,HEAT/HOT WATER,03 STATEN ISLAND,12,community_district,503,official_code_match
+2024-10,HPD,HEAT/HOT WATER,04 BRONX,844,community_district,204,official_code_match
+2024-10,HPD,HEAT/HOT WATER,04 BROOKLYN,209,community_district,304,official_code_match
+2024-10,HPD,HEAT/HOT WATER,04 MANHATTAN,229,community_district,104,official_code_match
+2024-10,HPD,HEAT/HOT WATER,04 QUEENS,168,community_district,404,official_code_match
+2024-10,HPD,HEAT/HOT WATER,05 BRONX,693,community_district,205,official_code_match
+2024-10,HPD,HEAT/HOT WATER,05 BROOKLYN,293,community_district,305,official_code_match
+2024-10,HPD,HEAT/HOT WATER,05 MANHATTAN,106,community_district,105,official_code_match
+2024-10,HPD,HEAT/HOT WATER,05 QUEENS,202,community_district,405,official_code_match
+2024-10,HPD,HEAT/HOT WATER,06 BRONX,476,community_district,206,official_code_match
+2024-10,HPD,HEAT/HOT WATER,06 BROOKLYN,160,community_district,306,official_code_match
+2024-10,HPD,HEAT/HOT WATER,06 MANHATTAN,311,community_district,106,official_code_match
+2024-10,HPD,HEAT/HOT WATER,06 QUEENS,243,community_district,406,official_code_match
+2024-10,HPD,HEAT/HOT WATER,07 BRONX,1020,community_district,207,official_code_match
+2024-10,HPD,HEAT/HOT WATER,07 BROOKLYN,176,community_district,307,official_code_match
+2024-10,HPD,HEAT/HOT WATER,07 MANHATTAN,493,community_district,107,official_code_match
+2024-10,HPD,HEAT/HOT WATER,07 QUEENS,200,community_district,407,official_code_match
+2024-10,HPD,HEAT/HOT WATER,08 BRONX,521,community_district,208,official_code_match
+2024-10,HPD,HEAT/HOT WATER,08 BROOKLYN,494,community_district,308,official_code_match
+2024-10,HPD,HEAT/HOT WATER,08 MANHATTAN,243,community_district,108,official_code_match
+2024-10,HPD,HEAT/HOT WATER,08 QUEENS,158,community_district,408,official_code_match
+2024-10,HPD,HEAT/HOT WATER,09 BRONX,570,community_district,209,official_code_match
+2024-10,HPD,HEAT/HOT WATER,09 BROOKLYN,510,community_district,309,official_code_match
+2024-10,HPD,HEAT/HOT WATER,09 MANHATTAN,601,community_district,109,official_code_match
+2024-10,HPD,HEAT/HOT WATER,09 QUEENS,108,community_district,409,official_code_match
+2024-10,HPD,HEAT/HOT WATER,10 BRONX,174,community_district,210,official_code_match
+2024-10,HPD,HEAT/HOT WATER,10 BROOKLYN,202,community_district,310,official_code_match
+2024-10,HPD,HEAT/HOT WATER,10 MANHATTAN,767,community_district,110,official_code_match
+2024-10,HPD,HEAT/HOT WATER,10 QUEENS,87,community_district,410,official_code_match
+2024-10,HPD,HEAT/HOT WATER,11 BRONX,488,community_district,211,official_code_match
+2024-10,HPD,HEAT/HOT WATER,11 BROOKLYN,204,community_district,311,official_code_match
+2024-10,HPD,HEAT/HOT WATER,11 MANHATTAN,440,community_district,111,official_code_match
+2024-10,HPD,HEAT/HOT WATER,11 QUEENS,44,community_district,411,official_code_match
+2024-10,HPD,HEAT/HOT WATER,12 BRONX,689,community_district,212,official_code_match
+2024-10,HPD,HEAT/HOT WATER,12 BROOKLYN,261,community_district,312,official_code_match
+2024-10,HPD,HEAT/HOT WATER,12 MANHATTAN,1251,community_district,112,official_code_match
+2024-10,HPD,HEAT/HOT WATER,12 QUEENS,220,community_district,412,official_code_match
+2024-10,HPD,HEAT/HOT WATER,13 BROOKLYN,181,community_district,313,official_code_match
+2024-10,HPD,HEAT/HOT WATER,13 QUEENS,106,community_district,413,official_code_match
+2024-10,HPD,HEAT/HOT WATER,14 BROOKLYN,802,community_district,314,official_code_match
+2024-10,HPD,HEAT/HOT WATER,14 QUEENS,176,community_district,414,official_code_match
+2024-10,HPD,HEAT/HOT WATER,15 BROOKLYN,194,community_district,315,official_code_match
+2024-10,HPD,HEAT/HOT WATER,16 BROOKLYN,268,community_district,316,official_code_match
+2024-10,HPD,HEAT/HOT WATER,17 BROOKLYN,609,community_district,317,official_code_match
+2024-10,HPD,HEAT/HOT WATER,18 BROOKLYN,137,community_district,318,official_code_match
+2024-10,HPD,HEAT/HOT WATER,Unspecified BROOKLYN,3,explicit_unspecified,,not_mappable
+2024-10,HPD,HEAT/HOT WATER,Unspecified QUEENS,2,explicit_unspecified,,not_mappable
+2024-10,DOT,Street Condition,0 Unspecified,4,explicit_unspecified,,not_mappable
+2024-10,DOT,Street Condition,01 BRONX,38,community_district,201,official_code_match
+2024-10,DOT,Street Condition,01 BROOKLYN,124,community_district,301,official_code_match
+2024-10,DOT,Street Condition,01 MANHATTAN,59,community_district,101,official_code_match
+2024-10,DOT,Street Condition,01 QUEENS,132,community_district,401,official_code_match
+2024-10,DOT,Street Condition,01 STATEN ISLAND,123,community_district,501,official_code_match
+2024-10,DOT,Street Condition,02 BRONX,9,community_district,202,official_code_match
+2024-10,DOT,Street Condition,02 BROOKLYN,63,community_district,302,official_code_match
+2024-10,DOT,Street Condition,02 MANHATTAN,94,community_district,102,official_code_match
+2024-10,DOT,Street Condition,02 QUEENS,104,community_district,402,official_code_match
+2024-10,DOT,Street Condition,02 STATEN ISLAND,153,community_district,502,official_code_match
+2024-10,DOT,Street Condition,03 BRONX,7,community_district,203,official_code_match
+2024-10,DOT,Street Condition,03 BROOKLYN,95,community_district,303,official_code_match
+2024-10,DOT,Street Condition,03 MANHATTAN,92,community_district,103,official_code_match
+2024-10,DOT,Street Condition,03 QUEENS,51,community_district,403,official_code_match
+2024-10,DOT,Street Condition,03 STATEN ISLAND,122,community_district,503,official_code_match
+2024-10,DOT,Street Condition,04 BRONX,35,community_district,204,official_code_match
+2024-10,DOT,Street Condition,04 BROOKLYN,34,community_district,304,official_code_match
+2024-10,DOT,Street Condition,04 MANHATTAN,63,community_district,104,official_code_match
+2024-10,DOT,Street Condition,04 QUEENS,55,community_district,404,official_code_match
+2024-10,DOT,Street Condition,05 BRONX,17,community_district,205,official_code_match
+2024-10,DOT,Street Condition,05 BROOKLYN,39,community_district,305,official_code_match
+2024-10,DOT,Street Condition,05 MANHATTAN,126,community_district,105,official_code_match
+2024-10,DOT,Street Condition,05 QUEENS,109,community_district,405,official_code_match
+2024-10,DOT,Street Condition,06 BRONX,12,community_district,206,official_code_match
+2024-10,DOT,Street Condition,06 BROOKLYN,66,community_district,306,official_code_match
+2024-10,DOT,Street Condition,06 MANHATTAN,91,community_district,106,official_code_match
+2024-10,DOT,Street Condition,06 QUEENS,94,community_district,406,official_code_match
+2024-10,DOT,Street Condition,07 BRONX,13,community_district,207,official_code_match
+2024-10,DOT,Street Condition,07 BROOKLYN,68,community_district,307,official_code_match
+2024-10,DOT,Street Condition,07 MANHATTAN,181,community_district,107,official_code_match
+2024-10,DOT,Street Condition,07 QUEENS,135,community_district,407,official_code_match
+2024-10,DOT,Street Condition,08 BRONX,57,community_district,208,official_code_match
+2024-10,DOT,Street Condition,08 BROOKLYN,53,community_district,308,official_code_match
+2024-10,DOT,Street Condition,08 MANHATTAN,117,community_district,108,official_code_match
+2024-10,DOT,Street Condition,08 QUEENS,103,community_district,408,official_code_match
+2024-10,DOT,Street Condition,09 BRONX,35,community_district,209,official_code_match
+2024-10,DOT,Street Condition,09 BROOKLYN,30,community_district,309,official_code_match
+2024-10,DOT,Street Condition,09 MANHATTAN,14,community_district,109,official_code_match
+2024-10,DOT,Street Condition,09 QUEENS,67,community_district,409,official_code_match
+2024-10,DOT,Street Condition,10 BRONX,51,community_district,210,official_code_match
+2024-10,DOT,Street Condition,10 BROOKLYN,71,community_district,310,official_code_match
+2024-10,DOT,Street Condition,10 MANHATTAN,14,community_district,110,official_code_match
+2024-10,DOT,Street Condition,10 QUEENS,58,community_district,410,official_code_match
+2024-10,DOT,Street Condition,11 BRONX,32,community_district,211,official_code_match
+2024-10,DOT,Street Condition,11 BROOKLYN,43,community_district,311,official_code_match
+2024-10,DOT,Street Condition,11 MANHATTAN,68,community_district,111,official_code_match
+2024-10,DOT,Street Condition,11 QUEENS,81,community_district,411,official_code_match
+2024-10,DOT,Street Condition,12 BRONX,52,community_district,212,official_code_match
+2024-10,DOT,Street Condition,12 BROOKLYN,65,community_district,312,official_code_match
+2024-10,DOT,Street Condition,12 MANHATTAN,76,community_district,112,official_code_match
+2024-10,DOT,Street Condition,12 QUEENS,204,community_district,412,official_code_match
+2024-10,DOT,Street Condition,13 BROOKLYN,25,community_district,313,official_code_match
+2024-10,DOT,Street Condition,13 QUEENS,128,community_district,413,official_code_match
+2024-10,DOT,Street Condition,14 BROOKLYN,36,community_district,314,official_code_match
+2024-10,DOT,Street Condition,14 QUEENS,46,community_district,414,official_code_match
+2024-10,DOT,Street Condition,15 BROOKLYN,55,community_district,315,official_code_match
+2024-10,DOT,Street Condition,16 BROOKLYN,15,community_district,316,official_code_match
+2024-10,DOT,Street Condition,17 BROOKLYN,22,community_district,317,official_code_match
+2024-10,DOT,Street Condition,18 BROOKLYN,62,community_district,318,official_code_match
+2024-10,DOT,Street Condition,28 BRONX,4,joint_interest_area,228,official_code_match
+2024-10,DOT,Street Condition,55 BROOKLYN,1,joint_interest_area,355,official_code_match
+2024-10,DOT,Street Condition,56 BROOKLYN,24,joint_interest_area,356,official_code_match
+2024-10,DOT,Street Condition,64 MANHATTAN,3,joint_interest_area,164,official_code_match
+2024-10,DOT,Street Condition,81 QUEENS,2,joint_interest_area,481,official_code_match
+2024-10,DOT,Street Condition,83 QUEENS,1,joint_interest_area,483,official_code_match
+2024-10,DOT,Street Condition,84 QUEENS,4,joint_interest_area,484,official_code_match
+2024-10,DOT,Street Condition,Unspecified BRONX,9,explicit_unspecified,,not_mappable
+2024-10,DOT,Street Condition,Unspecified BROOKLYN,48,explicit_unspecified,,not_mappable
+2024-10,DOT,Street Condition,Unspecified MANHATTAN,23,explicit_unspecified,,not_mappable
+2024-10,DOT,Street Condition,Unspecified QUEENS,48,explicit_unspecified,,not_mappable
+2024-10,DOT,Street Condition,Unspecified STATEN ISLAND,5,explicit_unspecified,,not_mappable
+2024-10,DEP,Noise,01 BRONX,55,community_district,201,official_code_match
+2024-10,DEP,Noise,01 BROOKLYN,245,community_district,301,official_code_match
+2024-10,DEP,Noise,01 MANHATTAN,142,community_district,101,official_code_match
+2024-10,DEP,Noise,01 QUEENS,158,community_district,401,official_code_match
+2024-10,DEP,Noise,01 STATEN ISLAND,74,community_district,501,official_code_match
+2024-10,DEP,Noise,02 BRONX,14,community_district,202,official_code_match
+2024-10,DEP,Noise,02 BROOKLYN,298,community_district,302,official_code_match
+2024-10,DEP,Noise,02 MANHATTAN,188,community_district,102,official_code_match
+2024-10,DEP,Noise,02 QUEENS,95,community_district,402,official_code_match
+2024-10,DEP,Noise,02 STATEN ISLAND,64,community_district,502,official_code_match
+2024-10,DEP,Noise,03 BRONX,25,community_district,203,official_code_match
+2024-10,DEP,Noise,03 BROOKLYN,151,community_district,303,official_code_match
+2024-10,DEP,Noise,03 MANHATTAN,191,community_district,103,official_code_match
+2024-10,DEP,Noise,03 QUEENS,46,community_district,403,official_code_match
+2024-10,DEP,Noise,03 STATEN ISLAND,39,community_district,503,official_code_match
+2024-10,DEP,Noise,04 BRONX,24,community_district,204,official_code_match
+2024-10,DEP,Noise,04 BROOKLYN,84,community_district,304,official_code_match
+2024-10,DEP,Noise,04 MANHATTAN,190,community_district,104,official_code_match
+2024-10,DEP,Noise,04 QUEENS,38,community_district,404,official_code_match
+2024-10,DEP,Noise,05 BRONX,25,community_district,205,official_code_match
+2024-10,DEP,Noise,05 BROOKLYN,48,community_district,305,official_code_match
+2024-10,DEP,Noise,05 MANHATTAN,165,community_district,105,official_code_match
+2024-10,DEP,Noise,05 QUEENS,96,community_district,405,official_code_match
+2024-10,DEP,Noise,06 BRONX,22,community_district,206,official_code_match
+2024-10,DEP,Noise,06 BROOKLYN,113,community_district,306,official_code_match
+2024-10,DEP,Noise,06 MANHATTAN,289,community_district,106,official_code_match
+2024-10,DEP,Noise,06 QUEENS,91,community_district,406,official_code_match
+2024-10,DEP,Noise,07 BRONX,46,community_district,207,official_code_match
+2024-10,DEP,Noise,07 BROOKLYN,75,community_district,307,official_code_match
+2024-10,DEP,Noise,07 MANHATTAN,242,community_district,107,official_code_match
+2024-10,DEP,Noise,07 QUEENS,87,community_district,407,official_code_match
+2024-10,DEP,Noise,08 BRONX,54,community_district,208,official_code_match
+2024-10,DEP,Noise,08 BROOKLYN,98,community_district,308,official_code_match
+2024-10,DEP,Noise,08 MANHATTAN,374,community_district,108,official_code_match
+2024-10,DEP,Noise,08 QUEENS,294,community_district,408,official_code_match
+2024-10,DEP,Noise,09 BRONX,60,community_district,209,official_code_match
+2024-10,DEP,Noise,09 BROOKLYN,54,community_district,309,official_code_match
+2024-10,DEP,Noise,09 MANHATTAN,76,community_district,109,official_code_match
+2024-10,DEP,Noise,09 QUEENS,64,community_district,409,official_code_match
+2024-10,DEP,Noise,10 BRONX,42,community_district,210,official_code_match
+2024-10,DEP,Noise,10 BROOKLYN,69,community_district,310,official_code_match
+2024-10,DEP,Noise,10 MANHATTAN,68,community_district,110,official_code_match
+2024-10,DEP,Noise,10 QUEENS,28,community_district,410,official_code_match
+2024-10,DEP,Noise,11 BRONX,44,community_district,211,official_code_match
+2024-10,DEP,Noise,11 BROOKLYN,52,community_district,311,official_code_match
+2024-10,DEP,Noise,11 MANHATTAN,119,community_district,111,official_code_match
+2024-10,DEP,Noise,11 QUEENS,36,community_district,411,official_code_match
+2024-10,DEP,Noise,12 BRONX,42,community_district,212,official_code_match
+2024-10,DEP,Noise,12 BROOKLYN,61,community_district,312,official_code_match
+2024-10,DEP,Noise,12 MANHATTAN,106,community_district,112,official_code_match
+2024-10,DEP,Noise,12 QUEENS,49,community_district,412,official_code_match
+2024-10,DEP,Noise,13 BROOKLYN,31,community_district,313,official_code_match
+2024-10,DEP,Noise,13 QUEENS,60,community_district,413,official_code_match
+2024-10,DEP,Noise,14 BROOKLYN,72,community_district,314,official_code_match
+2024-10,DEP,Noise,14 QUEENS,32,community_district,414,official_code_match
+2024-10,DEP,Noise,15 BROOKLYN,51,community_district,315,official_code_match
+2024-10,DEP,Noise,16 BROOKLYN,35,community_district,316,official_code_match
+2024-10,DEP,Noise,17 BROOKLYN,48,community_district,317,official_code_match
+2024-10,DEP,Noise,18 BROOKLYN,37,community_district,318,official_code_match
+2024-10,DEP,Noise,55 BROOKLYN,2,joint_interest_area,355,official_code_match
+2024-10,DEP,Noise,Unspecified BROOKLYN,1,explicit_unspecified,,not_mappable
+2024-10,DEP,Noise,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-11,HPD,HEAT/HOT WATER,01 BRONX,624,community_district,201,official_code_match
+2024-11,HPD,HEAT/HOT WATER,01 BROOKLYN,439,community_district,301,official_code_match
+2024-11,HPD,HEAT/HOT WATER,01 MANHATTAN,30,community_district,101,official_code_match
+2024-11,HPD,HEAT/HOT WATER,01 QUEENS,748,community_district,401,official_code_match
+2024-11,HPD,HEAT/HOT WATER,01 STATEN ISLAND,261,community_district,501,official_code_match
+2024-11,HPD,HEAT/HOT WATER,02 BRONX,666,community_district,202,official_code_match
+2024-11,HPD,HEAT/HOT WATER,02 BROOKLYN,221,community_district,302,official_code_match
+2024-11,HPD,HEAT/HOT WATER,02 MANHATTAN,433,community_district,102,official_code_match
+2024-11,HPD,HEAT/HOT WATER,02 QUEENS,362,community_district,402,official_code_match
+2024-11,HPD,HEAT/HOT WATER,02 STATEN ISLAND,47,community_district,502,official_code_match
+2024-11,HPD,HEAT/HOT WATER,03 BRONX,1020,community_district,203,official_code_match
+2024-11,HPD,HEAT/HOT WATER,03 BROOKLYN,767,community_district,303,official_code_match
+2024-11,HPD,HEAT/HOT WATER,03 MANHATTAN,530,community_district,103,official_code_match
+2024-11,HPD,HEAT/HOT WATER,03 QUEENS,683,community_district,403,official_code_match
+2024-11,HPD,HEAT/HOT WATER,03 STATEN ISLAND,58,community_district,503,official_code_match
+2024-11,HPD,HEAT/HOT WATER,04 BRONX,1904,community_district,204,official_code_match
+2024-11,HPD,HEAT/HOT WATER,04 BROOKLYN,498,community_district,304,official_code_match
+2024-11,HPD,HEAT/HOT WATER,04 MANHATTAN,344,community_district,104,official_code_match
+2024-11,HPD,HEAT/HOT WATER,04 QUEENS,506,community_district,404,official_code_match
+2024-11,HPD,HEAT/HOT WATER,05 BRONX,1436,community_district,205,official_code_match
+2024-11,HPD,HEAT/HOT WATER,05 BROOKLYN,908,community_district,305,official_code_match
+2024-11,HPD,HEAT/HOT WATER,05 MANHATTAN,140,community_district,105,official_code_match
+2024-11,HPD,HEAT/HOT WATER,05 QUEENS,248,community_district,405,official_code_match
+2024-11,HPD,HEAT/HOT WATER,06 BRONX,1101,community_district,206,official_code_match
+2024-11,HPD,HEAT/HOT WATER,06 BROOKLYN,256,community_district,306,official_code_match
+2024-11,HPD,HEAT/HOT WATER,06 MANHATTAN,366,community_district,106,official_code_match
+2024-11,HPD,HEAT/HOT WATER,06 QUEENS,530,community_district,406,official_code_match
+2024-11,HPD,HEAT/HOT WATER,07 BRONX,2165,community_district,207,official_code_match
+2024-11,HPD,HEAT/HOT WATER,07 BROOKLYN,286,community_district,307,official_code_match
+2024-11,HPD,HEAT/HOT WATER,07 MANHATTAN,796,community_district,107,official_code_match
+2024-11,HPD,HEAT/HOT WATER,07 QUEENS,492,community_district,407,official_code_match
+2024-11,HPD,HEAT/HOT WATER,08 BRONX,805,community_district,208,official_code_match
+2024-11,HPD,HEAT/HOT WATER,08 BROOKLYN,883,community_district,308,official_code_match
+2024-11,HPD,HEAT/HOT WATER,08 MANHATTAN,327,community_district,108,official_code_match
+2024-11,HPD,HEAT/HOT WATER,08 QUEENS,457,community_district,408,official_code_match
+2024-11,HPD,HEAT/HOT WATER,09 BRONX,1191,community_district,209,official_code_match
+2024-11,HPD,HEAT/HOT WATER,09 BROOKLYN,1201,community_district,309,official_code_match
+2024-11,HPD,HEAT/HOT WATER,09 MANHATTAN,931,community_district,109,official_code_match
+2024-11,HPD,HEAT/HOT WATER,09 QUEENS,246,community_district,409,official_code_match
+2024-11,HPD,HEAT/HOT WATER,10 BRONX,366,community_district,210,official_code_match
+2024-11,HPD,HEAT/HOT WATER,10 BROOKLYN,371,community_district,310,official_code_match
+2024-11,HPD,HEAT/HOT WATER,10 MANHATTAN,1789,community_district,110,official_code_match
+2024-11,HPD,HEAT/HOT WATER,10 QUEENS,155,community_district,410,official_code_match
+2024-11,HPD,HEAT/HOT WATER,11 BRONX,891,community_district,211,official_code_match
+2024-11,HPD,HEAT/HOT WATER,11 BROOKLYN,455,community_district,311,official_code_match
+2024-11,HPD,HEAT/HOT WATER,11 MANHATTAN,613,community_district,111,official_code_match
+2024-11,HPD,HEAT/HOT WATER,11 QUEENS,78,community_district,411,official_code_match
+2024-11,HPD,HEAT/HOT WATER,12 BRONX,1582,community_district,212,official_code_match
+2024-11,HPD,HEAT/HOT WATER,12 BROOKLYN,432,community_district,312,official_code_match
+2024-11,HPD,HEAT/HOT WATER,12 MANHATTAN,2564,community_district,112,official_code_match
+2024-11,HPD,HEAT/HOT WATER,12 QUEENS,447,community_district,412,official_code_match
+2024-11,HPD,HEAT/HOT WATER,13 BROOKLYN,252,community_district,313,official_code_match
+2024-11,HPD,HEAT/HOT WATER,13 QUEENS,226,community_district,413,official_code_match
+2024-11,HPD,HEAT/HOT WATER,14 BROOKLYN,1379,community_district,314,official_code_match
+2024-11,HPD,HEAT/HOT WATER,14 QUEENS,349,community_district,414,official_code_match
+2024-11,HPD,HEAT/HOT WATER,15 BROOKLYN,491,community_district,315,official_code_match
+2024-11,HPD,HEAT/HOT WATER,16 BROOKLYN,438,community_district,316,official_code_match
+2024-11,HPD,HEAT/HOT WATER,17 BROOKLYN,1313,community_district,317,official_code_match
+2024-11,HPD,HEAT/HOT WATER,18 BROOKLYN,270,community_district,318,official_code_match
+2024-11,HPD,HEAT/HOT WATER,Unspecified QUEENS,1,explicit_unspecified,,not_mappable
+2024-11,DOT,Street Condition,0 Unspecified,4,explicit_unspecified,,not_mappable
+2024-11,DOT,Street Condition,01 BRONX,10,community_district,201,official_code_match
+2024-11,DOT,Street Condition,01 BROOKLYN,131,community_district,301,official_code_match
+2024-11,DOT,Street Condition,01 MANHATTAN,40,community_district,101,official_code_match
+2024-11,DOT,Street Condition,01 QUEENS,100,community_district,401,official_code_match
+2024-11,DOT,Street Condition,01 STATEN ISLAND,98,community_district,501,official_code_match
+2024-11,DOT,Street Condition,02 BRONX,16,community_district,202,official_code_match
+2024-11,DOT,Street Condition,02 BROOKLYN,60,community_district,302,official_code_match
+2024-11,DOT,Street Condition,02 MANHATTAN,73,community_district,102,official_code_match
+2024-11,DOT,Street Condition,02 QUEENS,75,community_district,402,official_code_match
+2024-11,DOT,Street Condition,02 STATEN ISLAND,122,community_district,502,official_code_match
+2024-11,DOT,Street Condition,03 BRONX,12,community_district,203,official_code_match
+2024-11,DOT,Street Condition,03 BROOKLYN,57,community_district,303,official_code_match
+2024-11,DOT,Street Condition,03 MANHATTAN,80,community_district,103,official_code_match
+2024-11,DOT,Street Condition,03 QUEENS,47,community_district,403,official_code_match
+2024-11,DOT,Street Condition,03 STATEN ISLAND,84,community_district,503,official_code_match
+2024-11,DOT,Street Condition,04 BRONX,58,community_district,204,official_code_match
+2024-11,DOT,Street Condition,04 BROOKLYN,29,community_district,304,official_code_match
+2024-11,DOT,Street Condition,04 MANHATTAN,62,community_district,104,official_code_match
+2024-11,DOT,Street Condition,04 QUEENS,33,community_district,404,official_code_match
+2024-11,DOT,Street Condition,05 BRONX,20,community_district,205,official_code_match
+2024-11,DOT,Street Condition,05 BROOKLYN,42,community_district,305,official_code_match
+2024-11,DOT,Street Condition,05 MANHATTAN,111,community_district,105,official_code_match
+2024-11,DOT,Street Condition,05 QUEENS,108,community_district,405,official_code_match
+2024-11,DOT,Street Condition,06 BRONX,19,community_district,206,official_code_match
+2024-11,DOT,Street Condition,06 BROOKLYN,89,community_district,306,official_code_match
+2024-11,DOT,Street Condition,06 MANHATTAN,59,community_district,106,official_code_match
+2024-11,DOT,Street Condition,06 QUEENS,46,community_district,406,official_code_match
+2024-11,DOT,Street Condition,07 BRONX,26,community_district,207,official_code_match
+2024-11,DOT,Street Condition,07 BROOKLYN,88,community_district,307,official_code_match
+2024-11,DOT,Street Condition,07 MANHATTAN,54,community_district,107,official_code_match
+2024-11,DOT,Street Condition,07 QUEENS,145,community_district,407,official_code_match
+2024-11,DOT,Street Condition,08 BRONX,52,community_district,208,official_code_match
+2024-11,DOT,Street Condition,08 BROOKLYN,29,community_district,308,official_code_match
+2024-11,DOT,Street Condition,08 MANHATTAN,83,community_district,108,official_code_match
+2024-11,DOT,Street Condition,08 QUEENS,79,community_district,408,official_code_match
+2024-11,DOT,Street Condition,09 BRONX,42,community_district,209,official_code_match
+2024-11,DOT,Street Condition,09 BROOKLYN,37,community_district,309,official_code_match
+2024-11,DOT,Street Condition,09 MANHATTAN,18,community_district,109,official_code_match
+2024-11,DOT,Street Condition,09 QUEENS,95,community_district,409,official_code_match
+2024-11,DOT,Street Condition,10 BRONX,39,community_district,210,official_code_match
+2024-11,DOT,Street Condition,10 BROOKLYN,37,community_district,310,official_code_match
+2024-11,DOT,Street Condition,10 MANHATTAN,21,community_district,110,official_code_match
+2024-11,DOT,Street Condition,10 QUEENS,95,community_district,410,official_code_match
+2024-11,DOT,Street Condition,11 BRONX,27,community_district,211,official_code_match
+2024-11,DOT,Street Condition,11 BROOKLYN,39,community_district,311,official_code_match
+2024-11,DOT,Street Condition,11 MANHATTAN,23,community_district,111,official_code_match
+2024-11,DOT,Street Condition,11 QUEENS,99,community_district,411,official_code_match
+2024-11,DOT,Street Condition,12 BRONX,42,community_district,212,official_code_match
+2024-11,DOT,Street Condition,12 BROOKLYN,89,community_district,312,official_code_match
+2024-11,DOT,Street Condition,12 MANHATTAN,24,community_district,112,official_code_match
+2024-11,DOT,Street Condition,12 QUEENS,100,community_district,412,official_code_match
+2024-11,DOT,Street Condition,13 BROOKLYN,26,community_district,313,official_code_match
+2024-11,DOT,Street Condition,13 QUEENS,111,community_district,413,official_code_match
+2024-11,DOT,Street Condition,14 BROOKLYN,46,community_district,314,official_code_match
+2024-11,DOT,Street Condition,14 QUEENS,59,community_district,414,official_code_match
+2024-11,DOT,Street Condition,15 BROOKLYN,43,community_district,315,official_code_match
+2024-11,DOT,Street Condition,16 BROOKLYN,22,community_district,316,official_code_match
+2024-11,DOT,Street Condition,17 BROOKLYN,31,community_district,317,official_code_match
+2024-11,DOT,Street Condition,18 BROOKLYN,63,community_district,318,official_code_match
+2024-11,DOT,Street Condition,28 BRONX,3,joint_interest_area,228,official_code_match
+2024-11,DOT,Street Condition,55 BROOKLYN,1,joint_interest_area,355,official_code_match
+2024-11,DOT,Street Condition,56 BROOKLYN,48,joint_interest_area,356,official_code_match
+2024-11,DOT,Street Condition,64 MANHATTAN,1,joint_interest_area,164,official_code_match
+2024-11,DOT,Street Condition,81 QUEENS,1,joint_interest_area,481,official_code_match
+2024-11,DOT,Street Condition,95 STATEN ISLAND,1,joint_interest_area,595,official_code_match
+2024-11,DOT,Street Condition,Unspecified BRONX,11,explicit_unspecified,,not_mappable
+2024-11,DOT,Street Condition,Unspecified BROOKLYN,45,explicit_unspecified,,not_mappable
+2024-11,DOT,Street Condition,Unspecified MANHATTAN,10,explicit_unspecified,,not_mappable
+2024-11,DOT,Street Condition,Unspecified QUEENS,38,explicit_unspecified,,not_mappable
+2024-11,DOT,Street Condition,Unspecified STATEN ISLAND,2,explicit_unspecified,,not_mappable
+2024-11,DEP,Noise,01 BRONX,54,community_district,201,official_code_match
+2024-11,DEP,Noise,01 BROOKLYN,217,community_district,301,official_code_match
+2024-11,DEP,Noise,01 MANHATTAN,111,community_district,101,official_code_match
+2024-11,DEP,Noise,01 QUEENS,135,community_district,401,official_code_match
+2024-11,DEP,Noise,01 STATEN ISLAND,66,community_district,501,official_code_match
+2024-11,DEP,Noise,02 BRONX,18,community_district,202,official_code_match
+2024-11,DEP,Noise,02 BROOKLYN,192,community_district,302,official_code_match
+2024-11,DEP,Noise,02 MANHATTAN,162,community_district,102,official_code_match
+2024-11,DEP,Noise,02 QUEENS,72,community_district,402,official_code_match
+2024-11,DEP,Noise,02 STATEN ISLAND,41,community_district,502,official_code_match
+2024-11,DEP,Noise,03 BRONX,26,community_district,203,official_code_match
+2024-11,DEP,Noise,03 BROOKLYN,124,community_district,303,official_code_match
+2024-11,DEP,Noise,03 MANHATTAN,110,community_district,103,official_code_match
+2024-11,DEP,Noise,03 QUEENS,38,community_district,403,official_code_match
+2024-11,DEP,Noise,03 STATEN ISLAND,40,community_district,503,official_code_match
+2024-11,DEP,Noise,04 BRONX,15,community_district,204,official_code_match
+2024-11,DEP,Noise,04 BROOKLYN,118,community_district,304,official_code_match
+2024-11,DEP,Noise,04 MANHATTAN,204,community_district,104,official_code_match
+2024-11,DEP,Noise,04 QUEENS,47,community_district,404,official_code_match
+2024-11,DEP,Noise,05 BRONX,14,community_district,205,official_code_match
+2024-11,DEP,Noise,05 BROOKLYN,53,community_district,305,official_code_match
+2024-11,DEP,Noise,05 MANHATTAN,126,community_district,105,official_code_match
+2024-11,DEP,Noise,05 QUEENS,65,community_district,405,official_code_match
+2024-11,DEP,Noise,06 BRONX,21,community_district,206,official_code_match
+2024-11,DEP,Noise,06 BROOKLYN,82,community_district,306,official_code_match
+2024-11,DEP,Noise,06 MANHATTAN,184,community_district,106,official_code_match
+2024-11,DEP,Noise,06 QUEENS,75,community_district,406,official_code_match
+2024-11,DEP,Noise,07 BRONX,39,community_district,207,official_code_match
+2024-11,DEP,Noise,07 BROOKLYN,77,community_district,307,official_code_match
+2024-11,DEP,Noise,07 MANHATTAN,219,community_district,107,official_code_match
+2024-11,DEP,Noise,07 QUEENS,72,community_district,407,official_code_match
+2024-11,DEP,Noise,08 BRONX,54,community_district,208,official_code_match
+2024-11,DEP,Noise,08 BROOKLYN,96,community_district,308,official_code_match
+2024-11,DEP,Noise,08 MANHATTAN,357,community_district,108,official_code_match
+2024-11,DEP,Noise,08 QUEENS,94,community_district,408,official_code_match
+2024-11,DEP,Noise,09 BRONX,35,community_district,209,official_code_match
+2024-11,DEP,Noise,09 BROOKLYN,80,community_district,309,official_code_match
+2024-11,DEP,Noise,09 MANHATTAN,60,community_district,109,official_code_match
+2024-11,DEP,Noise,09 QUEENS,36,community_district,409,official_code_match
+2024-11,DEP,Noise,10 BRONX,40,community_district,210,official_code_match
+2024-11,DEP,Noise,10 BROOKLYN,38,community_district,310,official_code_match
+2024-11,DEP,Noise,10 MANHATTAN,68,community_district,110,official_code_match
+2024-11,DEP,Noise,10 QUEENS,11,community_district,410,official_code_match
+2024-11,DEP,Noise,11 BRONX,61,community_district,211,official_code_match
+2024-11,DEP,Noise,11 BROOKLYN,42,community_district,311,official_code_match
+2024-11,DEP,Noise,11 MANHATTAN,54,community_district,111,official_code_match
+2024-11,DEP,Noise,11 QUEENS,48,community_district,411,official_code_match
+2024-11,DEP,Noise,12 BRONX,49,community_district,212,official_code_match
+2024-11,DEP,Noise,12 BROOKLYN,44,community_district,312,official_code_match
+2024-11,DEP,Noise,12 MANHATTAN,118,community_district,112,official_code_match
+2024-11,DEP,Noise,12 QUEENS,55,community_district,412,official_code_match
+2024-11,DEP,Noise,13 BROOKLYN,25,community_district,313,official_code_match
+2024-11,DEP,Noise,13 QUEENS,46,community_district,413,official_code_match
+2024-11,DEP,Noise,14 BROOKLYN,52,community_district,314,official_code_match
+2024-11,DEP,Noise,14 QUEENS,39,community_district,414,official_code_match
+2024-11,DEP,Noise,15 BROOKLYN,58,community_district,315,official_code_match
+2024-11,DEP,Noise,16 BROOKLYN,21,community_district,316,official_code_match
+2024-11,DEP,Noise,17 BROOKLYN,47,community_district,317,official_code_match
+2024-11,DEP,Noise,18 BROOKLYN,26,community_district,318,official_code_match
+2024-11,DEP,Noise,82 QUEENS,1,joint_interest_area,482,official_code_match
+2024-11,DEP,Noise,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-12,HPD,HEAT/HOT WATER,01 BRONX,1238,community_district,201,official_code_match
+2024-12,HPD,HEAT/HOT WATER,01 BROOKLYN,730,community_district,301,official_code_match
+2024-12,HPD,HEAT/HOT WATER,01 MANHATTAN,46,community_district,101,official_code_match
+2024-12,HPD,HEAT/HOT WATER,01 QUEENS,951,community_district,401,official_code_match
+2024-12,HPD,HEAT/HOT WATER,01 STATEN ISLAND,511,community_district,501,official_code_match
+2024-12,HPD,HEAT/HOT WATER,02 BRONX,1096,community_district,202,official_code_match
+2024-12,HPD,HEAT/HOT WATER,02 BROOKLYN,384,community_district,302,official_code_match
+2024-12,HPD,HEAT/HOT WATER,02 MANHATTAN,415,community_district,102,official_code_match
+2024-12,HPD,HEAT/HOT WATER,02 QUEENS,601,community_district,402,official_code_match
+2024-12,HPD,HEAT/HOT WATER,02 STATEN ISLAND,110,community_district,502,official_code_match
+2024-12,HPD,HEAT/HOT WATER,03 BRONX,1714,community_district,203,official_code_match
+2024-12,HPD,HEAT/HOT WATER,03 BROOKLYN,1352,community_district,303,official_code_match
+2024-12,HPD,HEAT/HOT WATER,03 MANHATTAN,755,community_district,103,official_code_match
+2024-12,HPD,HEAT/HOT WATER,03 QUEENS,841,community_district,403,official_code_match
+2024-12,HPD,HEAT/HOT WATER,03 STATEN ISLAND,106,community_district,503,official_code_match
+2024-12,HPD,HEAT/HOT WATER,04 BRONX,3321,community_district,204,official_code_match
+2024-12,HPD,HEAT/HOT WATER,04 BROOKLYN,699,community_district,304,official_code_match
+2024-12,HPD,HEAT/HOT WATER,04 MANHATTAN,535,community_district,104,official_code_match
+2024-12,HPD,HEAT/HOT WATER,04 QUEENS,954,community_district,404,official_code_match
+2024-12,HPD,HEAT/HOT WATER,05 BRONX,2842,community_district,205,official_code_match
+2024-12,HPD,HEAT/HOT WATER,05 BROOKLYN,1430,community_district,305,official_code_match
+2024-12,HPD,HEAT/HOT WATER,05 MANHATTAN,194,community_district,105,official_code_match
+2024-12,HPD,HEAT/HOT WATER,05 QUEENS,432,community_district,405,official_code_match
+2024-12,HPD,HEAT/HOT WATER,06 BRONX,1907,community_district,206,official_code_match
+2024-12,HPD,HEAT/HOT WATER,06 BROOKLYN,303,community_district,306,official_code_match
+2024-12,HPD,HEAT/HOT WATER,06 MANHATTAN,441,community_district,106,official_code_match
+2024-12,HPD,HEAT/HOT WATER,06 QUEENS,872,community_district,406,official_code_match
+2024-12,HPD,HEAT/HOT WATER,07 BRONX,3608,community_district,207,official_code_match
+2024-12,HPD,HEAT/HOT WATER,07 BROOKLYN,470,community_district,307,official_code_match
+2024-12,HPD,HEAT/HOT WATER,07 MANHATTAN,1094,community_district,107,official_code_match
+2024-12,HPD,HEAT/HOT WATER,07 QUEENS,630,community_district,407,official_code_match
+2024-12,HPD,HEAT/HOT WATER,08 BRONX,1410,community_district,208,official_code_match
+2024-12,HPD,HEAT/HOT WATER,08 BROOKLYN,1380,community_district,308,official_code_match
+2024-12,HPD,HEAT/HOT WATER,08 MANHATTAN,667,community_district,108,official_code_match
+2024-12,HPD,HEAT/HOT WATER,08 QUEENS,955,community_district,408,official_code_match
+2024-12,HPD,HEAT/HOT WATER,09 BRONX,1530,community_district,209,official_code_match
+2024-12,HPD,HEAT/HOT WATER,09 BROOKLYN,1439,community_district,309,official_code_match
+2024-12,HPD,HEAT/HOT WATER,09 MANHATTAN,1624,community_district,109,official_code_match
+2024-12,HPD,HEAT/HOT WATER,09 QUEENS,373,community_district,409,official_code_match
+2024-12,HPD,HEAT/HOT WATER,10 BRONX,601,community_district,210,official_code_match
+2024-12,HPD,HEAT/HOT WATER,10 BROOKLYN,484,community_district,310,official_code_match
+2024-12,HPD,HEAT/HOT WATER,10 MANHATTAN,3342,community_district,110,official_code_match
+2024-12,HPD,HEAT/HOT WATER,10 QUEENS,274,community_district,410,official_code_match
+2024-12,HPD,HEAT/HOT WATER,11 BRONX,1573,community_district,211,official_code_match
+2024-12,HPD,HEAT/HOT WATER,11 BROOKLYN,656,community_district,311,official_code_match
+2024-12,HPD,HEAT/HOT WATER,11 MANHATTAN,1213,community_district,111,official_code_match
+2024-12,HPD,HEAT/HOT WATER,11 QUEENS,133,community_district,411,official_code_match
+2024-12,HPD,HEAT/HOT WATER,12 BRONX,2730,community_district,212,official_code_match
+2024-12,HPD,HEAT/HOT WATER,12 BROOKLYN,563,community_district,312,official_code_match
+2024-12,HPD,HEAT/HOT WATER,12 MANHATTAN,3854,community_district,112,official_code_match
+2024-12,HPD,HEAT/HOT WATER,12 QUEENS,807,community_district,412,official_code_match
+2024-12,HPD,HEAT/HOT WATER,13 BROOKLYN,364,community_district,313,official_code_match
+2024-12,HPD,HEAT/HOT WATER,13 QUEENS,243,community_district,413,official_code_match
+2024-12,HPD,HEAT/HOT WATER,14 BROOKLYN,1909,community_district,314,official_code_match
+2024-12,HPD,HEAT/HOT WATER,14 QUEENS,530,community_district,414,official_code_match
+2024-12,HPD,HEAT/HOT WATER,15 BROOKLYN,653,community_district,315,official_code_match
+2024-12,HPD,HEAT/HOT WATER,16 BROOKLYN,733,community_district,316,official_code_match
+2024-12,HPD,HEAT/HOT WATER,17 BROOKLYN,1887,community_district,317,official_code_match
+2024-12,HPD,HEAT/HOT WATER,18 BROOKLYN,402,community_district,318,official_code_match
+2024-12,HPD,HEAT/HOT WATER,Unspecified BRONX,1,explicit_unspecified,,not_mappable
+2024-12,HPD,HEAT/HOT WATER,Unspecified BROOKLYN,5,explicit_unspecified,,not_mappable
+2024-12,HPD,HEAT/HOT WATER,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
+2024-12,DOT,Street Condition,0 Unspecified,8,explicit_unspecified,,not_mappable
+2024-12,DOT,Street Condition,01 BRONX,59,community_district,201,official_code_match
+2024-12,DOT,Street Condition,01 BROOKLYN,142,community_district,301,official_code_match
+2024-12,DOT,Street Condition,01 MANHATTAN,33,community_district,101,official_code_match
+2024-12,DOT,Street Condition,01 QUEENS,146,community_district,401,official_code_match
+2024-12,DOT,Street Condition,01 STATEN ISLAND,106,community_district,501,official_code_match
+2024-12,DOT,Street Condition,02 BRONX,48,community_district,202,official_code_match
+2024-12,DOT,Street Condition,02 BROOKLYN,85,community_district,302,official_code_match
+2024-12,DOT,Street Condition,02 MANHATTAN,51,community_district,102,official_code_match
+2024-12,DOT,Street Condition,02 QUEENS,132,community_district,402,official_code_match
+2024-12,DOT,Street Condition,02 STATEN ISLAND,171,community_district,502,official_code_match
+2024-12,DOT,Street Condition,03 BRONX,40,community_district,203,official_code_match
+2024-12,DOT,Street Condition,03 BROOKLYN,82,community_district,303,official_code_match
+2024-12,DOT,Street Condition,03 MANHATTAN,66,community_district,103,official_code_match
+2024-12,DOT,Street Condition,03 QUEENS,63,community_district,403,official_code_match
+2024-12,DOT,Street Condition,03 STATEN ISLAND,180,community_district,503,official_code_match
+2024-12,DOT,Street Condition,04 BRONX,49,community_district,204,official_code_match
+2024-12,DOT,Street Condition,04 BROOKLYN,80,community_district,304,official_code_match
+2024-12,DOT,Street Condition,04 MANHATTAN,72,community_district,104,official_code_match
+2024-12,DOT,Street Condition,04 QUEENS,41,community_district,404,official_code_match
+2024-12,DOT,Street Condition,05 BRONX,13,community_district,205,official_code_match
+2024-12,DOT,Street Condition,05 BROOKLYN,111,community_district,305,official_code_match
+2024-12,DOT,Street Condition,05 MANHATTAN,107,community_district,105,official_code_match
+2024-12,DOT,Street Condition,05 QUEENS,132,community_district,405,official_code_match
+2024-12,DOT,Street Condition,06 BRONX,36,community_district,206,official_code_match
+2024-12,DOT,Street Condition,06 BROOKLYN,75,community_district,306,official_code_match
+2024-12,DOT,Street Condition,06 MANHATTAN,54,community_district,106,official_code_match
+2024-12,DOT,Street Condition,06 QUEENS,70,community_district,406,official_code_match
+2024-12,DOT,Street Condition,07 BRONX,56,community_district,207,official_code_match
+2024-12,DOT,Street Condition,07 BROOKLYN,78,community_district,307,official_code_match
+2024-12,DOT,Street Condition,07 MANHATTAN,75,community_district,107,official_code_match
+2024-12,DOT,Street Condition,07 QUEENS,156,community_district,407,official_code_match
+2024-12,DOT,Street Condition,08 BRONX,107,community_district,208,official_code_match
+2024-12,DOT,Street Condition,08 BROOKLYN,57,community_district,308,official_code_match
+2024-12,DOT,Street Condition,08 MANHATTAN,78,community_district,108,official_code_match
+2024-12,DOT,Street Condition,08 QUEENS,91,community_district,408,official_code_match
+2024-12,DOT,Street Condition,09 BRONX,85,community_district,209,official_code_match
+2024-12,DOT,Street Condition,09 BROOKLYN,39,community_district,309,official_code_match
+2024-12,DOT,Street Condition,09 MANHATTAN,15,community_district,109,official_code_match
+2024-12,DOT,Street Condition,09 QUEENS,125,community_district,409,official_code_match
+2024-12,DOT,Street Condition,10 BRONX,87,community_district,210,official_code_match
+2024-12,DOT,Street Condition,10 BROOKLYN,84,community_district,310,official_code_match
+2024-12,DOT,Street Condition,10 MANHATTAN,17,community_district,110,official_code_match
+2024-12,DOT,Street Condition,10 QUEENS,138,community_district,410,official_code_match
+2024-12,DOT,Street Condition,11 BRONX,79,community_district,211,official_code_match
+2024-12,DOT,Street Condition,11 BROOKLYN,111,community_district,311,official_code_match
+2024-12,DOT,Street Condition,11 MANHATTAN,42,community_district,111,official_code_match
+2024-12,DOT,Street Condition,11 QUEENS,116,community_district,411,official_code_match
+2024-12,DOT,Street Condition,12 BRONX,105,community_district,212,official_code_match
+2024-12,DOT,Street Condition,12 BROOKLYN,144,community_district,312,official_code_match
+2024-12,DOT,Street Condition,12 MANHATTAN,37,community_district,112,official_code_match
+2024-12,DOT,Street Condition,12 QUEENS,143,community_district,412,official_code_match
+2024-12,DOT,Street Condition,13 BROOKLYN,92,community_district,313,official_code_match
+2024-12,DOT,Street Condition,13 QUEENS,170,community_district,413,official_code_match
+2024-12,DOT,Street Condition,14 BROOKLYN,60,community_district,314,official_code_match
+2024-12,DOT,Street Condition,14 QUEENS,59,community_district,414,official_code_match
+2024-12,DOT,Street Condition,15 BROOKLYN,54,community_district,315,official_code_match
+2024-12,DOT,Street Condition,16 BROOKLYN,27,community_district,316,official_code_match
+2024-12,DOT,Street Condition,17 BROOKLYN,92,community_district,317,official_code_match
+2024-12,DOT,Street Condition,18 BROOKLYN,198,community_district,318,official_code_match
+2024-12,DOT,Street Condition,28 BRONX,3,joint_interest_area,228,official_code_match
+2024-12,DOT,Street Condition,55 BROOKLYN,1,joint_interest_area,355,official_code_match
+2024-12,DOT,Street Condition,81 QUEENS,4,joint_interest_area,481,official_code_match
+2024-12,DOT,Street Condition,82 QUEENS,2,joint_interest_area,482,official_code_match
+2024-12,DOT,Street Condition,84 QUEENS,3,joint_interest_area,484,official_code_match
+2024-12,DOT,Street Condition,Unspecified BRONX,21,explicit_unspecified,,not_mappable
+2024-12,DOT,Street Condition,Unspecified BROOKLYN,55,explicit_unspecified,,not_mappable
+2024-12,DOT,Street Condition,Unspecified MANHATTAN,15,explicit_unspecified,,not_mappable
+2024-12,DOT,Street Condition,Unspecified QUEENS,50,explicit_unspecified,,not_mappable
+2024-12,DOT,Street Condition,Unspecified STATEN ISLAND,2,explicit_unspecified,,not_mappable
+2024-12,DEP,Noise,01 BRONX,27,community_district,201,official_code_match
+2024-12,DEP,Noise,01 BROOKLYN,182,community_district,301,official_code_match
+2024-12,DEP,Noise,01 MANHATTAN,80,community_district,101,official_code_match
+2024-12,DEP,Noise,01 QUEENS,129,community_district,401,official_code_match
+2024-12,DEP,Noise,01 STATEN ISLAND,49,community_district,501,official_code_match
+2024-12,DEP,Noise,02 BRONX,12,community_district,202,official_code_match
+2024-12,DEP,Noise,02 BROOKLYN,125,community_district,302,official_code_match
+2024-12,DEP,Noise,02 MANHATTAN,97,community_district,102,official_code_match
+2024-12,DEP,Noise,02 QUEENS,66,community_district,402,official_code_match
+2024-12,DEP,Noise,02 STATEN ISLAND,24,community_district,502,official_code_match
+2024-12,DEP,Noise,03 BRONX,19,community_district,203,official_code_match
+2024-12,DEP,Noise,03 BROOKLYN,87,community_district,303,official_code_match
+2024-12,DEP,Noise,03 MANHATTAN,160,community_district,103,official_code_match
+2024-12,DEP,Noise,03 QUEENS,28,community_district,403,official_code_match
+2024-12,DEP,Noise,03 STATEN ISLAND,32,community_district,503,official_code_match
+2024-12,DEP,Noise,04 BRONX,21,community_district,204,official_code_match
+2024-12,DEP,Noise,04 BROOKLYN,73,community_district,304,official_code_match
+2024-12,DEP,Noise,04 MANHATTAN,179,community_district,104,official_code_match
+2024-12,DEP,Noise,04 QUEENS,14,community_district,404,official_code_match
+2024-12,DEP,Noise,05 BRONX,30,community_district,205,official_code_match
+2024-12,DEP,Noise,05 BROOKLYN,49,community_district,305,official_code_match
+2024-12,DEP,Noise,05 MANHATTAN,78,community_district,105,official_code_match
+2024-12,DEP,Noise,05 QUEENS,40,community_district,405,official_code_match
+2024-12,DEP,Noise,06 BRONX,32,community_district,206,official_code_match
+2024-12,DEP,Noise,06 BROOKLYN,70,community_district,306,official_code_match
+2024-12,DEP,Noise,06 MANHATTAN,154,community_district,106,official_code_match
+2024-12,DEP,Noise,06 QUEENS,67,community_district,406,official_code_match
+2024-12,DEP,Noise,07 BRONX,28,community_district,207,official_code_match
+2024-12,DEP,Noise,07 BROOKLYN,71,community_district,307,official_code_match
+2024-12,DEP,Noise,07 MANHATTAN,144,community_district,107,official_code_match
+2024-12,DEP,Noise,07 QUEENS,59,community_district,407,official_code_match
+2024-12,DEP,Noise,08 BRONX,49,community_district,208,official_code_match
+2024-12,DEP,Noise,08 BROOKLYN,59,community_district,308,official_code_match
+2024-12,DEP,Noise,08 MANHATTAN,292,community_district,108,official_code_match
+2024-12,DEP,Noise,08 QUEENS,245,community_district,408,official_code_match
+2024-12,DEP,Noise,09 BRONX,44,community_district,209,official_code_match
+2024-12,DEP,Noise,09 BROOKLYN,47,community_district,309,official_code_match
+2024-12,DEP,Noise,09 MANHATTAN,56,community_district,109,official_code_match
+2024-12,DEP,Noise,09 QUEENS,29,community_district,409,official_code_match
+2024-12,DEP,Noise,10 BRONX,27,community_district,210,official_code_match
+2024-12,DEP,Noise,10 BROOKLYN,50,community_district,310,official_code_match
+2024-12,DEP,Noise,10 MANHATTAN,74,community_district,110,official_code_match
+2024-12,DEP,Noise,10 QUEENS,15,community_district,410,official_code_match
+2024-12,DEP,Noise,11 BRONX,82,community_district,211,official_code_match
+2024-12,DEP,Noise,11 BROOKLYN,37,community_district,311,official_code_match
+2024-12,DEP,Noise,11 MANHATTAN,61,community_district,111,official_code_match
+2024-12,DEP,Noise,11 QUEENS,25,community_district,411,official_code_match
+2024-12,DEP,Noise,12 BRONX,34,community_district,212,official_code_match
+2024-12,DEP,Noise,12 BROOKLYN,40,community_district,312,official_code_match
+2024-12,DEP,Noise,12 MANHATTAN,98,community_district,112,official_code_match
+2024-12,DEP,Noise,12 QUEENS,58,community_district,412,official_code_match
+2024-12,DEP,Noise,13 BROOKLYN,32,community_district,313,official_code_match
+2024-12,DEP,Noise,13 QUEENS,39,community_district,413,official_code_match
+2024-12,DEP,Noise,14 BROOKLYN,43,community_district,314,official_code_match
+2024-12,DEP,Noise,14 QUEENS,44,community_district,414,official_code_match
+2024-12,DEP,Noise,15 BROOKLYN,29,community_district,315,official_code_match
+2024-12,DEP,Noise,16 BROOKLYN,26,community_district,316,official_code_match
+2024-12,DEP,Noise,17 BROOKLYN,38,community_district,317,official_code_match
+2024-12,DEP,Noise,18 BROOKLYN,30,community_district,318,official_code_match
+2024-12,DEP,Noise,Unspecified MANHATTAN,1,explicit_unspecified,,not_mappable
