@@ -1,0 +1,36 @@
+{
+  "source_sha256": "a3ea29294d9198f3a267b5e7e9db5106290d0a0687fdb8c1fd1bd1f65dd90776",
+  "occupied_records": 8776,
+  "all_eligible": {
+    "sample_units": 1219,
+    "counts": {
+      "yes": 453,
+      "no": 727,
+      "unknown": 39
+    },
+    "weighted_units": {
+      "yes": "134342.65043061",
+      "no": "224038.02943676",
+      "unknown": "12221.38688520"
+    },
+    "total_weight": "370602.06675257",
+    "contact_lower_pct": "36.24983843",
+    "contact_upper_pct": "39.54754991"
+  },
+  "exclude_allocated_noheat_num": {
+    "sample_units": 1184,
+    "counts": {
+      "yes": 453,
+      "no": 727,
+      "unknown": 4
+    },
+    "weighted_units": {
+      "yes": "134342.65043061",
+      "no": "224038.02943676",
+      "unknown": "1715.79481350"
+    },
+    "total_weight": "360096.47468087",
+    "contact_lower_pct": "37.30740506",
+    "contact_upper_pct": "37.78388704"
+  }
+}

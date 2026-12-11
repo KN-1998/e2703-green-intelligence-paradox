@@ -35,7 +35,7 @@ CD_CODES = {f"{BOROUGHS[b]}{n:02d}"
             for b, count in CD_COUNTS.items() for n in range(1, count + 1)}
 JIA_CODES = {'164', '226', '227', '228', '355', '356', '480', '481', '482',
              '483', '484', '595'}
-LABEL_RE = re.compile(r'^\s*(\d{1,2})\s+(MANHATTAN|BRONX|BROOKLYN|QUEENS|STATEN ISLAND)\s*$', re.I)
+LABEL_RE = re.compile(r'^\s*([0-9]{1,2})\s+(MANHATTAN|BRONX|BROOKLYN|QUEENS|STATEN ISLAND)\s*$', re.I | re.ASCII)
 UNSPECIFIED_RE = re.compile(
     r'(?:0 unspecified|unspecified (?:manhattan|bronx|brooklyn|queens|staten island))',
     re.I,
@@ -57,7 +57,7 @@ def read_boundary_codes(metadata_path=METADATA_DEFAULT, codes_path=CODES_DEFAULT
     codes = []
     for row in rows:
         raw = row.get('boro_cd')
-        if raw is None or not re.fullmatch(r'\d{3}', str(raw)):
+        if raw is None or not re.fullmatch(r'[0-9]{3}', str(raw)):
             raise ValueError(f'Invalid BoroCD value: {raw!r}')
         codes.append(str(raw))
     if len(codes) != len(set(codes)):
@@ -107,6 +107,13 @@ def read_grouped(path=GROUPED_DEFAULT):
             if not re.fullmatch(r'[1-9][0-9]*', str(raw_n)):
                 raise ValueError(f'Invalid positive registration count: {raw_n!r}')
             label = row['raw_community_board']
+            null_flag = row.get('field_is_null')
+            if label is None or (null_flag is not None and null_flag not in ('True', 'False')):
+                raise ValueError('Malformed grouped label or field_is_null value')
+            if null_flag == 'True':
+                if label.strip():
+                    raise ValueError('Null label flag conflicts with nonblank label')
+                label = None
             key = (month, agency, service, label)
             if key in seen:
                 raise ValueError(f'Duplicate aggregate label row: {key!r}')
@@ -273,7 +280,8 @@ def main(argv=None):
     for name, rows in outputs.items():
         write_csv(out / name, rows)
     print(json.dumps({
-        'status': 'PASS', 'source_rows': len(products['monthly_detail']),
+        'status': ('UNRESOLVED_LABELS' if products['unknown_rows'] else 'PASS'),
+        'source_rows': len(products['monthly_detail']),
         'distinct_raw_labels': len(products['crosswalk']),
         'official_codes': 71, 'community_districts': 59, 'joint_interest_areas': 12,
         'category_registrations': dict(products['stats']),
@@ -371,6 +379,54 @@ class Checks(unittest.TestCase):
         self.assertEqual(mapped['category'], 'unknown_label')
         with self.assertRaisesRegex(SystemExit, '1 unmapped label rows'):
             reject_unknown_labels([(dict(raw_community_board='99 QUEENS'), mapped)])
+
+    def test_ascii_codes_only(self):
+        for label in ('０１ QUEENS', '٠١ QUEENS', '01 QUEENſ', '01 BROOKLYN'):
+            self.assertEqual(classify_label(label, self.codes, self.jias)['category'],
+                             'unknown_label')
+
+    def changed_source(self, directory, mutate):
+        with GROUPED_DEFAULT.open(encoding='utf-8-sig', newline='') as f:
+            rows = list(csv.DictReader(f))
+        mutate(rows)
+        p = Path(directory) / 'grouped.csv'
+        write_csv(p, rows)
+        return p
+
+    def test_null_and_empty_aggregate_keys_are_distinct(self):
+        from tempfile import TemporaryDirectory
+        def change(rows):
+            rows[0]['raw_community_board'] = ''
+            rows[0]['field_is_null'] = 'True'
+            rows[1]['raw_community_board'] = ''
+            rows[1]['field_is_null'] = 'False'
+        with TemporaryDirectory() as d:
+            p = self.changed_source(d, change)
+            products = audit(grouped_path=p)
+            self.assertEqual(products['stats']['null_or_blank'], 1556)
+            self.assertEqual(sum(products['stats'].values()), 391447)
+
+    def test_inconsistent_null_marker_is_rejected(self):
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as d:
+            p = self.changed_source(d, lambda rows: rows[0].update(field_is_null='True'))
+            with self.assertRaisesRegex(ValueError, 'conflicts'):
+                audit(grouped_path=p)
+
+    def test_unknown_cli_warns_or_rejects_before_writes(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as d:
+            p = self.changed_source(d, lambda rows: rows[0].update(raw_community_board='01 QUEENſ'))
+            out = Path(d) / 'out'
+            args = ['--grouped', str(p), '--out-dir', str(out)]
+            with self.assertRaisesRegex(SystemExit, '1 unmapped label rows'):
+                main([*args, '--require-valid'])
+            self.assertFalse(out.exists())
+            with redirect_stdout(StringIO()) as result:
+                main(args)
+            self.assertEqual(json.loads(result.getvalue())['status'], 'UNRESOLVED_LABELS')
 
     def test_duplicate_or_nonpositive_source_rows_rejected(self):
         from tempfile import TemporaryDirectory
